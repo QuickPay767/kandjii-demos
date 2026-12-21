@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A B C Stationers | Stationery &amp; Office Supplies · Tal Street, Windhoek</title>
+<meta name="description" content="A B C Stationers on Tal Street, Windhoek supplies stationery, office essentials and bulk orders for businesses, schools and organisations. Browse the catalogue and send a bulk order.">
+<meta name="theme-color" content="#15304a">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2315304a'/%3E%3Ctext x='32' y='41' font-family='Arial Black' font-size='22' text-anchor='middle' fill='%23f2b632'%3EABC%3C/text%3E%3C/svg%3E">
+<style>
+:root{--navy:#15304a;--navy-deep:#0d2236;--cream:#fbf6ea;--paper:#fffdf8;--mustard:#f2b632;--coral:#e2573d;--sky:#dceaf3;--ink:#1c2a35;--muted:#62707a;--line:rgba(21,48,74,.15);--head:'Trebuchet MS',Verdana,sans-serif;--body:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{width:min(1200px,calc(100% - 44px));margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.03;letter-spacing:-.03em}
+h1{font-size:clamp(2.8rem,6.8vw,5.9rem)}
+h2{font-size:clamp(2.1rem,4.8vw,4rem)}
+h3{font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.12}
+p{font-size:1rem}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--head);font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin-bottom:16px}
+.eyebrow::before{content:"";width:22px;height:8px;background:var(--mustard);border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border:2px solid transparent;border-radius:10px;font-family:var(--head);font-weight:700;font-size:.84rem;transition:.2s;white-space:nowrap}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--coral);border-color:var(--coral);transform:translateY(-2px)}
+.btn-mustard{background:var(--mustard);color:var(--ink)}
+.btn-mustard:hover{background:#ffca4f;transform:translateY(-2px)}
+.btn-outline{border-color:var(--navy);color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* Header */
+.head{position:sticky;top:0;z-index:80;background:rgba(251,246,234,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-in{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo-mark{background:var(--navy);color:var(--mustard);font-family:var(--head);font-weight:900;font-size:1rem;letter-spacing:-.04em;padding:8px 9px 7px;border-radius:8px;line-height:1;position:relative}
+.logo-mark::after{content:"";position:absolute;right:-4px;top:-4px;width:11px;height:11px;border-radius:50%;background:var(--coral)}
+.logo b{display:block;font-family:var(--head);font-weight:900;font-size:1.24rem;letter-spacing:-.03em;line-height:1}
+.logo small{display:block;font-family:var(--head);font-size:.55rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav{display:flex;align-items:center;gap:25px}
+.nav ul{display:flex;gap:24px;list-style:none}
+.nav ul a{font-family:var(--head);font-size:.76rem;font-weight:700;padding:6px 0;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--coral);color:var(--navy)}
+.nav .btn{padding:11px 16px;font-size:.78rem}
+.burger{display:none;width:44px;height:44px;border:2px solid var(--navy);border-radius:10px;background:none;align-items:center;justify-content:center}
+.burger svg{width:21px;height:21px}
+
+/* Hero */
+.hero{padding:52px 0 76px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:-110px;top:20px;width:260px;height:260px;border-radius:50%;background:var(--sky);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(34px,6vw,76px);align-items:center}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero-lead{color:#52616c;font-size:clamp(1rem,1.55vw,1.14rem);margin:23px 0 28px;max-width:510px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:11px}
+.hero-points{display:flex;flex-wrap:wrap;gap:9px 20px;margin-top:26px;font-family:var(--head);font-size:.73rem;font-weight:700;color:var(--navy)}
+.hero-points span{display:flex;align-items:center;gap:7px}
+.hero-points i{width:8px;height:8px;border-radius:50%;background:var(--mustard);display:block;border:1px solid var(--navy)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:clamp(330px,43vw,500px);object-fit:cover;border-radius:26px;border:2px solid var(--navy);box-shadow:10px 10px 0 var(--mustard)}
+.hero-note{position:absolute;left:-16px;bottom:26px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:13px 16px;box-shadow:0 16px 34px rgba(21,48,74,.16);display:flex;align-items:center;gap:11px}
+.hero-note .pin{width:36px;height:36px;border-radius:9px;background:var(--coral);color:#fff;display:grid;place-items:center;flex:none}
+.hero-note .pin svg{width:19px;height:19px}
+.hero-note small{display:block;font-family:var(--head);font-size:.58rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero-note b{font-family:var(--head);font-weight:900;font-size:.94rem;letter-spacing:-.02em;display:block;line-height:1.2}
+.tape-tag{position:absolute;right:-10px;top:-14px;background:var(--mustard);border:2px solid var(--navy);font-family:var(--head);font-weight:900;font-size:.8rem;padding:9px 13px;border-radius:8px;transform:rotate(3deg);box-shadow:3px 3px 0 var(--navy)}
+
+.section{padding:92px 0}
+.sec-head{max-width:700px;margin-bottom:38px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:1.02rem}
+
+/* Catalogue */
+.catalogue{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filter{font-family:var(--head);font-weight:700;font-size:.77rem;padding:10px 15px;border:1.5px solid var(--navy);border-radius:999px;background:transparent;transition:.2s}
+.filter:hover{background:var(--sky)}
+.filter.active{background:var(--navy);color:#fff}
+.cat-note{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:26px;padding:14px 18px;border-radius:10px;background:var(--sky);font-size:.86rem;color:#334b5d}
+.cat-note b{color:var(--navy)}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prod{border:1px solid var(--line);border-radius:14px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.prod:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(21,48,74,.1);border-color:#b9c9d4}
+.prod.hide{display:none}
+.prod-art{aspect-ratio:4/3;display:grid;place-items:center;position:relative;border-bottom:1px solid var(--line)}
+.prod-art svg{width:58%;height:58%}
+.prod-art small{position:absolute;left:11px;top:11px;background:rgba(255,253,248,.9);border:1px solid var(--line);border-radius:999px;padding:4px 8px;font-family:var(--head);font-weight:700;font-size:.56rem;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+.a1{background:#e3edf4}.a2{background:#f8e6b9}.a3{background:#f6dcd4}.a4{background:#e6efe1}.a5{background:#f1e6cf}.a6{background:#e4e2f0}
+.prod-body{padding:15px 15px 16px;display:flex;flex-direction:column;flex:1}
+.prod-body h3{font-size:1.08rem;letter-spacing:-.02em;margin-bottom:5px}
+.prod-body p{font-size:.8rem;color:var(--muted);line-height:1.5;margin-bottom:13px}
+.add{margin-top:auto;border:1.5px solid var(--navy);background:transparent;border-radius:8px;padding:9px 10px;font-family:var(--head);font-weight:700;font-size:.76rem;transition:.2s;display:flex;align-items:center;justify-content:center;gap:7px}
+.add:hover,.add.added{background:var(--navy);color:#fff}
+.add.added{background:var(--coral);border-color:var(--coral)}
+
+/* Order tray */
+.tray{margin-top:30px;border:2px solid var(--navy);border-radius:16px;padding:22px 24px;background:var(--cream);position:relative}
+.tray-head{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.tray h3{font-size:1.35rem}
+.tray-count{font-family:var(--head);font-weight:700;font-size:.76rem;background:var(--mustard);border:1.5px solid var(--navy);border-radius:999px;padding:5px 11px}
+.tray-empty{font-size:.88rem;color:var(--muted);padding:8px 0 4px}
+.tray-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.tray-list li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 12px;font-size:.8rem;font-weight:700;color:var(--navy)}
+.tray-list li span{font-size:.72rem;font-weight:400;color:var(--muted)}
+.tray-list button{width:22px;height:22px;border-radius:50%;border:0;background:#f1e4d6;color:var(--coral);font-weight:700;font-size:.9rem;line-height:1;display:grid;place-items:center;padding:0}
+.tray-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px}
+.tray-foot p{font-size:.8rem;color:var(--muted);max-width:620px}
+
+/* Bulk order */
+.bulk{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.bulk::after{content:"ABC";position:absolute;right:-30px;bottom:-80px;font-family:var(--head);font-weight:900;font-size:clamp(10rem,28vw,24rem);line-height:1;letter-spacing:-.08em;color:rgba(255,255,255,.04);pointer-events:none}
+.bulk .eyebrow{color:var(--mustard)}.bulk .eyebrow::before{background:var(--coral)}
+.bulk-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(36px,6vw,84px);align-items:start;position:relative;z-index:1}
+.bulk-copy h2 em{font-style:normal;color:var(--mustard)}
+.bulk-copy>p{color:#c1d3e0;margin:18px 0 26px}
+.bulk-points{list-style:none;display:grid;gap:13px;margin-bottom:28px}
+.bulk-points li{display:flex;gap:11px;font-size:.92rem;color:#e4edf4;line-height:1.55}
+.bulk-points svg{width:18px;height:18px;color:var(--mustard);flex:none;margin-top:3px}
+.bulk-contact{display:grid;gap:12px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2)}
+.bulk-contact a{display:flex;align-items:center;gap:11px;font-size:.92rem;font-weight:700;color:#fff;overflow-wrap:anywhere}
+.bulk-contact a:hover{color:var(--mustard)}
+.bulk-contact svg{width:18px;height:18px;color:var(--mustard);flex:none}
+.bulk-form{background:var(--cream);color:var(--ink);border-radius:18px;padding:clamp(24px,4vw,40px)}
+.bulk-form h3{color:var(--navy);font-size:1.75rem;margin-bottom:5px}
+.bulk-form>p{font-size:.86rem;color:var(--muted);margin-bottom:22px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:15px}
+.field label{font-family:var(--head);font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy)}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid #cfd9df;border-radius:9px;padding:12px 13px;font-size:.93rem;background:#fff;transition:.2s}
+.field textarea{min-height:108px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(21,48,74,.12)}
+.form-note{font-size:.76rem;color:var(--muted);margin:2px 0 16px}
+.form-msg{margin-top:14px;border:1px solid #a9c6d8;background:#e8f2f8;border-radius:9px;padding:13px 15px;font-size:.84rem}
+.form-msg a{font-weight:700;text-decoration:underline}
+.bulk-form .btn{width:100%}
+
+/* Visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.visit-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(24px,4vw,36px)}
+.visit-card h3{color:var(--navy);font-size:1.65rem;margin-bottom:14px}
+.visit-card p{font-size:.94rem;color:var(--muted);margin-bottom:12px}
+.hours{list-style:none;margin:14px 0 12px;border-top:1px solid var(--line)}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.hours li span:last-child{font-family:var(--head);font-weight:700;font-size:.82rem;color:var(--navy)}
+.demo-small{font-size:.74rem!important;color:var(--muted);line-height:1.5}
+.visit-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.visit-map{border-radius:14px;overflow:hidden;border:1.5px solid var(--navy);background:#dbe6ee;margin-top:20px}
+.visit-map svg{display:block;width:100%;height:auto}
+
+/* Built + footer */
+.built{padding:48px 0;background:var(--mustard);border-top:2px solid var(--navy)}
+.built-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.built h3{font-size:1.9rem;margin-bottom:4px}
+.built p{font-size:.88rem;max-width:560px}
+.built-actions{display:flex;gap:10px;flex-wrap:wrap}
+.built-actions .btn{padding:11px 15px;font-size:.74rem}
+footer{background:var(--navy-deep);color:#a9bfd0;padding:22px 0;font-size:.74rem}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot a{color:var(--mustard);font-weight:700}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+ .hero-grid,.bulk-grid{grid-template-columns:1fr}
+ .hero-media{max-width:620px}
+ .prod-grid{grid-template-columns:repeat(3,1fr)}
+ .nav ul{display:none}
+ .burger{display:inline-flex}
+ .nav{position:relative}
+ .nav ul.open{display:flex;position:absolute;right:0;top:52px;background:var(--cream);border:1.5px solid var(--navy);border-radius:12px;padding:14px 18px;flex-direction:column;gap:2px;min-width:220px;z-index:60;box-shadow:5px 5px 0 var(--navy)}
+ .nav ul.open a{display:block;padding:10px 4px}
+}
+@media (max-width:700px){
+ .wrap{width:min(100% - 32px,1200px)}
+ .section{padding:70px 0}
+ .head-in{height:68px}
+ .nav .btn{display:none}
+ .logo b{font-size:1.08rem}.logo small{font-size:.48rem}
+ .hero{padding:36px 0 64px}
+ .hero-media img{box-shadow:6px 6px 0 var(--mustard)}
+ .hero-note{left:10px;bottom:14px;padding:10px 12px}
+ .tape-tag{right:2px;top:-12px;font-size:.7rem}
+ .prod-grid{grid-template-columns:1fr 1fr;gap:11px}
+ .prod-body{padding:12px}
+ .prod-body h3{font-size:.97rem}
+ .prod-body p{font-size:.75rem}
+ .frow{grid-template-columns:1fr;gap:0}
+ .visit-grid{grid-template-columns:1fr}
+ .tray{padding:18px}
+ .built-actions{width:100%}
+ .built-actions .btn{flex:1 1 100%}
+}
+@media (max-width:390px){.prod-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head" id="top">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="A B C Stationers home">
+      <span class="logo-mark">ABC</span>
+      <span><b>A B C Stationers</b><small>Stationery &amp; office supplies · Windhoek</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="#catalogue">Catalogue</a></li>
+        <li><a href="#bulk">Bulk orders</a></li>
+        <li><a href="#visit">Location &amp; hours</a></li>
+      </ul>
+      <a class="btn btn-navy" href="#bulk">Get a bulk quote</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Tal Street · Windhoek CBD</span>
+        <h1>Your office, <em>fully stocked.</em></h1>
+        <p class="hero-lead">Paper, pens, files, ink and the hundred small things that keep a workplace running. Build your list, send it to A B C Stationers and get back to the work that matters.</p>
+        <div class="hero-actions">
+          <a class="btn btn-navy" href="#catalogue">Browse the catalogue</a>
+          <a class="btn btn-outline" href="#bulk">Send a bulk order</a>
+        </div>
+        <div class="hero-points"><span><i></i>Offices</span><span><i></i>Schools</span><span><i></i>NGOs</span><span><i></i>Home offices</span></div>
+      </div>
+      <div class="hero-media">
+        <img src="hero.webp" alt="Neatly arranged notebooks, pens, folders and desk essentials on an oak desk" fetchpriority="high">
+        <div class="tape-tag">Bulk orders welcome</div>
+        <div class="hero-note">
+          <span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg></span>
+          <div><small>Find us at</small><b>39 Tal Street, Windhoek</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section catalogue" id="catalogue">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Office supplies catalogue</span>
+        <h2>Build your order list in a few clicks.</h2>
+        <p>Filter by category and add what you need. Your list is not an order yet — send it to us and we will confirm brands, pack sizes, prices and availability.</p>
+      </div>
+      <div class="cat-note reveal"><span><b>Tip:</b> Add items to your list below, then send the list with the bulk order form.</span><span>No payment taken online.</span></div>
+      <div class="filters reveal" role="group" aria-label="Filter catalogue by category">
+        <button class="filter active" type="button" data-filter="all">All items</button>
+        <button class="filter" type="button" data-filter="paper">Paper</button>
+        <button class="filter" type="button" data-filter="writing">Writing</button>
+        <button class="filter" type="button" data-filter="filing">Filing</button>
+        <button class="filter" type="button" data-filter="desk">Desk essentials</button>
+        <button class="filter" type="button" data-filter="ink">Ink &amp; toner</button>
+      </div>
+      <div class="prod-grid" id="prod-grid">
+        <article class="prod reveal" data-cat="paper" data-name="A4 copy paper"><div class="prod-art a1"><small>Paper</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M32 20h40l18 18v62H32z" fill="#fffdf8"/><path d="M72 20v18h18M44 52h32M44 64h32M44 76h22"/></svg></div><div class="prod-body"><h3>A4 copy paper</h3><p>For printers, copiers and everyday office printing. Ask about 80gsm reams and carton quantities.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="paper" data-name="A3 copy paper"><div class="prod-art a1"><small>Paper</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M22 32h52l16 16v46H22z" fill="#fffdf8"/><path d="M74 32v16h16M34 58h42M34 70h32"/><path d="M58 16h34l12 12v42H86" stroke="#e2573d"/></svg></div><div class="prod-body"><h3>A3 copy paper</h3><p>Larger format paper for drawings, plans, notices and presentations.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="writing" data-name="ballpoint pens"><div class="prod-art a2"><small>Writing</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="m28 86 50-50 10 10-50 50-15 5 5-15Z" fill="#fffdf8"/><path d="m78 36 8-8 10 10-8 8M34 80l6 6"/><path d="m58 66 24 24" stroke="#e2573d"/></svg></div><div class="prod-body"><h3>Ballpoint pens</h3><p>Blue, black and red ink for desks, reception and meeting rooms. Ask about box quantities.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="writing" data-name="hardcover notebooks"><div class="prod-art a2"><small>Writing</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="30" y="18" width="60" height="84" rx="4" fill="#fffdf8"/><path d="M42 18v84M52 40h26M52 52h26M52 64h18"/><path d="M30 30h12M30 42h12M30 54h12M30 66h12M30 78h12"/></svg></div><div class="prod-body"><h3>Hardcover notebooks</h3><p>Ruled and plain options for meetings, site notes and daily planning.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="writing desk" data-name="highlighters and markers"><div class="prod-art a2"><small>Writing</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M28 76h16l32-36 10 10-34 38H28V76Z" fill="#fffdf8"/><path d="m76 40 10-12 12 10-10 12M24 96h72"/><path d="M38 82h12" stroke="#e2573d"/></svg></div><div class="prod-body"><h3>Highlighters &amp; markers</h3><p>Highlighters, whiteboard markers and permanent markers in useful colours.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="filing" data-name="lever arch files"><div class="prod-art a3"><small>Filing</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M24 34h54l14 14v44H24V34Z" fill="#fffdf8"/><path d="M24 48h68M74 34v14M40 62h32M44 92v10M86 92v10"/><circle cx="82" cy="72" r="6" stroke="#e2573d"/></svg></div><div class="prod-body"><h3>Lever arch files</h3><p>Keep contracts, reports and records tidy. Ask about spine labels and colours.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="filing" data-name="document wallets and envelopes"><div class="prod-art a5"><small>Filing</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M20 38h34l10 12h36v48H20V38Z" fill="#fffdf8"/><path d="M20 58h80M42 28h36l8 10"/><circle cx="92" cy="74" r="14" fill="#f2b632"/><path d="M92 66v16M84 74h16" stroke="#15304a"/></svg></div><div class="prod-body"><h3>Wallets &amp; envelopes</h3><p>Document wallets, envelopes and folders for post, filing and presentations.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="desk" data-name="staplers and staples"><div class="prod-art a4"><small>Desk</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M24 76h64l10-26-64-8-10 34Z" fill="#fffdf8"/><path d="M34 76v14h52V76M30 56l62 8M80 84v8"/><path d="M44 96h36" stroke="#e2573d"/></svg></div><div class="prod-body"><h3>Staplers &amp; staples</h3><p>Desk staplers, heavy-duty options and staple refills for busy offices.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="desk" data-name="sticky notes"><div class="prod-art a5"><small>Desk</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="34" y="22" width="52" height="52" fill="#f2b632"/><path d="M34 74V62l12 12H34Z" fill="#fffdf8"/><path d="M46 38h28M46 48h22M34 86h52M48 100h36" stroke-dasharray="4 6"/></svg></div><div class="prod-body"><h3>Sticky notes</h3><p>Handy notes for desks, monitors and noticeboards. Ask about pads and colour packs.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="desk" data-name="desk organisers and calculators"><div class="prod-art a1"><small>Desk</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="46" width="72" height="46" rx="4" fill="#fffdf8"/><path d="M24 62h72M40 46V30h20v16M66 46V34h18v12"/><rect x="44" y="70" width="26" height="14" fill="#dceaf3"/><circle cx="82" cy="77" r="5" fill="#e2573d" stroke="none"/></svg></div><div class="prod-body"><h3>Desk organisers</h3><p>Letter trays, pen pots, calculators and the bits that keep a desk under control.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="ink" data-name="printer ink and toner"><div class="prod-art a6"><small>Ink &amp; toner</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="26" y="42" width="68" height="42" rx="6" fill="#fffdf8"/><path d="M38 42V30h44v12M26 62h68M50 72h20"/><rect x="78" y="49" width="10" height="8" fill="#e2573d" stroke="none"/></svg></div><div class="prod-body"><h3>Printer ink &amp; toner</h3><p>Tell us your printer make and model and we will check the right cartridge for you.</p><button class="add" type="button">+ Add to list</button></div></article>
+        <article class="prod reveal" data-cat="ink desk" data-name="labels and tape"><div class="prod-art a3"><small>Ink &amp; toner</small><svg viewBox="0 0 120 120" fill="none" stroke="#15304a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><circle cx="56" cy="62" r="26" fill="#fffdf8"/><circle cx="56" cy="62" r="12"/><path d="M56 36h30l10 16v10H56M28 96h58l14-14H42L28 96Z" fill="#fffdf8"/><path d="M64 70h22" stroke="#e2573d"/></svg></div><div class="prod-body"><h3>Labels &amp; tape</h3><p>Address labels, file labels and adhesive tape for the stationery cupboard.</p><button class="add" type="button">+ Add to list</button></div></article>
+      </div>
+
+      <div class="tray reveal" id="tray" aria-live="polite">
+        <div class="tray-head"><h3>Your order list <span class="tray-count" id="tray-count">0 items</span></h3><button class="btn btn-outline" type="button" id="tray-clear" hidden>Clear list</button></div>
+        <p class="tray-empty" id="tray-empty">Nothing here yet. Add items above or just type what you need in the order form.</p>
+        <ul class="tray-list" id="tray-list"></ul>
+        <div class="tray-foot"><p>Adds do not reserve stock. Sizes, brands and prices are confirmed when we reply to your enquiry.</p><a class="btn btn-mustard" href="#bulk" id="tray-send">Use this list in the order form</a></div>
+      </div>
+      <p class="cat-note" style="margin:22px 0 0;background:transparent;padding:0;font-size:.8rem;color:var(--muted)">Catalogue items are a guide to what we can source. Brands and packaging may vary. Ask us to confirm availability.</p>
+    </div>
+  </section>
+
+  <section class="section bulk" id="bulk">
+    <div class="wrap bulk-grid">
+      <div class="bulk-copy reveal">
+        <span class="eyebrow">Bulk orders</span>
+        <h2>One list. One quote. <em>Done.</em></h2>
+        <p>Ordering for a team, a school or a whole department? Send your list and we will help you get the right quantities at the right price.</p>
+        <ul class="bulk-points">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 4.5 4.5L19 7"/></svg>Use your own list, or the one you built in the catalogue.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 4.5 4.5L19 7"/></svg>We confirm brands, pack sizes, stock and a written quote.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 4.5 4.5L19 7"/></svg>Collect from Tal Street, or ask us about delivery options.</li>
+        </ul>
+        <div class="bulk-contact">
+          <a href="tel:+26461225982"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>+264 61 225 982</a>
+          <a href="mailto:abcstn@iway.na"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>abcstn@iway.na</a>
+          <a href="tel:+26461225982"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Call us to check stock before you drive through.</a>
+        </div>
+      </div>
+      <form class="bulk-form reveal" id="bulk-form" novalidate>
+        <h3>Bulk order form</h3>
+        <p>Fields marked * are needed. We will reply with a quote and availability.</p>
+        <div class="frow">
+          <div class="field"><label for="name">Contact person *</label><input id="name" name="name" data-label="Contact person" autocomplete="name" required placeholder="Your name"></div>
+          <div class="field"><label for="org">Organisation / school</label><input id="org" name="organisation" data-label="Organisation" autocomplete="organization" placeholder="Company or school name"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" data-label="Email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="phone">Phone *</label><input id="phone" name="phone" data-label="Phone" type="tel" autocomplete="tel" required placeholder="+264 ..."></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="when">When do you need it?</label><select id="when" name="needed" data-label="Needed by"><option>As soon as possible</option><option>Within a week</option><option>Within 2–4 weeks</option><option>Monthly / recurring order</option></select></div>
+          <div class="field"><label for="how">Collection or delivery?</label><select id="how" name="fulfilment" data-label="Fulfilment"><option>Collect from 39 Tal Street</option><option>Ask about delivery</option></select></div>
+        </div>
+        <div class="field"><label for="items">Items, quantities and any brand preferences *</label><textarea id="items" name="items" data-label="Order list" required placeholder="e.g. 10 reams A4 80gsm paper, 2 boxes blue pens, 6 lever arch files, HP 85A toner x2..."></textarea></div>
+        <p class="form-note">This demo form prepares an email to abcstn@iway.na in your own email app. Nothing is stored on this website.</p>
+        <button class="btn btn-navy" type="submit">Send bulk order enquiry</button>
+        <div class="form-msg" id="bulk-form-msg" hidden role="status"><span>Opening your email app…</span> If nothing happens, <a href="mailto:abcstn@iway.na">email us directly</a>.</div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Find us</span>
+        <h2>Pop in or call ahead.</h2>
+        <p>We are on Tal Street in the Windhoek CBD, close to the city centre. Call us to check stock or to ask us to keep items aside.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card reveal">
+          <h3>Location &amp; hours</h3>
+          <p><strong style="color:var(--navy)">39 Tal Street, Windhoek, Namibia</strong></p>
+          <ul class="hours">
+            <li><span>Monday – Friday</span><span>08:00 – 17:00</span></li>
+            <li><span>Saturday</span><span>08:30 – 13:00</span></li>
+            <li><span>Sunday &amp; public holidays</span><span>Closed</span></li>
+          </ul>
+          <p class="demo-small">Demo hours for this proposal. Please confirm current trading hours with the store before you travel.</p>
+          <div class="visit-actions">
+            <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&amp;query=39+Tal+Street%2C+Windhoek" target="_blank" rel="noopener">Open in Google Maps</a>
+            <a class="btn btn-outline" href="tel:+26461225982">Call +264 61 225 982</a>
+          </div>
+          <div class="visit-map" aria-label="Illustrative map to 39 Tal Street">
+            <svg viewBox="0 0 560 240" role="img" aria-label="Illustrative map showing Tal Street in Windhoek CBD">
+              <rect width="560" height="240" fill="#dbe6ee"/>
+              <g fill="#c3d4df"><rect x="24" y="20" width="100" height="62"/><rect x="160" y="18" width="90" height="64"/><rect x="286" y="20" width="128" height="62"/><rect x="448" y="22" width="88" height="60"/><rect x="28" y="152" width="110" height="66"/><rect x="174" y="152" width="108" height="64"/><rect x="318" y="154" width="92" height="64"/><rect x="448" y="154" width="88" height="64"/></g>
+              <path d="M0 120h560" stroke="#fffdf8" stroke-width="40"/><path d="M266 0v240" stroke="#fffdf8" stroke-width="28"/><path d="M0 120h560" stroke="#15304a" stroke-width="1.5" stroke-dasharray="8 8"/>
+              <text x="22" y="112" font-family="Trebuchet MS" font-size="12" font-weight="700" fill="#15304a" letter-spacing="2">TAL STREET</text>
+              <g transform="translate(266 120)"><circle r="29" fill="#e2573d" opacity=".2"/><rect x="-16" y="-16" width="32" height="32" rx="7" fill="#15304a"/><text x="0" y="5" text-anchor="middle" font-family="Arial Black" font-size="12" fill="#f2b632">39</text></g>
+              <text x="294" y="146" font-family="Trebuchet MS" font-size="10" font-weight="700" fill="#15304a">A B C STATIONERS</text>
+              <text x="280" y="228" text-anchor="middle" font-family="Trebuchet MS" font-size="8.5" fill="#62707a" letter-spacing="1">WINDHOEK CBD · ILLUSTRATIVE MAP · NOT TO SCALE</text>
+            </svg>
+          </div>
+        </div>
+        <div class="visit-card reveal">
+          <h3>Before you visit</h3>
+          <p><strong style="color:var(--navy)">Need something specific?</strong> Phone ahead or send a WhatsApp message to check whether we have it in stock. We can confirm sizes, colours and brands before you make the trip.</p>
+          <p><strong style="color:var(--navy)">Ordering for a team?</strong> Bring or send your list. We will prepare a quote and let you know when it is ready for collection.</p>
+          <p><strong style="color:var(--navy)">Not sure of the name?</strong> Describe what it looks like or what you use it for. We have been matching people to stationery for long enough to work it out.</p>
+          <div class="visit-actions">
+            <a class="btn btn-mustard" href="https://wa.me/264813833738?text=Hello%20Kandjii%20Marketing%2C%20I%20am%20using%20the%20A%20B%20C%20Stationers%20demo%20site%20and%20have%20a%20question." target="_blank" rel="noopener">Ask a question on WhatsApp</a>
+            <a class="btn btn-outline" href="mailto:abcstn@iway.na?subject=Stationery%20enquiry%20via%20website">Email the store</a>
+          </div>
+          <p class="demo-small" style="margin-top:12px">The WhatsApp button on this demo opens the Kandjii Marketing line. The store’s own WhatsApp number can be connected when the site goes live.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="built" aria-label="Website credit">
+    <div class="wrap built-in">
+      <div>
+        <h3>Built by Kandjii Marketing</h3>
+        <p>This is a demo website for A B C Stationers. Kandjii Marketing builds websites and runs ads for Namibian businesses. Want a site like this for your business?</p>
+      </div>
+      <div class="built-actions">
+        <a class="btn btn-navy" href="mailto:info@kandjiimarketing.com">info@kandjiimarketing.com</a>
+        <a class="btn btn-navy" href="https://wa.me/264813833738?text=Hello%20Kandjii%20Marketing%2C%20I%20saw%20the%20A%20B%20C%20Stationers%20demo%20website." target="_blank" rel="noopener">WhatsApp +264 81 383 3738</a>
+        <a class="btn btn-outline" href="../">All demos</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> A B C Stationers · 39 Tal Street, Windhoek · +264 61 225 982</span>
+    <span>Demo website prepared by <a href="../">Kandjii Marketing</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
+  const burger=document.getElementById('burger'), list=document.getElementById('nav-list');
+  burger.addEventListener('click',()=>{const open=list.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{list.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+  // Catalogue filter.
+  const buttons=document.querySelectorAll('.filter'), cards=document.querySelectorAll('.prod');
+  buttons.forEach(btn=>btn.addEventListener('click',()=>{
+    buttons.forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+    const f=btn.dataset.filter;cards.forEach(c=>c.classList.toggle('hide',!(f==='all'||c.dataset.cat.split(' ').includes(f))));
+  }));
+  // Order list builder.
+  const order={};
+  const trayList=document.getElementById('tray-list'), trayCount=document.getElementById('tray-count'), trayEmpty=document.getElementById('tray-empty'), trayClear=document.getElementById('tray-clear');
+  const itemsField=document.getElementById('items');
+  function renderTray(){
+    trayList.innerHTML=''; const keys=Object.keys(order);
+    let total=0; keys.forEach(k=>total+=order[k]);
+    trayCount.textContent=total+(total===1?' item':' items');
+    trayEmpty.hidden=keys.length>0; trayClear.hidden=keys.length===0;
+    keys.forEach(name=>{
+      const li=document.createElement('li'); li.textContent=name;
+      const qty=document.createElement('span'); qty.textContent='× '+order[name]; li.appendChild(qty);
+      const rm=document.createElement('button'); rm.type='button'; rm.setAttribute('aria-label','Remove '+name); rm.textContent='×';
+      rm.addEventListener('click',()=>{delete order[name]; syncButtons(); renderTray();}); li.appendChild(rm); trayList.appendChild(li);
+    });
+  }
+  function syncButtons(){
+    document.querySelectorAll('.prod').forEach(card=>{
+      const btn=card.querySelector('.add'), name=card.dataset.name, on=!!order[name];
+      btn.classList.toggle('added',on); btn.textContent=on?'✓ Added ×'+order[name]:'+ Add to list';
+    });
+  }
+  function listText(){
+    const keys=Object.keys(order); if(!keys.length)return '';
+    return keys.map(k=>'• '+k+' × '+order[k]).join('\n');
+  }
+  cards.forEach(card=>{
+    const btn=card.querySelector('.add'), name=card.dataset.name;
+    btn.addEventListener('click',()=>{
+      if(order[name]){order[name]++;}else{order[name]=1;}
+      syncButtons(); renderTray();
+    });
+  });
+  trayClear.addEventListener('click',()=>{Object.keys(order).forEach(k=>delete order[k]);syncButtons();renderTray();});
+  document.getElementById('tray-send').addEventListener('click',()=>{
+    if(Object.keys(order).length){itemsField.value=listText();}
+    setTimeout(()=>itemsField.focus({preventScroll:true}),450);
+  });
+  renderTray();
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.06});items.forEach(el=>io.observe(el));}else{items.forEach(el=>el.classList.add('in'));}
+  const form=document.getElementById('bulk-form'), msg=document.getElementById('bulk-form-msg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();if(!form.checkValidity()){form.reportValidity();return;}
+    const lines=[];
+    for(const el of form.elements){if(!el.name||el.type==='submit')continue;const v=(el.value||'').trim();if(v)lines.push((el.dataset.label||el.name)+': '+v);}
+    const link='mailto:abcstn@iway.na?subject='+encodeURIComponent('Bulk stationery order enquiry – '+(form.organisation.value||form.name.value))+'&body='+encodeURIComponent(lines.join('\n'));
+    msg.hidden=false;msg.querySelector('a').href=link;window.location.href=link;
+  });
+})();
+</script>
+</body>
+</html>

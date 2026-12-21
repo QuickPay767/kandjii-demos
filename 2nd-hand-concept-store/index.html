@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2nd Hand Concept Store | Pre-loved finds in Windhoek</title>
+<meta name="description" content="2nd Hand Concept Store on Macadam Street, Southern Industrial Area, Windhoek. Pre-loved clothing, homeware, books and one-off finds. Call +264 81 750 2876.">
+<meta name="theme-color" content="#5b2231">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b2231'/%3E%3Ctext x='32' y='43' font-family='Arial Black' font-size='28' text-anchor='middle' fill='%23d7ef7c'%3E2%3C/text%3E%3C/svg%3E">
+<style>
+:root{--wine:#5b2231;--wine-dark:#3e1420;--cream:#f7f0e2;--paper:#fffaf0;--lime:#d7ef7c;--blue:#3557d6;--ink:#211f1c;--muted:#6d655b;--orange:#e77b48;--line:rgba(33,31,28,.16);--display:'Arial Black','Arial Bold',Arial,sans-serif;--body:'Trebuchet MS',Verdana,sans-serif;--mono:'Courier New',Courier,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font-family:var(--body);background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+h1,h2,h3,.display{font-family:var(--display);font-weight:900;line-height:.94;letter-spacing:-.045em}
+h1{font-size:clamp(3.2rem,9.4vw,8rem)}
+h2{font-size:clamp(2.5rem,6vw,5rem)}
+h3{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1}
+p{font-size:1rem}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--lime);border:1.5px solid var(--ink);padding:5px 10px;margin-bottom:18px;transform:rotate(-1.2deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 24px;font-family:var(--display);font-weight:900;font-size:.86rem;letter-spacing:-.01em;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:.18s;text-align:center}
+.btn:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn-wine{background:var(--wine);color:#fff}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-paper{background:var(--paper);color:var(--ink)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+
+/* Header */
+.head{background:var(--cream);border-bottom:2px solid var(--ink);position:sticky;top:0;z-index:80}
+.head-in{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{display:flex;align-items:center;gap:10px;line-height:1}
+.logo-badge{width:44px;height:44px;background:var(--wine);color:var(--lime);display:grid;place-items:center;font-family:var(--display);font-size:1.3rem;border-radius:50%;border:2px solid var(--ink);transform:rotate(-5deg)}
+.logo b{font-family:var(--display);font-size:1.22rem;letter-spacing:-.04em;display:block}
+.logo small{display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;color:var(--muted)}
+.nav{display:flex;align-items:center;gap:26px}
+.nav ul{display:flex;gap:24px;list-style:none}
+.nav ul a{font-family:var(--mono);font-weight:700;font-size:.74rem;text-transform:uppercase;letter-spacing:.03em;border-bottom:2px solid transparent;padding:4px 0}
+.nav ul a:hover{border-color:var(--wine)}
+.nav .btn{padding:11px 16px;font-size:.76rem;box-shadow:3px 3px 0 var(--ink)}
+.burger{display:none;width:44px;height:44px;border:2px solid var(--ink);background:var(--lime);align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 82px}
+.hero::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--lime);top:-190px;left:-170px;opacity:.65}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center}
+.hero h1 em{font-style:normal;display:block;color:var(--wine)}
+.hero h1 .under{position:relative;display:inline-block;white-space:nowrap}
+.hero h1 .under::after{content:"";position:absolute;left:0;right:0;bottom:.03em;height:.13em;background:var(--lime);z-index:-1;transform:rotate(-1deg)}
+.hero-lead{font-size:clamp(1.03rem,1.6vw,1.16rem);max-width:470px;margin:24px 0 28px;color:#4c453d}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero-small{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-family:var(--mono);font-size:.7rem;font-weight:700;text-transform:uppercase}
+.hero-small span{display:flex;align-items:center;gap:7px}
+.hero-small i{width:9px;height:9px;border-radius:50%;background:var(--orange);display:block}
+.polaroid{position:relative;background:var(--paper);padding:12px 12px 18px;border:2px solid var(--ink);box-shadow:9px 9px 0 var(--wine);transform:rotate(2.2deg);max-width:520px;margin-inline:auto}
+.polaroid img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border:1.5px solid var(--ink)}
+.polaroid figcaption{font-family:var(--mono);font-size:.7rem;font-weight:700;margin-top:11px;display:flex;justify-content:space-between;gap:10px}
+.tape{position:absolute;width:108px;height:28px;background:rgba(215,239,124,.85);border:1px solid rgba(33,31,28,.2);top:-17px;left:50%;transform:translateX(-50%) rotate(-3deg)}
+.sticker{position:absolute;right:-18px;top:-24px;width:116px;height:116px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--display);font-size:.87rem;line-height:1.05;letter-spacing:-.02em;border:2px solid var(--ink);transform:rotate(10deg);padding:12px}
+.sticker small{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
+
+/* Ticker */
+.ticker{background:var(--wine);color:var(--paper);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:13px 0;overflow:hidden;transform:rotate(-.5deg);margin-inline:-10px}
+.ticker-track{display:flex;width:max-content;gap:24px;animation:roll 26s linear infinite;font-family:var(--display);font-size:1.18rem;line-height:1;white-space:nowrap;letter-spacing:-.02em}
+.ticker-track b{color:var(--lime)}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+.section{padding:92px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:42px}
+.sec-head>div{max-width:650px}
+.sec-head p{color:var(--muted);font-size:1rem;max-width:400px}
+
+/* Categories */
+.cats{background:var(--paper);border-top:2px solid var(--ink)}
+.cat-grid{display:grid;grid-template-columns:1.1fr .9fr 1fr;grid-auto-rows:230px;gap:16px}
+.cat{position:relative;border:2px solid var(--ink);padding:24px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:.2s;box-shadow:5px 5px 0 var(--ink)}
+.cat:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.cat h3{font-size:clamp(1.5rem,3vw,2.25rem);max-width:75%;position:relative;z-index:1}
+.cat small{font-family:var(--mono);font-size:.68rem;font-weight:700;text-transform:uppercase;position:relative;z-index:1;display:flex;align-items:center;gap:8px}
+.cat small::after{content:"→";font-size:1rem}
+.cat svg{position:absolute;right:16px;bottom:14px;width:104px;height:104px;opacity:.9}
+.cat.c1{grid-row:span 2;background:var(--lime);color:var(--ink)}
+.cat.c1 h3{font-size:clamp(2rem,4.2vw,3.4rem)}
+.cat.c1 svg{width:150px;height:150px;right:14px;bottom:14px}
+.cat.c2{background:var(--wine);color:#fff}
+.cat.c3{background:#dbe4ff;color:var(--ink)}
+.cat.c4{background:var(--orange);color:var(--ink);grid-column:span 2}
+.cat.c5{background:var(--ink);color:var(--cream);grid-column:span 3}
+.cat.c5 svg{width:130px;height:130px}
+.cat-note{font-family:var(--mono);font-size:.72rem;font-weight:700;color:var(--muted);margin-top:18px}
+
+/* New arrivals */
+.arrivals{background:var(--cream);position:relative}
+.arrivals::after{content:"NEW IN";position:absolute;right:-20px;top:48px;font-family:var(--display);font-size:clamp(5rem,15vw,12rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(91,34,49,.14);pointer-events:none}
+.arr-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative;z-index:1}
+.find{background:var(--paper);border:2px solid var(--ink);padding:12px 12px 18px;display:flex;flex-direction:column;transition:.22s}
+.find:nth-child(odd){transform:rotate(-.8deg)}
+.find:nth-child(even){transform:rotate(.8deg)}
+.find:hover{transform:rotate(0) translateY(-6px);box-shadow:7px 7px 0 var(--wine)}
+.find-art{aspect-ratio:1/1;border:1.5px solid var(--ink);display:grid;place-items:center;position:relative;margin-bottom:14px;overflow:hidden}
+.find-art svg{width:64%;height:64%}
+.find-tag{position:absolute;top:9px;left:9px;background:var(--lime);border:1.5px solid var(--ink);font-family:var(--mono);font-size:.58rem;font-weight:700;text-transform:uppercase;padding:4px 7px}
+.f1 .find-art{background:#f0c9ae}.f2 .find-art{background:#dbe4ff}.f3 .find-art{background:#d7ef7c}.f4 .find-art{background:#ecd9c0}
+.find h3{font-size:1.2rem;letter-spacing:-.03em;margin-bottom:5px}
+.find p{font-size:.82rem;color:var(--muted);line-height:1.5;margin-bottom:12px}
+.find .price{font-family:var(--mono);font-size:.68rem;font-weight:700;text-transform:uppercase;margin-top:auto;padding-top:11px;border-top:1.5px dashed var(--line);color:var(--wine)}
+.arr-foot{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-top:34px;position:relative;z-index:1}
+.arr-foot p{font-size:.84rem;color:var(--muted);max-width:650px}
+
+/* Visit */
+.visit{background:var(--wine);color:var(--paper);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);position:relative;overflow:hidden}
+.visit::before{content:"";position:absolute;right:-90px;bottom:-130px;width:360px;height:360px;border-radius:50%;background:var(--blue);opacity:.5}
+.visit .eyebrow{background:var(--paper)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr 1.05fr;gap:30px;position:relative;z-index:1}
+.visit-col h3{font-size:1.55rem;margin-bottom:14px;color:var(--lime)}
+.visit-col p{font-size:.93rem;color:#ead9dd;margin-bottom:10px}
+.visit-col a.big{display:block;font-family:var(--display);font-size:clamp(1.35rem,2.5vw,1.85rem);letter-spacing:-.03em;line-height:1.1;color:#fff;overflow-wrap:anywhere;margin-bottom:8px}
+.visit-col a.big:hover{color:var(--lime)}
+.hours{list-style:none;border-top:1px solid rgba(255,255,255,.25);margin-top:8px}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:.88rem}
+.hours li span:last-child{font-family:var(--mono);font-weight:700;font-size:.8rem;color:var(--lime)}
+.demo-small{font-family:var(--mono);font-size:.64rem!important;line-height:1.5!important;color:#d6bcc4!important;margin-top:12px!important}
+.visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.visit-actions .btn{box-shadow:4px 4px 0 var(--wine-dark);border-color:var(--paper)}
+.visit-map{margin-top:22px;border:2px solid var(--paper);background:#f4ebd8;color:var(--ink);overflow:hidden}
+.visit-map svg{display:block;width:100%;height:auto}
+
+/* Built + footer */
+.built{background:var(--lime);padding:46px 0;border-bottom:2px solid var(--ink)}
+.built-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.built h3{font-size:clamp(1.7rem,3.2vw,2.4rem);margin-bottom:5px}
+.built p{font-size:.9rem;max-width:560px}
+.built-actions{display:flex;gap:10px;flex-wrap:wrap}
+.built-actions .btn{padding:12px 16px;font-size:.78rem}
+footer{background:var(--ink);color:#bfb6aa;padding:23px 0;font-family:var(--mono);font-size:.68rem}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot a{color:var(--lime);font-weight:700}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:940px){
+ .hero-grid{grid-template-columns:1fr;gap:54px}
+ .polaroid{max-width:560px}
+ .cat-grid{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+ .cat.c1{grid-row:span 2}
+ .cat.c5{grid-column:span 2}
+ .arr-grid{grid-template-columns:1fr 1fr}
+ .visit-grid{grid-template-columns:1fr 1fr}
+ .visit-col:last-child{grid-column:span 2}
+ .nav ul{display:none}
+ .burger{display:inline-flex}
+ .nav{position:relative}
+ .nav ul.open{display:flex;position:absolute;right:0;top:52px;background:var(--paper);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px 18px;flex-direction:column;min-width:220px;z-index:60;gap:2px}
+ .nav ul.open a{display:block;padding:9px 4px}
+}
+@media (max-width:640px){
+ .wrap{width:min(100% - 32px,1160px)}
+ .section{padding:72px 0}
+ .head-in{height:68px}
+ .nav .btn{display:none}
+ .logo b{font-size:1.05rem}.logo small{font-size:.52rem}
+ .hero{padding:46px 0 66px}
+ .sticker{width:92px;height:92px;font-size:.72rem;right:-6px;top:-20px}
+ .hero h1{font-size:clamp(3rem,15vw,4.9rem)}
+ .cat-grid{grid-template-columns:1fr;grid-auto-rows:auto}
+ .cat{min-height:185px}.cat.c1{grid-row:auto;min-height:240px}.cat.c4,.cat.c5{grid-column:auto}
+ .arr-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .find{padding:9px 9px 14px}
+ .find h3{font-size:1.02rem}
+ .find p{font-size:.76rem}
+ .find .price{font-size:.58rem}
+ .arr-foot{align-items:flex-start;flex-direction:column}
+ .visit-grid{grid-template-columns:1fr}
+ .visit-col:last-child{grid-column:auto}
+ .built-actions{width:100%}
+ .built-actions .btn{flex:1 1 100%}
+ .ticker-track{font-size:1rem}
+}
+@media (max-width:380px){.arr-grid{grid-template-columns:1fr}.find:nth-child(n){transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head" id="top">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="2nd Hand Concept Store home">
+      <span class="logo-badge">2</span>
+      <span><b>2nd Hand Concept Store</b><small>Pre-loved. Well chosen. Windhoek.</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="#categories">What we sell</a></li>
+        <li><a href="#new">New arrivals</a></li>
+        <li><a href="#visit">Visit us</a></li>
+      </ul>
+      <a class="btn btn-wine" href="tel:+264817502876">Call the store</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Macadam Street · Southern Industrial Area</span>
+        <h1>Second hand. <em><span class="under">First choice.</span></em></h1>
+        <p class="hero-lead">Clothes with character. Homeware with history. Books you did not know you were looking for. Come rummage through Windhoek’s treasure trove of pre-loved finds.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wine" href="#new">See new arrivals</a>
+          <a class="btn btn-lime" href="#visit">Find the store</a>
+        </div>
+        <div class="hero-small"><span><i></i>Clothing</span><span><i></i>Homeware</span><span><i></i>Books &amp; more</span></div>
+      </div>
+      <figure class="polaroid">
+        <span class="tape" aria-hidden="true"></span>
+        <span class="sticker">Fresh finds<small>In store now*</small></span>
+        <img src="hero.webp" alt="Curated pre-loved clothing, ceramics, books and plants inside the 2nd Hand Concept Store" fetchpriority="high">
+        <figcaption><span>Today’s kind of treasure hunt.</span><span>No. 02 / WDH</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Good things deserve a second home <b>✦</b> Pre-loved, not pre-loved-less <b>✦</b> One-off finds, every visit <b>✦</b> Good things deserve a second home <b>✦</b> Pre-loved, not pre-loved-less <b>✦</b> One-off finds, every visit <b>✦</b></span>
+      <span>Good things deserve a second home <b>✦</b> Pre-loved, not pre-loved-less <b>✦</b> One-off finds, every visit <b>✦</b> Good things deserve a second home <b>✦</b> Pre-loved, not pre-loved-less <b>✦</b> One-off finds, every visit <b>✦</b></span>
+    </div>
+  </div>
+
+  <section class="section cats" id="categories">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">What we sell</span>
+          <h2>Something for every corner of your life.</h2>
+        </div>
+        <p>You never know quite what you will find. That is the fun of it. Here is what we look for when we choose pieces for the floor.</p>
+      </div>
+      <div class="cat-grid">
+        <a class="cat c1 reveal" href="#new">
+          <h3>Pre-loved clothing</h3>
+          <small>Womenswear · Menswear · Accessories</small>
+          <svg viewBox="0 0 120 120" fill="none" stroke="#211f1c" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M44 18 22 34l12 20 12-7v45h38V47l12 7 12-20-22-16c-2 9-8 14-16 14s-14-5-16-14Z"/><path d="M60 47v45" stroke-dasharray="4 6"/></svg>
+        </a>
+        <a class="cat c2 reveal" href="#new">
+          <h3>Home &amp; décor</h3>
+          <small>Vases · Lamps · Textiles</small>
+          <svg viewBox="0 0 120 120" fill="none" stroke="#f7f0e2" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M60 16c16 0 28 12 28 28 0 12-7 19-13 25v29H45V69c-6-6-13-13-13-25 0-16 12-28 28-28Z"/><path d="M46 97h28M42 56h36" /></svg>
+        </a>
+        <a class="cat c3 reveal" href="#new">
+          <h3>Books &amp; vinyl</h3>
+          <small>Cookbooks · Fiction · Records</small>
+          <svg viewBox="0 0 120 120" fill="none" stroke="#211f1c" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M22 30h30c6 0 8 4 8 8v58c0-6-3-9-9-9H22V30ZM98 30H68c-6 0-8 4-8 8v58c0-6 3-9 9-9h29V30Z"/><path d="M31 44h16M31 54h16M70 44h18M70 54h18"/></svg>
+        </a>
+        <a class="cat c4 reveal" href="#new">
+          <h3>Kids &amp; toys</h3>
+          <small>Clothing · Books · Playtime</small>
+          <svg viewBox="0 0 120 120" fill="none" stroke="#211f1c" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><circle cx="60" cy="56" r="28"/><circle cx="39" cy="34" r="11"/><circle cx="81" cy="34" r="11"/><circle cx="50" cy="53" r="3" fill="#211f1c"/><circle cx="70" cy="53" r="3" fill="#211f1c"/><path d="M51 67c5 5 13 5 18 0M60 78v16M44 94h32"/></svg>
+        </a>
+        <a class="cat c5 reveal" href="#visit">
+          <h3>Furniture &amp; one-off finds</h3>
+          <small>Small furniture · Frames · Kitchenware · Curiosities</small>
+          <svg viewBox="0 0 120 120" fill="none" stroke="#f7f0e2" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M32 62V40c0-11 9-20 20-20h16c11 0 20 9 20 20v22"/><path d="M24 62h72v26H24zM32 88v16M88 88v16M24 74h72"/><path d="M45 20v18M75 20v18"/></svg>
+        </a>
+      </div>
+      <p class="cat-note">*Stock changes all the time. What you see here is a taste of the categories we carry, not a live inventory.</p>
+    </div>
+  </section>
+
+  <section class="section arrivals" id="new">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">New arrivals</span>
+          <h2>Just in. Going fast.</h2>
+        </div>
+        <p>Fresh finds land on the floor all the time. Here is a small taste of the kind of pieces that have just arrived. Pop in before your favourite disappears.</p>
+      </div>
+      <div class="arr-grid">
+        <article class="find f1 reveal">
+          <div class="find-art"><span class="find-tag">Just in</span>
+            <svg viewBox="0 0 120 120" fill="none" stroke="#211f1c" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M44 18 20 36l13 19 13-8v45h46V47l13 8 13-19-24-18c-3 9-9 14-18 14s-15-5-16-14Z"/><path d="M60 47v45M52 58h16M52 68h16"/></svg>
+          </div>
+          <h3>Rust chore jacket</h3>
+          <p>Soft cotton, roomy pockets and the kind of worn-in feel that takes years to earn.</p>
+          <span class="price">One-off · Size on request</span>
+        </article>
+        <article class="find f2 reveal">
+          <div class="find-art"><span class="find-tag">Just in</span>
+            <svg viewBox="0 0 120 120" fill="none" stroke="#211f1c" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M42 46h36l14 48H28l14-48Z"/><path d="M60 46V26M60 26c-2-8 5-14 13-11 0 8-5 12-13 11ZM34 94h52"/><path d="M44 60h32" stroke-dasharray="3 6"/></svg>
+          </div>
+          <h3>Pleated shade lamp</h3>
+          <p>A warm glow for a bedside table, reading corner or hallway console.</p>
+          <span class="price">One-off · Tested in store</span>
+        </article>
+        <article class="find f3 reveal">
+          <div class="find-art"><span class="find-tag">Just in</span>
+            <svg viewBox="0 0 120 120" fill="none" stroke="#211f1c" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M38 58V32c0-6 5-10 11-10h34c6 0 11 4 11 10v26"/><path d="M26 58h72v22H26zM26 80l-7 20M94 80l7 20M26 70h72"/><path d="M44 44h46"/></svg>
+          </div>
+          <h3>Teak lounge chair</h3>
+          <p>Solid frame, comfortable seat and a mid-century look that suits any stoep or lounge.</p>
+          <span class="price">One-off · Solid wood</span>
+        </article>
+        <article class="find f4 reveal">
+          <div class="find-art"><span class="find-tag">Just in</span>
+            <svg viewBox="0 0 120 120" fill="none" stroke="#211f1c" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M20 32h34c5 0 8 3 8 8v55c0-5-3-8-8-8H20V32ZM100 40H74c-5 0-8 3-8 8v47c0-3 3-5 7-5h27V40Z"/><path d="M29 46h17M29 56h17M29 66h17M76 54h15M76 64h15"/><path d="M84 30v10M78 36l6-6 6 6"/></svg>
+          </div>
+          <h3>Cookbook stack</h3>
+          <p>A small bundle of kitchen classics for slow Sundays and ambitious dinner plans.</p>
+          <span class="price">Bundle · Titles vary</span>
+        </article>
+      </div>
+      <div class="arr-foot reveal">
+        <p>These are example pieces for the demo. For today’s real arrivals, call the store or come and browse — the floor changes often.</p>
+        <a class="btn btn-paper" href="tel:+264817502876">Ask what’s in store</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Come say hello</span>
+          <h2>Find your next favourite thing.</h2>
+        </div>
+        <p style="color:#ead9dd">We are on Macadam Street in the Southern Industrial Area. Bring a friend, take your time and enjoy the hunt.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-col reveal">
+          <h3>Find the store</h3>
+          <p>Macadam Street,<br>Southern Industrial Area,<br>Windhoek, Namibia</p>
+          <p>Call us if you need a landmark or directions:</p>
+          <a class="big" href="tel:+264817502876">+264 81 750 2876</a>
+          <p style="margin-top:16px">Prefer email? We would love to hear from you.</p>
+          <a class="big" style="font-size:1.08rem;letter-spacing:-.01em;overflow-wrap:anywhere" href="mailto:2ndhandconceptstore@gmail.com">2ndhandconceptstore@gmail.com</a>
+          <div class="visit-actions">
+            <a class="btn btn-lime" href="https://www.google.com/maps/search/?api=1&amp;query=2nd+Hand+Concept+Store%2C+Macadam+Street%2C+Southern+Industrial+Area%2C+Windhoek" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn-paper" href="tel:+264817502876">Call the store</a>
+          </div>
+        </div>
+        <div class="visit-col reveal">
+          <h3>Opening hours</h3>
+          <ul class="hours">
+            <li><span>Monday – Friday</span><span>09:00 – 17:30</span></li>
+            <li><span>Saturday</span><span>09:00 – 14:00</span></li>
+            <li><span>Sunday</span><span>Closed</span></li>
+            <li><span>Public holidays</span><span>Closed</span></li>
+          </ul>
+          <p class="demo-small">Demo hours for this proposal. Please confirm current trading hours before you visit.</p>
+          <div class="visit-map" aria-label="Illustrative map to the store">
+            <svg viewBox="0 0 420 170" role="img" aria-label="Illustrative map to Macadam Street in the Southern Industrial Area">
+              <rect width="420" height="170" fill="#f4ebd8"/>
+              <g fill="#e3d6be"><rect x="18" y="18" width="86" height="48"/><rect x="136" y="16" width="92" height="50"/><rect x="282" y="18" width="112" height="48"/><rect x="26" y="108" width="98" height="44"/><rect x="166" y="110" width="88" height="42"/><rect x="302" y="108" width="92" height="44"/></g>
+              <path d="M0 88h420" stroke="#fffaf0" stroke-width="25"/><path d="M250 0v170" stroke="#fffaf0" stroke-width="19"/><path d="M0 88h420" stroke="#5b2231" stroke-width="1.2" stroke-dasharray="7 8"/>
+              <text x="16" y="82" font-family="Courier New" font-size="11" font-weight="700" fill="#5b2231" letter-spacing="1.5">MACADAM STREET</text>
+              <g transform="translate(250 88)"><circle r="27" fill="#3557d6" opacity=".18"/><rect x="-13" y="-13" width="26" height="26" rx="5" fill="#5b2231"/><text x="0" y="5" text-anchor="middle" font-family="Arial Black" font-size="13" fill="#d7ef7c">2</text></g>
+              <text x="272" y="110" font-family="Courier New" font-size="10" font-weight="700" fill="#211f1c">YOU’RE HERE</text>
+              <text x="250" y="160" text-anchor="middle" font-family="Courier New" font-size="8.5" fill="#6d655b" letter-spacing="1">SOUTHERN INDUSTRIAL AREA · NOT TO SCALE</text>
+            </svg>
+          </div>
+        </div>
+        <div class="visit-col reveal">
+          <h3>Good to know</h3>
+          <p><strong style="color:#fff">New stock, all the time.</strong> Pieces come in regularly and many are one-offs. If something catches your eye, do not wait too long.</p>
+          <p><strong style="color:#fff">What we look for.</strong> Quality clothing, interesting homeware, useful kitchen pieces, books, records and furniture with life left in it.</p>
+          <p><strong style="color:#fff">Bring a bag.</strong> You never know what you will leave with. Friendly faces and unhurried browsing are part of the deal.</p>
+          <div class="visit-actions">
+            <a class="btn btn-lime" href="mailto:2ndhandconceptstore@gmail.com?subject=Enquiry%20via%20website">Email the store</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="built" aria-label="Website credit">
+    <div class="wrap built-in">
+      <div>
+        <h3>Built by Kandjii Marketing</h3>
+        <p>This is a demo website for 2nd Hand Concept Store. Kandjii Marketing builds websites and runs ads for Namibian businesses. Want a site like this for your business?</p>
+      </div>
+      <div class="built-actions">
+        <a class="btn btn-paper" href="mailto:info@kandjiimarketing.com">info@kandjiimarketing.com</a>
+        <a class="btn btn-wine" style="color:#fff" href="https://wa.me/264813833738?text=Hello%20Kandjii%20Marketing%2C%20I%20saw%20the%202nd%20Hand%20Concept%20Store%20demo%20website." target="_blank" rel="noopener">WhatsApp +264 81 383 3738</a>
+        <a class="btn btn-paper" href="../">All demos</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> 2nd Hand Concept Store · Macadam Street, Southern Industrial Area, Windhoek</span>
+    <span>Demo website prepared by <a href="../">Kandjii Marketing</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
+  const burger=document.getElementById('burger'), list=document.getElementById('nav-list');
+  burger.addEventListener('click',()=>{const open=list.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{list.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.07});items.forEach(el=>io.observe(el));}else{items.forEach(el=>el.classList.add('in'));}
+})();
+</script>
+</body>
+</html>

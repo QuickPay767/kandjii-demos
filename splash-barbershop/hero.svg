@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration: bold city-centre barbershop graphic with skyline, yellow stripes and scissors">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0c0e"/><stop offset="1" stop-color="#18181d"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#f5d90a" opacity=".5"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#night)"/>
+  <!-- diagonal hazard stripes -->
+  <g opacity=".95">
+    <path d="M840 0 L1200 0 L1200 150 L760 150 Z" fill="#f5d90a"/>
+    <path d="M900 190 L1200 190 L1200 260 L860 260 Z" fill="#22d3ee"/>
+    <path d="M0 690 L440 690 L390 800 L0 800 Z" fill="#f5d90a"/>
+  </g>
+  <!-- halftone corner -->
+  <rect x="760" y="300" width="440" height="360" fill="url(#dots)"/>
+  <!-- skyline -->
+  <g fill="#24242c" stroke="#3a3a46" stroke-width="2">
+    <rect x="60" y="470" width="110" height="330"/><rect x="180" y="400" width="90" height="400"/><rect x="280" y="520" width="130" height="280"/>
+    <rect x="620" y="430" width="100" height="370"/><rect x="730" y="500" width="80" height="300"/><rect x="1040" y="470" width="120" height="330"/>
+  </g>
+  <g fill="#f5d90a">
+    <rect x="82" y="500" width="16" height="16"/><rect x="112" y="500" width="16" height="16"/><rect x="82" y="536" width="16" height="16"/><rect x="142" y="536" width="16" height="16"/>
+    <rect x="200" y="430" width="16" height="16"/><rect x="232" y="430" width="16" height="16"/><rect x="200" y="470" width="16" height="16"/>
+    <rect x="642" y="462" width="16" height="16"/><rect x="676" y="462" width="16" height="16"/><rect x="676" y="502" width="16" height="16"/>
+    <rect x="1062" y="500" width="16" height="16"/><rect x="1100" y="500" width="16" height="16"/><rect x="1100" y="540" width="16" height="16"/>
+  </g>
+  <!-- big scissors -->
+  <g transform="translate(520 400) rotate(-24)" fill="none" stroke="#22d3ee" stroke-width="18">
+    <circle cx="-108" cy="152" r="48"/><circle cx="108" cy="152" r="48"/>
+    <path d="M-80 120 L60 -150 L116 -196 L108 -150 L-58 150 Z" stroke-width="0"/>
+    <path d="M-80 120 L96 -176 L112 -158 L-40 152 Z" fill="#22d3ee" stroke="none"/>
+    <path d="M80 120 L-96 -176 L-112 -158 L40 152 Z" fill="#f5d90a" stroke="none"/>
+    <circle cx="0" cy="78" r="14" fill="#0c0c0e" stroke="#fff" stroke-width="6"/>
+  </g>
+  <!-- text -->
+  <text x="70" y="190" font-family="'Arial Black', Arial, sans-serif" font-size="160" letter-spacing="-4" fill="#ffffff">SPLASH</text>
+  <text x="76" y="258" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="36" letter-spacing="10" fill="#f5d90a">BARBERSHOP</text>
+  <rect x="74" y="292" width="470" height="4" fill="#22d3ee"/>
+  <text x="74" y="348" font-family="'Courier New', Courier, monospace" font-size="26" fill="#d8d8de">414 INDEPENDENCE AVE · WINDHOEK CITY CENTRE</text>
+</svg>

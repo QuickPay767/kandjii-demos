@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Truter Architectural Designs | Architecture &amp; Drawings in Windhoek</title>
+<meta name="description" content="A Truter Architectural Designs is an architecture practice at 5 Ballot Street, Windhoek. Design, architectural drawings and approvals support. Call +264 61 401 750.">
+<meta name="theme-color" content="#22231f">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2322231f'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='32' text-anchor='middle' fill='%23ece6da'%3EAT%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ivory:#f3efe7;--ivory-2:#e8e2d6;--ink:#22231f;--muted:#6f6c63;--sage:#7f846d;--ochre:#b4864f;--line:rgba(34,35,31,.18);--serif:Georgia,'Times New Roman',serif;--sans:'Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{width:min(1220px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.025em}
+h1{font-size:clamp(3.1rem,7vw,6.7rem)}
+h2{font-size:clamp(2.3rem,4.6vw,4.2rem)}
+h3{font-size:clamp(1.4rem,2.4vw,2rem)}
+p{font-size:1rem}
+.label{font-family:var(--sans);font-size:.65rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.label::before{content:"";width:28px;height:1px;background:var(--ochre)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:15px 24px;border:1px solid var(--ink);transition:.25s;background:transparent}
+.btn:hover{background:var(--ink);color:var(--ivory)}
+.btn.dark{background:var(--ink);color:var(--ivory)}
+.btn.dark:hover{background:var(--ochre);border-color:var(--ochre)}
+.btn.light{border-color:rgba(243,239,231,.5);color:var(--ivory)}
+.btn.light:hover{background:var(--ivory);color:var(--ink)}
+.btn.ochre{background:var(--ochre);border-color:var(--ochre);color:#fff}
+.btn.ochre:hover{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--ochre);outline-offset:4px}
+
+/* Header */
+.head{position:sticky;top:0;z-index:80;background:rgba(243,239,231,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-in{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{width:38px;height:38px;border:1px solid var(--ink);display:grid;place-items:center;font-family:var(--serif);font-size:1rem;letter-spacing:-.04em}
+.logo b{display:block;font-family:var(--serif);font-weight:400;font-size:1.22rem;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:.54rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav{display:flex;align-items:center;gap:34px}
+.nav ul{display:flex;list-style:none;gap:32px}
+.nav ul a{font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 0;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--ochre);transition:.25s}
+.nav ul a:hover::after{width:100%}
+.nav .btn{padding:12px 18px;font-size:.62rem}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--ink);background:none;align-items:center;justify-content:center}
+.burger svg{width:21px;height:21px}
+
+/* Hero */
+.hero{padding:62px 0 0}
+.hero-top{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:end;margin-bottom:46px}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.hero-aside{padding-bottom:10px}
+.hero-aside p{color:var(--muted);font-size:1.04rem;margin-bottom:24px;max-width:340px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero-figure{position:relative}
+.hero-figure img{width:100%;height:clamp(360px,55vw,690px);object-fit:cover}
+.hero-figure figcaption{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:13px;font-size:.64rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.hero-figure figcaption span:last-child{font-family:var(--serif);font-style:italic;letter-spacing:0;text-transform:none;font-size:.9rem;font-weight:400}
+.hero-index{position:absolute;left:22px;bottom:22px;background:var(--ivory);padding:16px 19px;max-width:260px}
+.hero-index small{display:block;font-size:.56rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.hero-index strong{font-family:var(--serif);font-weight:400;font-size:1.25rem;line-height:1.2;display:block;margin-top:4px}
+
+/* Statement */
+.statement{padding:108px 0 96px}
+.statement-grid{display:grid;grid-template-columns:.42fr .58fr;gap:60px}
+.statement h2{font-size:clamp(2.2rem,4.4vw,4rem)}
+.statement h2 em{font-style:italic;color:var(--sage)}
+.statement-copy p{color:#54524b;font-size:1.12rem;line-height:1.8;margin-bottom:20px;max-width:620px}
+.statement-copy .sig{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--ink);margin-top:30px}
+
+/* Portfolio */
+.portfolio{padding:0 0 108px}
+.port-head{display:flex;justify-content:space-between;align-items:end;gap:26px;flex-wrap:wrap;border-top:1px solid var(--ink);padding-top:26px;margin-bottom:40px}
+.port-head h2{font-size:clamp(2.4rem,5vw,4.5rem)}
+.port-head p{max-width:360px;color:var(--muted);font-size:.92rem}
+.port-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px 40px;align-items:start}
+.project{display:block}
+.project:nth-child(even){margin-top:72px}
+.project-img{overflow:hidden;background:var(--ivory-2);position:relative}
+.project-img img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.project:hover .project-img img{transform:scale(1.045)}
+.project-img.tall img{aspect-ratio:4/4.4}
+.project-img.blue{aspect-ratio:4/3;display:grid;place-items:center;background:#d9d7c8}
+.project-img.blue svg{width:100%;height:100%}
+.project-meta{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-top:16px}
+.project-meta h3{font-size:clamp(1.4rem,2.2vw,1.85rem)}
+.project-meta span{font-size:.6rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--ochre);white-space:nowrap}
+.project p{color:var(--muted);font-size:.88rem;margin-top:5px;max-width:520px}
+.crop-a img{object-position:55% 62%}
+.crop-b img{object-position:20% 68%}
+.crop-c img{object-position:74% 42%}
+.port-note{font-size:.76rem;color:var(--muted);margin-top:36px;font-style:italic}
+
+/* Services */
+.services{background:var(--ink);color:var(--ivory);padding:100px 0}
+.services .label{color:#aaa698}.services .label::before{background:var(--ochre)}
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:54px}
+.svc-head h2 em{font-style:italic;color:#bcb8a7}
+.svc-head p{color:#a8a598;font-size:1rem;max-width:440px;justify-self:end}
+.svc-list{border-top:1px solid rgba(243,239,231,.22)}
+.svc-item{display:grid;grid-template-columns:70px 1fr 1.1fr;gap:30px;padding:32px 0;border-bottom:1px solid rgba(243,239,231,.22);align-items:start}
+.svc-item .n{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ochre)}
+.svc-item h3{font-size:clamp(1.7rem,3vw,2.5rem)}
+.svc-item p{color:#b6b2a5;font-size:.95rem;max-width:500px}
+.svc-item p b{color:var(--ivory);font-weight:400}
+.svc-bottom{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:40px}
+.svc-bottom p{color:#a8a598;font-size:.9rem;max-width:600px}
+
+/* Process strip */
+.process{background:var(--ivory-2);border-bottom:1px solid var(--line)}
+.proc{display:grid;grid-template-columns:repeat(4,1fr)}
+.proc div{padding:34px 26px 34px 0}
+.proc div+div{padding-left:26px;border-left:1px solid var(--line)}
+.proc small{font-size:.58rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre);display:block;margin-bottom:8px}
+.proc h3{font-size:1.45rem;margin-bottom:5px}
+.proc p{font-size:.84rem;color:var(--muted);line-height:1.6}
+
+/* Contact */
+.contact{padding:100px 0 110px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,100px);align-items:start}
+.contact-info h2{margin-bottom:22px}
+.contact-info h2 em{font-style:italic;color:var(--sage)}
+.contact-info>p{color:var(--muted);margin-bottom:34px;max-width:380px}
+.details{list-style:none;border-top:1px solid var(--line)}
+.details li{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.details small{font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.details a,.details span{font-family:var(--serif);font-size:1.12rem;line-height:1.4;overflow-wrap:anywhere}
+.details a:hover{color:var(--ochre)}
+.form-wrap{background:var(--ivory-2);padding:clamp(26px,4vw,46px)}
+.form-wrap h3{font-size:1.9rem;margin-bottom:8px}
+.form-wrap>p{font-size:.86rem;color:var(--muted);margin-bottom:26px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:20px}
+.field label{font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.field textarea{background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:9px 0 11px;font-size:.96rem;font-family:var(--serif)}
+.field textarea{min-height:88px;resize:vertical;border:1px solid var(--line);padding:11px;background:rgba(255,255,255,.35)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ochre);box-shadow:0 1px 0 var(--ochre)}
+.form-note{font-size:.76rem;color:var(--muted);margin-bottom:18px}
+.form-msg{margin-top:16px;padding:13px 15px;border:1px solid var(--sage);font-size:.84rem;background:rgba(255,255,255,.35)}
+.form-msg a{font-weight:700;text-decoration:underline}
+
+/* Built + footer */
+.built{padding:46px 0;background:var(--ivory-2);border-top:1px solid var(--line)}
+.built-in{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.built h3{font-size:1.9rem;margin-bottom:4px}
+.built p{font-size:.86rem;color:var(--muted);max-width:560px}
+.built-actions{display:flex;flex-wrap:wrap;gap:10px}
+.built-actions .btn{padding:12px 16px;font-size:.6rem}
+footer{background:var(--ink);color:#9e9a8d;padding:24px 0;font-size:.68rem;letter-spacing:.04em}
+.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.foot a{color:#d8c8ae;font-weight:700}
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:940px){
+ .hero-top{grid-template-columns:1fr;gap:26px}
+ .statement-grid,.contact-grid{grid-template-columns:1fr}
+ .svc-head{grid-template-columns:1fr}
+ .svc-head p{justify-self:start}
+ .port-grid{gap:52px 26px}
+ .project:nth-child(even){margin-top:44px}
+ .proc{grid-template-columns:1fr 1fr}
+ .proc div:nth-child(3){border-left:0;padding-left:0}
+ .proc div:nth-child(n+3){border-top:1px solid var(--line)}
+ .nav ul{display:none}
+ .burger{display:inline-flex}
+ .nav{position:relative}
+ .nav ul.open{display:flex;position:absolute;right:0;top:52px;background:var(--ivory);border:1px solid var(--ink);padding:14px 20px;flex-direction:column;gap:2px;min-width:220px;z-index:60;box-shadow:8px 8px 0 rgba(34,35,31,.15)}
+ .nav ul.open a{display:block;padding:10px 2px}
+}
+@media (max-width:680px){
+ .wrap{width:min(100% - 34px,1220px)}
+ .head-in{height:72px}
+ .logo b{font-size:1.04rem}.logo small{font-size:.48rem}
+ .nav .btn{display:none}
+ .hero{padding-top:38px}
+ .hero-figure img{height:clamp(300px,90vw,480px)}
+ .hero-index{left:12px;bottom:12px;padding:12px 14px;max-width:210px}
+ .hero-index strong{font-size:1.05rem}
+ .statement{padding:72px 0 66px}
+ .portfolio{padding-bottom:76px}
+ .port-grid{grid-template-columns:1fr;gap:40px}
+ .project:nth-child(even){margin-top:0}
+ .services,.contact{padding:74px 0}
+ .svc-item{grid-template-columns:38px 1fr;gap:12px;padding:24px 0}
+ .svc-item p{grid-column:2/3}
+ .proc{grid-template-columns:1fr}
+ .proc div,.proc div+div{padding:24px 0;border-left:0;border-top:1px solid var(--line)}
+ .proc div:first-child{border-top:0}
+ .frow{grid-template-columns:1fr;gap:0}
+ .details li{grid-template-columns:80px 1fr}
+ .built-actions{width:100%}
+ .built-actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head" id="top">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="A Truter Architectural Designs home">
+      <span class="logo-mark">AT</span>
+      <span><b>A Truter Architectural Designs</b><small>Architecture · Windhoek, Namibia</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="#work">Selected work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn dark" href="#contact">Start a project</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div>
+          <span class="label">A Truter Architectural Designs</span>
+          <h1>Spaces with a <em>sense of place.</em></h1>
+        </div>
+        <div class="hero-aside">
+          <p>Thoughtful architecture for Namibian homes, businesses and the people who live and work in them.</p>
+          <div class="hero-actions"><a class="btn dark" href="#work">View selected work</a><a class="btn" href="#contact">Discuss your project</a></div>
+        </div>
+      </div>
+      <figure class="hero-figure reveal">
+        <img src="hero.webp" alt="Contemporary Namibian house with white plaster walls, stone screen and a mountain beyond" fetchpriority="high">
+        <div class="hero-index"><small>Concept study · 01</small><strong>Desert House, Windhoek</strong></div>
+        <figcaption><span>Light · Shade · Landscape</span><span>Design that belongs to its surroundings.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="statement">
+    <div class="wrap statement-grid">
+      <div class="reveal"><span class="label">The practice</span><h2>Good design begins with <em>listening.</em></h2></div>
+      <div class="statement-copy reveal">
+        <p>Every site is different. Every client has their own way of living or working. Our job is to understand that first, then shape a building around it — one that feels natural, works hard and ages well.</p>
+        <p>Based at 5 Ballot Street in Windhoek, A Truter Architectural Designs works with homeowners, businesses and property developers from the first sketch through to the drawings and approvals needed to build.</p>
+        <p class="sig">Clear thinking. Careful drawing. A home that feels like yours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio" id="work">
+    <div class="wrap">
+      <div class="port-head reveal">
+        <div><span class="label">Selected work</span><h2>Studies in living well.</h2></div>
+        <p>A selection of residential and small-scale projects that show how we think about space, light and the Namibian landscape.</p>
+      </div>
+      <div class="port-grid">
+        <a class="project reveal" href="#contact">
+          <div class="project-img tall crop-a"><img src="hero.webp" alt="Desert House concept — living wing opening onto a timber veranda" loading="lazy"></div>
+          <div class="project-meta"><h3>Desert House</h3><span>Residential · Concept</span></div>
+          <p>A low-slung family home shaped around a shaded veranda, with thick walls, deep openings and a stone spine that anchors the living spaces.</p>
+        </a>
+        <a class="project reveal" href="#contact">
+          <div class="project-img blue" role="img" aria-label="Artist's impression plan of the Courtyard Pavilion concept">
+            <svg viewBox="0 0 520 440" aria-hidden="true">
+              <rect width="520" height="440" fill="#d9d7c8"/>
+              <g stroke="#7f846d" stroke-width="1" opacity=".45"><path d="M0 60h520M0 120h520M0 180h520M0 240h520M0 300h520M0 360h520M0 420h520M60 0v440M120 0v440M180 0v440M240 0v440M300 0v440M360 0v440M420 0v440M480 0v440"/></g>
+              <g fill="none" stroke="#22231f" stroke-width="3"><path d="M110 110h300v220H110zM140 140h240v90H140zM140 260h100v40H140zM270 260h110v40H270z"/><path d="M110 110l40 30M410 110l-40 30M110 330l40-30M410 330l-40-30" stroke-width="1.5"/><circle cx="350" cy="286" r="36" stroke-width="1.5"/><path d="M350 250v72M314 286h72" stroke-width="1"/></g>
+              <g font-family="Helvetica, Arial" font-size="10" letter-spacing="2" fill="#22231f"><text x="140" y="128">COURTYARD</text><text x="140" y="274">STUDY</text><text x="270" y="274">LIVING</text><text x="110" y="70">CONCEPT PLAN · 1:100</text></g>
+              <g transform="translate(466 388)"><circle r="19" fill="#22231f"/><path d="M0-9l5 11h-10Z" fill="#f3efe7"/><text x="0" y="13" text-anchor="middle" font-family="Helvetica" font-size="7" font-weight="700" fill="#fff">N</text></g>
+            </svg>
+          </div>
+          <div class="project-meta"><h3>Courtyard Pavilion</h3><span>Small commercial · Concept</span></div>
+          <p>A compact studio and meeting space arranged around a planted courtyard, where the plan itself becomes the client’s wayfinding.</p>
+        </a>
+        <a class="project reveal" href="#contact">
+          <div class="project-img blue" role="img" aria-label="Artist's impression elevation drawing of the Hillcrest Residence concept">
+            <svg viewBox="0 0 520 390" aria-hidden="true">
+              <rect width="520" height="390" fill="#d3d2c3"/>
+              <path d="M0 300C120 250 180 282 270 258s150-42 250-10v142H0Z" fill="#b8b7a4"/>
+              <g fill="none" stroke="#22231f" stroke-width="2.5"><path d="M66 300V182h220v118M286 230h168v70M66 182l110-42 110 42M330 230V196h80v34"/><path d="M96 300V210h70v90M300 254h58v46M388 252h40v48" stroke-width="1.6"/><path d="M344 196v34M396 196v34" stroke-width="1"/></g>
+              <g fill="#7f846d"><rect x="96" y="210" width="16" height="90"/><rect x="124" y="210" width="42" height="90" opacity=".55"/></g>
+              <g stroke="#22231f" stroke-width="1" opacity=".4"><path d="M40 300h440M40 328h440M40 356h440"/></g>
+              <g font-family="Helvetica, Arial" font-size="10" letter-spacing="2" fill="#22231f"><text x="66" y="122">NORTH ELEVATION · CONCEPT STUDY</text><text x="66" y="342">HILLCREST RESIDENCE · WINDHOEK</text></g>
+            </svg>
+          </div>
+          <div class="project-meta"><h3>Hillcrest Residence</h3><span>Residential · Concept</span></div>
+          <p>A hillside home composed as a simple white volume, with a far-reaching view framed from the main living room.</p>
+        </a>
+        <a class="project reveal" href="#contact">
+          <div class="project-img crop-b"><img src="hero.webp" alt="Detail of the shaded timber veranda and stone wall of the Garden Studio concept" loading="lazy"></div>
+          <div class="project-meta"><h3>Garden Studio</h3><span>Work &amp; retreat · Concept</span></div>
+          <p>A quiet garden room for focused work or guests. Timber, stone and filtered light do most of the talking.</p>
+        </a>
+      </div>
+      <p class="port-note">The projects above are concept studies created for this demo. They can be replaced with your own completed work and drawings.</p>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="svc-head reveal">
+        <div><span class="label">Services</span><h2>From first idea to <em>approved drawings.</em></h2></div>
+        <p>A clear, three-part service. Use one part on its own, or let us guide the whole journey from brief to building.</p>
+      </div>
+      <div class="svc-list">
+        <div class="svc-item reveal">
+          <span class="n">01</span>
+          <h3>Design</h3>
+          <p><b>We start with how you want to live or work.</b> Site visits, a design brief, concept options and conversation about light, space, budget and the way the building sits in its surroundings.</p>
+        </div>
+        <div class="svc-item reveal">
+          <span class="n">02</span>
+          <h3>Drawings</h3>
+          <p><b>Clear, coordinated drawings for building.</b> Floor plans, elevations, sections and the construction details your contractor needs to price and build the project properly.</p>
+        </div>
+        <div class="svc-item reveal">
+          <span class="n">03</span>
+          <h3>Approvals</h3>
+          <p><b>Support through the paperwork.</b> We prepare and submit the drawings and information needed for municipal approval, and help you respond to any queries along the way.</p>
+        </div>
+      </div>
+      <div class="svc-bottom reveal">
+        <p>Not sure which service you need? Send us a short description of your project and we will advise on the right starting point.</p>
+        <a class="btn ochre" href="#contact">Enquire about your project</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" aria-label="How we work">
+    <div class="wrap proc">
+      <div><small>Step 01</small><h3>Listen</h3><p>We talk about your needs, your site, your budget and what success looks like.</p></div>
+      <div><small>Step 02</small><h3>Draw</h3><p>We test ideas on paper and in section, then develop the strongest direction with you.</p></div>
+      <div><small>Step 03</small><h3>Refine</h3><p>We adjust the design until the spaces, materials and cost feel right.</p></div>
+      <div><small>Step 04</small><h3>Submit</h3><p>We finalise the drawings and support you through the approval process.</p></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-info reveal">
+        <span class="label">Get in touch</span>
+        <h2>Tell us about your <em>project.</em></h2>
+        <p>Whether you have a site, a rough idea or finished plans that need input, we would like to hear from you.</p>
+        <ul class="details">
+          <li><small>Studio</small><span>5 Ballot Street, Windhoek, Namibia</span></li>
+          <li><small>Phone</small><a href="tel:+26461401750">+264 61 401 750</a></li>
+          <li><small>Email</small><a href="mailto:truts@africaonline.com.na">truts@africaonline.com.na</a></li>
+        </ul>
+      </div>
+      <form class="form-wrap reveal" id="contact-form" novalidate>
+        <h3>Project enquiry</h3>
+        <p>Tell us a little about what you have in mind. Fields marked * are needed.</p>
+        <div class="frow">
+          <div class="field"><label for="name">Your name *</label><input id="name" name="name" data-label="Name" autocomplete="name" required placeholder="Full name"></div>
+          <div class="field"><label for="phone">Phone *</label><input id="phone" name="phone" data-label="Phone" type="tel" autocomplete="tel" required placeholder="+264 ..."></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" data-label="Email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="service">What do you need?</label><select id="service" name="service" data-label="Service needed"><option>Design only</option><option>Drawings only</option><option>Approvals support</option><option>Design, drawings &amp; approvals</option><option>Not sure yet</option></select></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="type">Project type</label><select id="type" name="project_type" data-label="Project type"><option>New home</option><option>Renovation / extension</option><option>Small commercial / office</option><option>Other</option></select></div>
+          <div class="field"><label for="site">Site location</label><input id="site" name="site" data-label="Site location" placeholder="Suburb / town"></div>
+        </div>
+        <div class="field"><label for="msg">About the project</label><textarea id="msg" name="message" data-label="Project notes" placeholder="What are you hoping to build? Where are you in the process? Any timing or budget notes?"></textarea></div>
+        <p class="form-note">This demo form prepares an email to truts@africaonline.com.na in your own email app. Nothing is stored on this website.</p>
+        <button class="btn dark" type="submit">Send project enquiry</button>
+        <div class="form-msg" id="contact-form-msg" hidden role="status"><span>Opening your email app…</span> If nothing happens, <a href="mailto:truts@africaonline.com.na">email us directly</a>.</div>
+      </form>
+    </div>
+  </section>
+
+  <section class="built" aria-label="Website credit">
+    <div class="wrap built-in">
+      <div>
+        <h3>Built by Kandjii Marketing</h3>
+        <p>This is a demo website for A Truter Architectural Designs. Kandjii Marketing builds websites and runs ads for Namibian businesses. Want a site like this for your practice?</p>
+      </div>
+      <div class="built-actions">
+        <a class="btn dark" href="mailto:info@kandjiimarketing.com">info@kandjiimarketing.com</a>
+        <a class="btn ochre" href="https://wa.me/264813833738?text=Hello%20Kandjii%20Marketing%2C%20I%20saw%20the%20A%20Truter%20Architectural%20Designs%20demo%20website." target="_blank" rel="noopener">WhatsApp +264 81 383 3738</a>
+        <a class="btn" href="../">All demos</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> A Truter Architectural Designs · 5 Ballot Street, Windhoek</span>
+    <span>Demo website prepared by <a href="../">Kandjii Marketing</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
+  const burger=document.getElementById('burger'), list=document.getElementById('nav-list');
+  burger.addEventListener('click',()=>{const open=list.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{list.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.07});items.forEach(el=>io.observe(el));}else{items.forEach(el=>el.classList.add('in'));}
+  const form=document.getElementById('contact-form'), msg=document.getElementById('contact-form-msg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); if(!form.checkValidity()){form.reportValidity();return;}
+    const lines=[];
+    for(const el of form.elements){if(!el.name||el.type==='submit')continue;const v=(el.value||'').trim();if(v)lines.push((el.dataset.label||el.name)+': '+v);}
+    const link='mailto:truts@africaonline.com.na?subject='+encodeURIComponent('Architectural enquiry via website – '+form.name.value)+'&body='+encodeURIComponent(lines.join('\n'));
+    msg.hidden=false; msg.querySelector('a').href=link; window.location.href=link;
+  });
+})();
+</script>
+</body>
+</html>

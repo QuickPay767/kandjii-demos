@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration: classic gentleman's barber crest with barber pole, moustache and brass frame">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a1219"/><stop offset=".6" stop-color="#571a25"/><stop offset="1" stop-color="#2a0d12"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d9a0"/><stop offset=".5" stop-color="#c49a55"/><stop offset="1" stop-color="#8d6a32"/></linearGradient>
+    <pattern id="tile" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#f3e8d4"/><rect width="30" height="30" fill="#2a1014"/><rect x="30" y="30" width="30" height="30" fill="#2a1014"/></pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <!-- checkered floor strip -->
+  <rect y="600" width="1200" height="200" fill="url(#tile)" opacity=".92"/>
+  <rect y="592" width="1200" height="10" fill="url(#brass)"/>
+  <!-- arch frame -->
+  <path d="M330 590 V300 a210 210 0 0 1 420 0 V590 Z" fill="#f3e8d4" opacity=".07"/>
+  <path d="M330 590 V300 a210 210 0 0 1 420 0 V590" fill="none" stroke="url(#brass)" stroke-width="4"/>
+  <!-- barber pole left -->
+  <g transform="translate(150 220)">
+    <rect x="0" y="0" width="86" height="330" rx="43" fill="#f6efe2"/>
+    <clipPath id="pole"><rect x="0" y="0" width="86" height="330" rx="43"/></clipPath>
+    <g clip-path="url(#pole)">
+      <g fill="#b22b36"><path d="M-30 40 L116 -10 V40 L-30 90Z"/><path d="M-30 130 L116 80 V130 L-30 180Z"/><path d="M-30 220 L116 170 V220 L-30 270Z"/><path d="M-30 310 L116 260 V310 L-30 360Z"/></g>
+      <g fill="#2c4a7a"><path d="M-30 85 L116 35 V60 L-30 110Z"/><path d="M-30 175 L116 125 V150 L-30 200Z"/><path d="M-30 265 L116 215 V240 L-30 290Z"/></g>
+    </g>
+    <rect x="-14" y="-24" width="114" height="30" rx="10" fill="url(#brass)"/>
+    <rect x="-14" y="326" width="114" height="34" rx="10" fill="url(#brass)"/>
+    <circle cx="43" cy="-36" r="18" fill="url(#brass)"/>
+  </g>
+  <!-- crest -->
+  <g transform="translate(540 330)">
+    <text x="0" y="-6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="126" fill="url(#brass)" letter-spacing="6">M · D</text>
+    <text x="0" y="58" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#f3e8d4">Mister Dapper</text>
+    <text x="0" y="104" text-anchor="middle" font-family="'Trebuchet MS', Verdana, sans-serif" font-size="23" letter-spacing="11" fill="#e8c98b">BARBERSHOP</text>
+    <!-- moustache -->
+    <g transform="translate(0 148)" fill="url(#brass)">
+      <path d="M0 8 C -20 -22 -64 -24 -84 6 C -62 -2 -36 4 -14 24 C -8 20 -3 20 0 26 Z"/>
+      <path d="M0 8 C 20 -22 64 -24 84 6 C 62 -2 36 4 14 24 C 8 20 3 20 0 26 Z"/>
+    </g>
+    <g stroke="url(#brass)" stroke-width="2" fill="none" opacity=".85">
+      <path d="M-210 110 q-30 -16 -44 -44"/><path d="M210 110 q30 -16 44 -44"/>
+    </g>
+  </g>
+  <!-- scissors right -->
+  <g transform="translate(1010 330) rotate(14)" stroke="url(#brass)" stroke-width="12" fill="none">
+    <circle cx="-60" cy="120" r="34"/><circle cx="60" cy="120" r="34"/>
+    <path d="M-42 98 L80 -120"/><path d="M42 98 L-80 -120"/>
+    <circle cx="0" cy="62" r="8" fill="url(#brass)" stroke="none"/>
+  </g>
+  <!-- text -->
+  <text x="600" y="706" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#2a1014">Old-fashioned service. Sharp, modern finish.</text>
+  <text x="600" y="756" text-anchor="middle" font-family="'Trebuchet MS', Verdana, sans-serif" font-size="22" letter-spacing="8" fill="#4b2228">SAM NUJOMA DR · LUDWIGSDORF · WINDHOEK</text>
+</svg>

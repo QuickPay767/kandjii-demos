@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGRIVET International Namibia | Animal Health &amp; Veterinary Supplies</title>
+<meta name="description" content="AGRIVET International Namibia supplies animal health products, veterinary supplies and farm essentials from 14 Brock Street, Windhoek. Browse product ranges and send an order enquiry.">
+<meta name="theme-color" content="#1c5138">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c5138'/%3E%3Cpath d='M18 44c0-16 12-26 28-26 1 15-7 28-24 30M18 46c6-8 13-13 21-17' fill='none' stroke='%23a9cb65' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{--forest:#1c5138;--forest-deep:#123a28;--leaf:#a9cb65;--gold:#e2ad3a;--cream:#f8f5ec;--paper:#fffdf7;--ink:#21312a;--muted:#66736b;--line:rgba(28,81,56,.16);--serif:Georgia,'Times New Roman',serif;--sans:'Trebuchet MS',Verdana,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.68;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{width:min(1180px,calc(100% - 44px));margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06;letter-spacing:-.02em}
+h1{font-size:clamp(2.8rem,6.5vw,5.6rem)}
+h2{font-size:clamp(2.2rem,4.8vw,3.9rem)}
+h3{font-size:clamp(1.3rem,2.2vw,1.66rem)}
+p{font-size:1rem}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--forest);margin-bottom:18px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);border-bottom:2px solid var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border:1px solid transparent;border-radius:4px;font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;transition:.22s;white-space:nowrap}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-green{background:var(--forest);color:#fff}
+.btn-green:hover{background:var(--forest-deep);transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#f0bd4f;transform:translateY(-2px)}
+.btn-outline{border-color:var(--forest);color:var(--forest)}
+.btn-outline:hover{background:var(--forest);color:#fff}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Header */
+.topbar{background:var(--forest-deep);color:#d7e5d9;font-size:.74rem;padding:8px 0}
+.topbar-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.topbar span{display:flex;align-items:center;gap:7px}
+.topbar a:hover{color:var(--leaf)}
+.head{position:sticky;top:0;z-index:80;background:rgba(248,245,236,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-in{height:80px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo-mark{width:44px;height:44px;border-radius:50%;background:var(--forest);display:grid;place-items:center;color:var(--leaf)}
+.logo-mark svg{width:26px;height:26px}
+.logo b{display:block;font-family:var(--serif);font-weight:400;font-size:1.32rem;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:.54rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav{display:flex;align-items:center;gap:26px}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{font-size:.68rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--gold);color:var(--forest)}
+.nav .btn{padding:12px 17px;font-size:.64rem}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--forest);border-radius:4px;background:none;align-items:center;justify-content:center}
+.burger svg{width:21px;height:21px}
+
+/* Hero */
+.hero{padding:48px 0 80px;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;right:-120px;top:-140px;width:460px;height:460px;border-radius:50%;background:rgba(169,203,101,.16);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(34px,6vw,78px);align-items:center}
+.hero h1 em{font-style:italic;color:var(--forest)}
+.hero-lead{color:#53625a;font-size:clamp(1rem,1.55vw,1.13rem);margin:23px 0 29px;max-width:510px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:11px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:27px}
+.hero-tags span{font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);background:rgba(255,253,247,.6);padding:7px 11px;border-radius:999px;color:var(--forest)}
+.hero-media{position:relative;padding:0 0 26px 26px}
+.hero-media::before{content:"";position:absolute;left:0;bottom:0;width:62%;height:62%;background:var(--leaf);border-radius:8px 8px 8px 70px}
+.hero-media img{position:relative;width:100%;height:clamp(330px,43vw,500px);object-fit:cover;border-radius:8px 8px 8px 70px;box-shadow:0 24px 50px rgba(18,58,40,.2)}
+.hero-badge{position:absolute;right:-4px;top:24px;background:var(--paper);border:1px solid var(--line);padding:13px 16px;border-radius:6px;box-shadow:0 12px 30px rgba(18,58,40,.14);max-width:190px}
+.hero-badge small{display:block;font-size:.58rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--forest);margin-bottom:3px}
+.hero-badge b{font-family:var(--serif);font-weight:400;font-size:1.02rem;line-height:1.25;display:block}
+
+.section{padding:94px 0}
+.sec-head{max-width:680px;margin-bottom:42px}
+.sec-head p{color:var(--muted);margin-top:15px;font-size:1.02rem}
+
+/* Ranges */
+.ranges{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.range-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.range{background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:26px 25px 28px;transition:.25s;position:relative;overflow:hidden}
+.range:hover{transform:translateY(-5px);border-color:var(--leaf);box-shadow:0 18px 36px rgba(28,81,56,.1)}
+.range-icon{width:48px;height:48px;border-radius:12px;background:var(--forest);color:var(--leaf);display:grid;place-items:center;margin-bottom:19px}
+.range-icon svg{width:26px;height:26px}
+.range h3{margin-bottom:8px;color:var(--forest-deep)}
+.range p{font-size:.9rem;color:var(--muted)}
+.range small{display:inline-block;margin-top:13px;font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.range-note{display:flex;align-items:flex-start;gap:10px;margin-top:26px;font-size:.82rem;color:var(--muted);max-width:840px}
+.range-note svg{width:17px;height:17px;color:var(--forest);flex:none;margin-top:2px}
+
+/* Farm supply */
+.farm{background:var(--forest);color:var(--cream);position:relative;overflow:hidden}
+.farm::before{content:"AGRIVET";position:absolute;right:-20px;top:-34px;font-family:var(--serif);font-size:clamp(6rem,17vw,14rem);line-height:1;color:rgba(248,245,236,.045);pointer-events:none}
+.farm .eyebrow{color:var(--leaf)}.farm .eyebrow::before{background:var(--gold);border-color:var(--gold)}
+.farm-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(36px,7vw,92px);align-items:start;position:relative;z-index:1}
+.farm h2 em{font-style:italic;color:#d5e6ad}
+.farm-copy p{color:#d2e0d4;margin:18px 0 0;font-size:1.02rem}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.who span{font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(248,245,236,.28);border-radius:999px;padding:7px 12px;color:#fff}
+.order-steps{background:rgba(18,58,40,.55);border:1px solid rgba(248,245,236,.18);border-radius:12px;padding:clamp(24px,4vw,36px)}
+.order-steps h3{font-size:clamp(1.7rem,2.8vw,2.2rem);margin-bottom:5px}
+.order-steps>p{font-size:.88rem;color:#bfd2c5;margin-bottom:20px}
+.ostep{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(248,245,236,.15)}
+.ostep b{width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-size:.82rem;font-weight:700}
+.ostep strong{display:block;font-size:.97rem;margin-bottom:2px}
+.ostep span{display:block;font-size:.85rem;color:#bfd2c5;line-height:1.55}
+.farm-call{margin-top:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.farm-call>a:first-child{font-family:var(--serif);font-size:1.3rem;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+.farm-call>a:first-child:hover{color:var(--leaf)}
+
+/* Order form */
+.order-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(36px,6vw,84px);align-items:start}
+.order-copy h2 em{font-style:italic;color:var(--forest)}
+.order-copy>p{color:var(--muted);margin:18px 0 26px}
+.contact-lines{display:grid;gap:13px;margin-bottom:24px}
+.contact-lines a{display:flex;align-items:center;gap:12px;font-size:.92rem;font-weight:700;color:var(--forest-deep);overflow-wrap:anywhere}
+.contact-lines a:hover{color:var(--gold)}
+.contact-lines svg{width:18px;height:18px;color:var(--forest);flex:none}
+.vet-note{background:#fdf2dc;border-left:3px solid var(--gold);padding:15px 17px;font-size:.82rem;color:#63502b;line-height:1.55;border-radius:0 6px 6px 0}
+.order-form{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:clamp(24px,4vw,40px);box-shadow:0 20px 50px rgba(28,81,56,.08)}
+.order-form h3{font-size:1.9rem;margin-bottom:5px}
+.order-form>p{font-size:.86rem;color:var(--muted);margin-bottom:22px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-size:.63rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#485a50}
+.field input,.field select,.field textarea{width:100%;border:1px solid #cdd8ce;border-radius:6px;padding:12px 13px;font-size:.93rem;background:#fff;transition:.2s}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--forest);box-shadow:0 0 0 3px rgba(28,81,56,.12)}
+.radio-row{display:flex;flex-wrap:wrap;gap:8px}
+.radio-row label{display:flex;flex-direction:row;align-items:center;gap:7px;border:1px solid #cdd8ce;border-radius:6px;padding:9px 12px;font-size:.84rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;cursor:pointer;flex:1 1 auto;white-space:nowrap}
+.radio-row input{accent-color:var(--forest)}
+.form-note{font-size:.76rem;color:var(--muted);margin:2px 0 16px}
+.form-msg{margin-top:14px;border:1px solid #9fbd8b;background:#eef5e8;border-radius:6px;padding:13px 15px;font-size:.84rem}
+.form-msg a{font-weight:700;text-decoration:underline}
+.order-form .btn{width:100%}
+
+/* Built + footer */
+.built{padding:48px 0;background:#efe9da;border-top:1px solid var(--line)}
+.built-in{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.built h3{font-size:1.95rem;margin-bottom:4px}
+.built p{font-size:.87rem;color:var(--muted);max-width:560px}
+.built-actions{display:flex;gap:10px;flex-wrap:wrap}
+.built-actions .btn{padding:11px 15px;font-size:.62rem}
+footer{background:var(--forest-deep);color:#adc3b4;padding:23px 0;font-size:.72rem}
+.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.foot a{color:var(--leaf);font-weight:700}
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:940px){
+ .hero-grid,.farm-grid,.order-grid{grid-template-columns:minmax(0,1fr)}
+ .farm-grid>*,.order-grid>*{min-width:0}
+ .hero-media{max-width:640px}
+ .range-grid{grid-template-columns:1fr 1fr}
+ .nav ul{display:none}
+ .burger{display:inline-flex}
+ .nav{position:relative}
+ .nav ul.open{display:flex;position:absolute;right:0;top:52px;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:14px 20px;flex-direction:column;gap:2px;min-width:230px;z-index:60;box-shadow:0 18px 36px rgba(28,81,56,.18)}
+ .nav ul.open a{display:block;padding:10px 4px}
+}
+@media (max-width:660px){
+ .wrap{width:min(100% - 32px,1180px)}
+ .section{padding:72px 0}
+ .topbar{font-size:.66rem}
+ .topbar-in span:last-child{display:none}
+ .head-in{height:70px}
+ .nav .btn{display:none}
+ .head-in{gap:10px}.nav{gap:10px}
+ .logo{flex:1 1 auto;min-width:0}.logo>span:last-child{min-width:0}
+ .logo b{font-size:.9rem;line-height:1.1}.logo small{font-size:.46rem}
+ .hero{padding:36px 0 66px}
+ .hero-media{padding:0 0 18px 16px}
+ .hero-badge{right:0;top:12px;max-width:165px;padding:10px 12px}
+ .range-grid{grid-template-columns:1fr}
+ .frow{grid-template-columns:1fr;gap:0}
+ .built-actions{width:100%}
+ .built-actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span>Animal health &amp; veterinary supplies · Windhoek, Namibia</span>
+    <span><a href="tel:+26461228909">+264 61 228 909</a> &nbsp;·&nbsp; <a href="mailto:agrivet@mweb.com.na">agrivet@mweb.com.na</a></span>
+  </div>
+</div>
+<header class="head" id="top">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="AGRIVET International Namibia home">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 19c0-8 5-13 14-13 .5 8-3.5 14-12 15M5 20c3-5 8-8 12-11"/></svg></span>
+      <span><b>AGRIVET International Namibia</b><small>Animal health · Farm supplies</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="#ranges">Product ranges</a></li>
+        <li><a href="#farm">Farm supply</a></li>
+        <li><a href="#order">Order enquiry</a></li>
+      </ul>
+      <a class="btn btn-green" href="#order">Send an enquiry</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">For Namibia’s livestock &amp; farm community</span>
+        <h1>Healthy animals. <em>Productive farms.</em></h1>
+        <p class="hero-lead">The right supplies make a real difference on the farm. AGRIVET International Namibia supplies animal health products, veterinary essentials and farm inputs — with practical help to get what you need.</p>
+        <div class="hero-actions">
+          <a class="btn btn-green" href="#ranges">Browse product ranges</a>
+          <a class="btn btn-outline" href="#order">Send an order enquiry</a>
+        </div>
+        <div class="hero-tags"><span>Cattle &amp; livestock</span><span>Sheep &amp; goats</span><span>Poultry</span><span>Companion animals</span></div>
+      </div>
+      <div class="hero-media">
+        <img src="hero.webp" alt="Healthy cattle and Dorper sheep on a Namibian farm in soft morning light" fetchpriority="high">
+        <div class="hero-badge"><small>Based in Windhoek</small><b>Supplying farms across Namibia</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ranges" id="ranges">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Product ranges</span>
+        <h2>Everything from the animal health shelf to the farm store.</h2>
+        <p>Browse the main categories we supply. Product names, pack sizes and availability vary — send us your list and we will confirm what is in stock.</p>
+      </div>
+      <div class="range-grid">
+        <article class="range reveal">
+          <span class="range-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3h8v4H8zM7 7h10l2 11H5L7 7ZM9 11h6M9 14h6"/></svg></span>
+          <h3>Animal health products</h3>
+          <p>Treatments and health products for livestock and poultry. Tell us the animal, the age group and the problem so we can help you find the right product.</p>
+          <small>Ask for current options</small>
+        </article>
+        <article class="range reveal">
+          <span class="range-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6v5H9zM12 8v5M7 13h10v3H7zM9 16v5M15 16v5"/></svg></span>
+          <h3>Veterinary instruments</h3>
+          <p>Everyday tools and equipment for vaccination, dosing, handling and basic animal care. Useful for farmers, technicians and veterinary teams.</p>
+          <small>Practical farm essentials</small>
+        </article>
+        <article class="range reveal">
+          <span class="range-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 20c0-6 3-11 7-11s7 5 7 11M9 9V5M15 9V5M12 9v8M8 17h8"/></svg></span>
+          <h3>Feed supplements &amp; minerals</h3>
+          <p>Mineral licks, supplement options and feed additives to support animal condition, growth and production through the seasons.</p>
+          <small>Ask about your herd or flock</small>
+        </article>
+        <article class="range reveal">
+          <span class="range-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v11H4zM8 7V5h8v2M4 12h16M9 15h6"/></svg></span>
+          <h3>Farm &amp; herd equipment</h3>
+          <p>Dosing guns, syringes, ear tags, marking and handling supplies — the small tools that make farm chores quicker and safer.</p>
+          <small>Built for daily use</small>
+        </article>
+        <article class="range reveal">
+          <span class="range-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 14c-1.7-4 1-8 5-8s6.7 4 5 8H7ZM9 17h6M10 20h4M12 6V3"/></svg></span>
+          <h3>Poultry &amp; small-stock supplies</h3>
+          <p>Health and husbandry products for poultry, sheep, goats and other small stock, from day-old chicks to breeding stock.</p>
+          <small>Backyard to commercial</small>
+        </article>
+        <article class="range reveal">
+          <span class="range-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3s6 6 6 11a6 6 0 0 1-12 0c0-5 6-11 6-11ZM9 14c.5 2 1.7 3 3.2 3.2"/></svg></span>
+          <h3>Biosecurity &amp; cleaning</h3>
+          <p>Disinfectants, cleaning products and hygiene supplies for animal housing, vehicles, equipment and footbaths.</p>
+          <small>Keep the farm protected</small>
+        </article>
+      </div>
+      <p class="range-note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Product ranges are indicative. Always confirm the product, dosage and suitability with AGRIVET or your veterinarian before use. This website does not provide veterinary advice.</p>
+    </div>
+  </section>
+
+  <section class="section farm" id="farm">
+    <div class="wrap">
+      <div class="farm-grid">
+        <div class="reveal">
+          <span class="eyebrow">Farm supply, made simple</span>
+          <h2>You know your animals. We help with the supplies.</h2>
+          <p>Farming is demanding enough without chasing basics across town. Send us your list and we will check availability, talk through options and help you plan the right quantity for your operation.</p>
+          <p>From a smallholder with a few goats to a commercial livestock farm, we work with keepers across Namibia from our base in Windhoek.</p>
+          <div class="who"><span>Cattle</span><span>Sheep</span><span>Goats</span><span>Poultry</span><span>Pigs</span><span>Companion animals</span></div>
+          <div class="farm-call"><a href="tel:+26461228909">+264 61 228 909</a><a class="btn btn-gold" href="#order">Start an order enquiry</a></div>
+        </div>
+        <div class="order-steps reveal">
+          <h3>How ordering works</h3>
+          <p>Three simple steps, whether you are down the road or far from town.</p>
+          <div class="ostep"><b>1</b><div><strong>Send your list</strong><span>Use the enquiry form or phone us with the products, quantities and your town.</span></div></div>
+          <div class="ostep"><b>2</b><div><strong>We confirm availability and price</strong><span>We come back to you with what is in stock, the pack sizes and a clear quotation.</span></div></div>
+          <div class="ostep"><b>3</b><div><strong>Arrange collection or delivery</strong><span>Collect from 14 Brock Street in Windhoek, or ask us about delivery options to your area.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <div class="wrap order-grid">
+      <div class="order-copy reveal">
+        <span class="eyebrow">Order enquiry</span>
+        <h2>Tell us what your farm <em>needs.</em></h2>
+        <p>Fill in the form and we will get back to you with availability, options and a quotation. No payment is taken on this website.</p>
+        <div class="contact-lines">
+          <a href="tel:+26461228909"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>+264 61 228 909</a>
+          <a href="mailto:agrivet@mweb.com.na"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>agrivet@mweb.com.na</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=14+Brock+Street%2C+Windhoek" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>14 Brock Street, Windhoek</a>
+        </div>
+        <div class="vet-note"><strong>Please note:</strong> this form is for supply enquiries only. If an animal is sick or you need veterinary advice, contact your veterinarian directly.</div>
+      </div>
+      <form class="order-form reveal" id="order-form" novalidate>
+        <h3>Order enquiry form</h3>
+        <p>Fields marked * are needed. We will reply by phone or email.</p>
+        <div class="frow">
+          <div class="field"><label for="name">Your name *</label><input id="name" name="name" data-label="Name" autocomplete="name" required placeholder="Full name"></div>
+          <div class="field"><label for="farm-name">Farm / business name</label><input id="farm-name" name="farm" data-label="Farm / business" autocomplete="organization" placeholder="e.g. Otjimbo Farm"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="phone">Phone *</label><input id="phone" name="phone" data-label="Phone" type="tel" autocomplete="tel" required placeholder="+264 ..."></div>
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" data-label="Email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="town">Town / farm district *</label><input id="town" name="town" data-label="Town / district" required placeholder="e.g. Windhoek, Okahandja"></div>
+          <div class="field"><label for="animal">Animals you keep</label><select id="animal" name="animals" data-label="Animals"><option>Cattle</option><option>Sheep</option><option>Goats</option><option>Poultry</option><option>Pigs</option><option>Mixed livestock</option><option>Companion animals</option></select></div>
+        </div>
+        <div class="field"><label for="items">Products and quantities needed *</label><textarea id="items" name="items" data-label="Products &amp; quantities" required placeholder="List the products, pack sizes or quantities you need. If you are not sure, describe the problem or task."></textarea></div>
+        <div class="field"><label>How would you like to receive the order?</label>
+          <div class="radio-row" role="radiogroup" aria-label="Fulfilment preference">
+            <label><input type="radio" name="fulfilment" value="Collect in Windhoek" data-label="Fulfilment" checked>Collect in Windhoek</label>
+            <label><input type="radio" name="fulfilment" value="Ask about delivery" data-label="Fulfilment">Ask about delivery</label>
+          </div>
+        </div>
+        <p class="form-note">This demo form prepares an email to agrivet@mweb.com.na in your own email app. Nothing is stored on this website.</p>
+        <button class="btn btn-green" type="submit">Send order enquiry</button>
+        <div class="form-msg" id="order-form-msg" hidden role="status"><span>Opening your email app…</span> If nothing happens, <a href="mailto:agrivet@mweb.com.na">email us directly</a>.</div>
+      </form>
+    </div>
+  </section>
+
+  <section class="built" aria-label="Website credit">
+    <div class="wrap built-in">
+      <div>
+        <h3>Built by Kandjii Marketing</h3>
+        <p>This is a demo website for AGRIVET International Namibia. Kandjii Marketing builds websites and runs ads for Namibian businesses. Want a site like this for your business?</p>
+      </div>
+      <div class="built-actions">
+        <a class="btn btn-green" href="mailto:info@kandjiimarketing.com">info@kandjiimarketing.com</a>
+        <a class="btn btn-gold" href="https://wa.me/264813833738?text=Hello%20Kandjii%20Marketing%2C%20I%20saw%20the%20AGRIVET%20International%20Namibia%20demo%20website." target="_blank" rel="noopener">WhatsApp +264 81 383 3738</a>
+        <a class="btn btn-outline" href="../">All demos</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> AGRIVET International Namibia · 14 Brock Street, Windhoek · +264 61 228 909</span>
+    <span>Demo website prepared by <a href="../">Kandjii Marketing</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
+  const burger=document.getElementById('burger'), list=document.getElementById('nav-list');
+  burger.addEventListener('click',()=>{const open=list.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{list.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.07});items.forEach(el=>io.observe(el));}else{items.forEach(el=>el.classList.add('in'));}
+  const form=document.getElementById('order-form'), msg=document.getElementById('order-form-msg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();if(!form.checkValidity()){form.reportValidity();return;}
+    const lines=[];
+    for(const el of form.elements){
+      if(!el.name||el.type==='submit')continue;
+      if(el.type==='radio'&&!el.checked)continue;
+      const v=(el.value||'').trim();if(v)lines.push((el.dataset.label||el.name)+': '+v);
+    }
+    const link='mailto:agrivet@mweb.com.na?subject='+encodeURIComponent('Order enquiry via website – '+form.name.value)+'&body='+encodeURIComponent(lines.join('\n'));
+    msg.hidden=false;msg.querySelector('a').href=link;window.location.href=link;
+  });
+})();
+</script>
+</body>
+</html>

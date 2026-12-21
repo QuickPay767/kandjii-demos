@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4M Tiles | Tiles &amp; Building Finishes · Southern Industrial Area, Windhoek</title>
+<meta name="description" content="4M Tiles supplies tiles and building finishes from the corner of Gold &amp; Silver Street, Southern Industrial Area, Windhoek. Browse categories and request a quote.">
+<meta name="theme-color" content="#1b1a18">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23c65732'/%3E%3Ctext x='32' y='42' font-family='Arial Black' font-size='26' text-anchor='middle' fill='%23fff'%3E4M%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#1b1a18;--ink-soft:#302d29;--paper:#f3efe7;--paper-2:#e9e2d5;--terra:#c65732;--terra-dark:#9f3f1e;--olive:#6b7056;--sand:#d8c3a3;--muted:#6f6a61;--white:#fffdf9;--line:rgba(27,26,24,.16);--display:'Arial Narrow','Helvetica Neue',Arial,sans-serif;--body:'Trebuchet MS',Verdana,sans-serif;--mono:'Courier New',Courier,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{width:min(1240px,calc(100% - 44px));margin-inline:auto}
+h1,h2,h3,.display{font-family:var(--display);font-weight:900;line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+h1{font-size:clamp(3.6rem,9vw,8.5rem)}
+h2{font-size:clamp(2.7rem,6.2vw,5.4rem)}
+h3{font-size:clamp(1.5rem,2.5vw,2rem);line-height:1.05}
+p{font-size:1rem}
+.kicker{font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.kicker::before{content:"";width:10px;height:10px;background:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;font-family:var(--mono);font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);background:transparent;transition:.22s ease}
+.btn svg{width:15px;height:15px}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn-terra{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn-terra:hover{background:var(--ink);border-color:var(--ink)}
+.btn-light{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-light:hover{background:#fff;color:var(--ink);border-color:#fff}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:80;background:rgba(243,239,231,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo-blocks{display:grid;grid-template-columns:repeat(2,13px);gap:2px}
+.logo-blocks i{display:block;width:13px;height:13px;background:var(--ink)}
+.logo-blocks i:nth-child(2){background:var(--terra)}
+.logo-blocks i:nth-child(3){background:var(--sand)}
+.logo-blocks i:nth-child(4){background:var(--olive)}
+.logo strong{font-family:var(--display);font-weight:900;font-size:1.72rem;letter-spacing:-.02em;line-height:1}
+.logo small{display:block;font-family:var(--mono);font-size:.55rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.nav{display:flex;align-items:center;gap:30px}
+.nav ul{display:flex;list-style:none;gap:28px}
+.nav ul a{font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--terra)}
+.nav .btn{padding:12px 18px}
+.burger{display:none;width:46px;height:44px;border:1px solid var(--ink);background:none;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+
+/* Hero */
+.hero{border-bottom:1px solid var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;min-height:min(760px,calc(100svh - 76px))}
+.hero-copy{padding:clamp(44px,6vw,86px) clamp(24px,5vw,72px) clamp(38px,5vw,62px) 0;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.hero-copy h1{font-size:clamp(3.9rem,8.7vw,8.3rem)}
+.hero-copy h1 span{display:block;color:var(--terra)}
+.hero-lead{max-width:480px;font-size:clamp(1rem,1.6vw,1.13rem);color:#4f4a42;margin-top:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-meta{display:flex;gap:30px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px;font-family:var(--mono);font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.hero-meta span{display:flex;align-items:center;gap:9px}
+.hero-meta span::before{content:"";width:7px;height:7px;background:var(--terra)}
+.hero-visual{position:relative;background:var(--ink);min-height:460px;overflow:hidden}
+.hero-visual img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,26,24,.12),rgba(27,26,24,.52));pointer-events:none}
+.swatch-card{position:absolute;left:28px;bottom:28px;z-index:2;background:var(--paper);padding:18px;display:grid;grid-template-columns:repeat(4,42px);gap:6px;box-shadow:10px 10px 0 rgba(27,26,24,.5)}
+.swatch-card i{display:block;height:58px;border:1px solid rgba(27,26,24,.18)}
+.swatch-card i:nth-child(1){background:#e7d7bf;background-image:linear-gradient(45deg,#d2b998 25%,transparent 25%,transparent 75%,#d2b998 75%),linear-gradient(45deg,#d2b998 25%,transparent 25%,transparent 75%,#d2b998 75%);background-size:14px 14px;background-position:0 0,7px 7px}
+.swatch-card i:nth-child(2){background:repeating-linear-gradient(90deg,#b5542f 0 8px,#c8693e 8px 16px)}
+.swatch-card i:nth-child(3){background:#485a4d;background-image:radial-gradient(#7e9688 1.4px,transparent 1.6px);background-size:9px 9px}
+.swatch-card i:nth-child(4){background:linear-gradient(135deg,#d6c8b7 50%,#9c8e7d 50%)}
+.hero-tag{position:absolute;top:28px;right:28px;z-index:2;background:var(--terra);color:#fff;font-family:var(--mono);font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:10px 13px;transform:rotate(2deg)}
+
+/* Ticker */
+.ticker{background:var(--ink);color:var(--paper);overflow:hidden;padding:14px 0;border-bottom:1px solid var(--ink)}
+.ticker-track{display:flex;width:max-content;animation:tick 28s linear infinite;font-family:var(--display);font-weight:900;font-size:1.35rem;letter-spacing:.05em;text-transform:uppercase;gap:30px;white-space:nowrap}
+.ticker-track span{display:flex;align-items:center;gap:30px}
+.ticker-track b{color:var(--terra);font-size:1rem}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* Sections */
+.section{padding:104px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:48px}
+.sec-head .lead{max-width:430px;color:var(--muted);font-size:.98rem}
+
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(36px,7vw,96px);align-items:start}
+.intro-grid h2{font-size:clamp(2.6rem,5.4vw,4.9rem)}
+.intro-grid h2 em{font-style:normal;color:var(--terra)}
+.intro-copy p{color:#575148;margin-bottom:18px;font-size:1.04rem}
+.signature{display:flex;align-items:center;gap:14px;margin-top:30px;font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.signature::before{content:"";width:44px;height:2px;background:var(--terra)}
+.fact-row{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:62px}
+.fact{padding:24px 22px 24px 0}
+.fact+.fact{padding-left:22px;border-left:1px solid var(--line)}
+.fact strong{display:block;font-family:var(--display);font-weight:900;font-size:1.6rem;text-transform:uppercase;line-height:1;margin-bottom:8px}
+.fact span{font-size:.84rem;color:var(--muted);line-height:1.5;display:block}
+
+/* Catalogue */
+.catalogue{background:var(--white);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.filter{font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:11px 16px;border:1px solid var(--ink);background:transparent;transition:.2s}
+.filter:hover{background:var(--paper-2)}
+.filter.active{background:var(--ink);color:var(--paper)}
+.filter small{font-size:.62rem;opacity:.65;margin-left:5px}
+.tile-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tile-card{border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;transition:.28s ease;overflow:hidden}
+.tile-card:hover{transform:translateY(-6px);box-shadow:0 20px 36px rgba(27,26,24,.12)}
+.tile-card.hide{display:none}
+.tile-art{aspect-ratio:1/1;position:relative;overflow:hidden}
+.tile-art::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(27,26,24,.08);pointer-events:none}
+.tile-art .tag{position:absolute;top:12px;left:12px;z-index:2;font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,253,249,.9);padding:5px 8px}
+.tile-info{padding:16px 16px 18px;display:flex;flex-direction:column;gap:5px;flex:1;border-top:1px solid var(--line)}
+.tile-info h3{font-size:1.25rem;letter-spacing:-.01em}
+.tile-info small{font-family:var(--mono);font-size:.63rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terra)}
+.tile-info p{font-size:.82rem;color:var(--muted);line-height:1.5;margin-top:4px}
+/* CSS tile patterns */
+.p-sand{background-color:#e3d0b5;background-image:linear-gradient(30deg,rgba(255,255,255,.26) 12%,transparent 12.5%,transparent 87%,rgba(255,255,255,.26) 87.5%),linear-gradient(150deg,rgba(141,112,78,.16) 12%,transparent 12.5%,transparent 87%,rgba(141,112,78,.16) 87.5%);background-size:44px 76px}
+.p-terrazzo{background-color:#ece4d8;background-image:radial-gradient(circle at 20% 25%,#b77a5e 0 4px,transparent 4.5px),radial-gradient(circle at 68% 18%,#58625a 0 3px,transparent 3.5px),radial-gradient(circle at 42% 66%,#d9a665 0 5px,transparent 5.5px),radial-gradient(circle at 82% 74%,#8e5e4b 0 4px,transparent 4.5px),radial-gradient(circle at 14% 88%,#6b6f67 0 3px,transparent 3.5px);background-size:74px 74px}
+.p-rust{background-color:#a94d2b;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.11) 0 2px,transparent 2px 26px),repeating-linear-gradient(0deg,rgba(40,18,10,.22) 0 2px,transparent 2px 62px),linear-gradient(120deg,#b85a35,#924020)}
+.p-ocean{background-color:#386b74;background-image:radial-gradient(ellipse at 30% 25%,rgba(182,228,224,.7),transparent 45%),radial-gradient(ellipse at 75% 70%,rgba(15,65,78,.8),transparent 55%),linear-gradient(160deg,#4e8a92,#27525f)}
+.p-check{background-color:#e8dfcf;background-image:repeating-linear-gradient(45deg,#2e3b35 0 2px,transparent 2px 22px),repeating-linear-gradient(-45deg,#b45d3c 0 2px,transparent 2px 22px)}
+.p-graphite{background-color:#3d4140;background-image:linear-gradient(135deg,rgba(255,255,255,.08) 25%,transparent 25%,transparent 50%,rgba(255,255,255,.08) 50%,rgba(255,255,255,.08) 75%,transparent 75%);background-size:18px 18px}
+.p-hex{background-color:#cbb99e;background-image:radial-gradient(circle at 50% 0,#f0e6d6 0 12%,transparent 13%),radial-gradient(circle at 50% 100%,#f0e6d6 0 12%,transparent 13%),radial-gradient(circle at 0 50%,#f0e6d6 0 12%,transparent 13%),radial-gradient(circle at 100% 50%,#f0e6d6 0 12%,transparent 13%);background-size:40px 40px}
+.p-stone{background-color:#b8ad9c;background-image:radial-gradient(circle at 20% 30%,#d7cebf 0 14px,transparent 15px),radial-gradient(circle at 72% 64%,#978b79 0 22px,transparent 23px),radial-gradient(circle at 42% 88%,#d1c6b5 0 17px,transparent 18px),linear-gradient(140deg,#c9bfb0,#a39784);background-size:92px 92px}
+.p-green{background-color:#486552;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 1px,transparent 1px 14px),repeating-linear-gradient(-45deg,rgba(12,32,20,.22) 0 1px,transparent 1px 14px),linear-gradient(135deg,#587866,#34503f)}
+.p-cream{background-color:#e8dcc7;background-image:radial-gradient(circle at 50% 50%,#f7eee0 0 8px,transparent 9px),linear-gradient(45deg,rgba(140,111,79,.18) 2px,transparent 2px);background-size:34px 34px}
+.tile-foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.tile-foot p{font-size:.82rem;color:var(--muted);max-width:620px}
+.tile-empty{display:none;padding:30px;border:1px dashed var(--line);margin-top:18px;font-size:.9rem;color:var(--muted)}
+
+/* Quote + showroom */
+.quote{background:var(--ink);color:var(--paper)}
+.quote-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:clamp(36px,6vw,84px);align-items:start}
+.quote .kicker{color:var(--sand)}
+.quote .kicker::before{background:var(--terra)}
+.quote-copy h2{color:var(--paper);margin-bottom:22px}
+.quote-copy p{color:#bdb6a9;margin-bottom:18px}
+.quote-points{list-style:none;margin:28px 0 34px;display:grid;gap:12px}
+.quote-points li{display:flex;gap:12px;font-size:.9rem;color:#e8e0d3}
+.quote-points li::before{content:"→";color:var(--terra);font-weight:700}
+.showroom-card{border:1px solid rgba(243,239,231,.25);padding:24px;margin-top:8px}
+.showroom-card h3{color:var(--paper);font-size:1.35rem;margin-bottom:12px}
+.showroom-card p{font-size:.86rem;margin-bottom:12px}
+.showroom-card a{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sand);border-bottom:1px solid var(--sand);padding-bottom:3px}
+.quote-form{background:var(--paper);color:var(--ink);padding:clamp(24px,4vw,42px)}
+.quote-form h3{font-size:1.9rem;margin-bottom:6px}
+.quote-form>p{font-size:.86rem;color:var(--muted);margin-bottom:24px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.field input,.field select,.field textarea{width:100%;background:var(--white);border:1px solid #cfc6b6;border-radius:0;padding:13px 13px;font-size:.92rem}
+.field textarea{min-height:100px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--terra);box-shadow:inset 0 0 0 1px var(--terra)}
+.form-note{font-size:.76rem;color:var(--muted);margin:2px 0 18px}
+.form-msg{margin-top:16px;border:1px solid var(--olive);background:#eef0e6;padding:13px 15px;font-size:.84rem}
+.form-msg a{font-weight:700;text-decoration:underline}
+.quote-form .btn{width:100%}
+
+/* Map strip */
+.map-strip{padding:86px 0;background:var(--paper-2);border-top:1px solid var(--ink)}
+.map-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.map-copy h2{font-size:clamp(2.2rem,4.6vw,3.8rem);margin-bottom:18px}
+.map-copy p{color:var(--muted);margin-bottom:18px}
+.map-panel{position:relative;background:#d9d3c4;border:1px solid var(--ink);overflow:hidden}
+.map-panel svg{display:block;width:100%;height:auto}
+.map-label{position:absolute;left:50%;top:42%;transform:translate(-50%,-140%);background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.06em;padding:8px 11px;white-space:nowrap}
+.map-label::after{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--ink);border-bottom:0}
+
+/* Built + footer */
+.built{padding:52px 0;background:var(--paper);border-top:1px solid var(--ink)}
+.built-inner{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.built h3{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:6px}
+.built p{font-size:.88rem;color:var(--muted);max-width:560px}
+.built-actions{display:flex;flex-wrap:wrap;gap:10px}
+.built-actions .btn{padding:12px 16px;font-size:.68rem}
+footer{background:var(--ink);color:#b7b0a3;padding:24px 0;font-family:var(--mono);font-size:.68rem;letter-spacing:.03em}
+.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.foot a{color:var(--sand);font-weight:700}
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:1040px){
+ .tile-grid{grid-template-columns:repeat(3,1fr)}
+ .hero-copy h1{font-size:clamp(3.5rem,8.5vw,6.5rem)}
+}
+@media (max-width:900px){
+ .nav ul{display:none}
+ .burger{display:inline-flex}
+ .nav{position:relative}
+ .nav ul.open{display:flex;position:absolute;right:0;top:52px;background:var(--paper);border:1px solid var(--ink);padding:16px 20px;flex-direction:column;gap:4px;min-width:220px;box-shadow:8px 8px 0 rgba(27,26,24,.2);z-index:50}
+ .nav ul.open a{display:block;padding:10px 4px}
+ .hero-grid{grid-template-columns:1fr}
+ .hero-copy{padding-right:0}
+ .hero-visual{min-height:400px}
+ .intro-grid,.quote-grid,.map-grid{grid-template-columns:1fr}
+ .fact-row{grid-template-columns:1fr}
+ .fact,.fact+.fact{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .fact:last-child{border-bottom:0}
+ .section{padding:80px 0}
+}
+@media (max-width:660px){
+ .wrap{width:min(100% - 32px,1240px)}
+ .nav .btn{display:none}
+ .tile-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .tile-info{padding:13px}
+ .tile-info h3{font-size:1.08rem}
+ .tile-info p{font-size:.76rem}
+ .frow{grid-template-columns:1fr;gap:0}
+ .hero-copy h1{font-size:clamp(3.3rem,16vw,5rem)}
+ .swatch-card{left:16px;bottom:16px;padding:12px;grid-template-columns:repeat(4,34px)}
+ .swatch-card i{height:46px}
+ .hero-tag{top:16px;right:16px}
+ .ticker-track{font-size:1.05rem}
+ .built-actions{width:100%}
+ .built-actions .btn{flex:1 1 100%}
+}
+@media (max-width:420px){.tile-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="4M Tiles home">
+      <span class="logo-blocks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><strong>4M TILES</strong><small>Tiles &amp; building finishes</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="#range">Range</a></li>
+        <li><a href="#quote">Request a quote</a></li>
+        <li><a href="#showroom">Showroom</a></li>
+      </ul>
+      <a class="btn btn-dark" href="#quote">Get a quote</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div>
+          <span class="kicker">Tiles &amp; finishes · Windhoek</span>
+          <h1>Surfaces that <span>set the tone.</span></h1>
+          <p class="hero-lead">From a single feature wall to a full build, 4M Tiles helps you choose finishes that look right and last. Browse the range, then talk to us about your project.</p>
+          <div class="hero-actions">
+            <a class="btn btn-terra" href="#range">Explore the range
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn" href="#quote">Request a quote</a>
+          </div>
+        </div>
+        <div class="hero-meta"><span>Floor &amp; wall tiles</span><span>Bathroom finishes</span><span>Outdoor surfaces</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="hero.webp" alt="Warm neutral floor tiles, terracotta accents and tile samples in a showroom setting" fetchpriority="high">
+        <span class="hero-tag">Showroom · Southern Industrial Area</span>
+        <div class="swatch-card" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Floors <b>◆</b> Walls <b>◆</b> Bathrooms <b>◆</b> Outdoors <b>◆</b> Trims <b>◆</b> Adhesives <b>◆</b> Finishes <b>◆</b></span>
+      <span>Floors <b>◆</b> Walls <b>◆</b> Bathrooms <b>◆</b> Outdoors <b>◆</b> Trims <b>◆</b> Adhesives <b>◆</b> Finishes <b>◆</b></span>
+    </div>
+  </div>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="intro-grid reveal">
+        <div>
+          <span class="kicker">Start with the right finish</span>
+          <h2>Good spaces start <em>underfoot.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>The right tile changes how a room feels. It can make a small bathroom feel calm, give a living area warmth, or turn a stoep into your favourite spot in the house.</p>
+          <p>At 4M Tiles you can see the options in person, compare colours and textures, and get practical advice before you commit. Bring your plans, a photo of the room, or simply an idea.</p>
+          <p>We supply tiles and building finishes for homeowners, contractors, developers and designers from our showroom in the Southern Industrial Area.</p>
+          <span class="signature">4M Tiles · Corner of Gold &amp; Silver Street</span>
+        </div>
+      </div>
+      <div class="fact-row reveal">
+        <div class="fact"><strong>See it in person</strong><span>Visit the showroom to compare colour, size and texture before you choose.</span></div>
+        <div class="fact"><strong>Plan with confidence</strong><span>Bring your measurements or plans and let us help you work out what you need.</span></div>
+        <div class="fact"><strong>One place to finish</strong><span>Ask about tiles, trims, adhesives and the finishing touches for your project.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section catalogue" id="range">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="kicker">The range</span>
+          <h2>Find your finish.</h2>
+        </div>
+        <p class="lead">Filter by category to get a feel for what is possible. Swatches below are illustrative. Visit the showroom or ask us for current stock, sizes and finishes.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filter tiles by category">
+        <button class="filter active" type="button" data-filter="all">All <small>10</small></button>
+        <button class="filter" type="button" data-filter="floor">Floor tiles <small>3</small></button>
+        <button class="filter" type="button" data-filter="wall">Wall tiles <small>2</small></button>
+        <button class="filter" type="button" data-filter="bath">Bathroom <small>2</small></button>
+        <button class="filter" type="button" data-filter="outdoor">Outdoor <small>2</small></button>
+        <button class="filter" type="button" data-filter="finish">Finishes <small>1</small></button>
+      </div>
+      <div class="tile-grid" id="tile-grid">
+        <article class="tile-card reveal" data-cat="floor">
+          <div class="tile-art p-sand"><span class="tag">Floor</span></div>
+          <div class="tile-info"><small>Floor tile</small><h3>Sandstone Matt</h3><p>Warm, quiet and easy to live with. A reliable base for open-plan living areas.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="floor finish">
+          <div class="tile-art p-terrazzo"><span class="tag">Floor</span></div>
+          <div class="tile-info"><small>Floor tile</small><h3>Terrazzo Blend</h3><p>Playful flecks in earthy tones. Adds character to kitchens, patios and entryways.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="wall">
+          <div class="tile-art p-rust"><span class="tag">Wall</span></div>
+          <div class="tile-info"><small>Wall tile</small><h3>Rust Stack</h3><p>A rich, linear feature finish for a television wall, braai area or reception space.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="wall bath">
+          <div class="tile-art p-ocean"><span class="tag">Wall</span></div>
+          <div class="tile-info"><small>Wall tile</small><h3>Deep Ocean Gloss</h3><p>Cool and reflective. A calm choice for shower walls and bathroom features.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="bath finish">
+          <div class="tile-art p-check"><span class="tag">Bathroom</span></div>
+          <div class="tile-info"><small>Bathroom</small><h3>Heritage Check</h3><p>A classic patterned look for floors and lower walls. Pairs well with plain white.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="floor bath">
+          <div class="tile-art p-graphite"><span class="tag">Floor</span></div>
+          <div class="tile-info"><small>Floor tile</small><h3>Graphite Large Format</h3><p>Dark, modern and easy to pair. Ideal for contemporary bathrooms and passages.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="outdoor">
+          <div class="tile-art p-hex"><span class="tag">Outdoor</span></div>
+          <div class="tile-info"><small>Outdoor</small><h3>Karoo Hex</h3><p>A geometric outdoor look for stoeps, courtyards and garden paths.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="outdoor floor">
+          <div class="tile-art p-stone"><span class="tag">Outdoor</span></div>
+          <div class="tile-info"><small>Outdoor</small><h3>Stone Look Paver</h3><p>Natural texture with a grounded, earthy feel. Ask about outdoor-rated options.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="finish wall">
+          <div class="tile-art p-green"><span class="tag">Finishes</span></div>
+          <div class="tile-info"><small>Finishes</small><h3>Forest Green Zellige</h3><p>Handmade-look texture and gentle colour variation for splashbacks and feature walls.</p></div>
+        </article>
+        <article class="tile-card reveal" data-cat="finish bath">
+          <div class="tile-art p-cream"><span class="tag">Finishes</span></div>
+          <div class="tile-info"><small>Finishes</small><h3>Cream Penny Round</h3><p>Soft, timeless and tactile. A neat detail for shower niches and vanity walls.</p></div>
+        </article>
+      </div>
+      <div class="tile-empty" id="tile-empty">No finishes in this category yet. Choose another category or ask us about options.</div>
+      <div class="tile-foot reveal">
+        <p>Swatches are illustrative and not a live stock list. Ask the showroom for available sizes, colours, batch quantities and matching trims.</p>
+        <a class="btn btn-dark" href="#quote">Ask about a finish</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section quote" id="quote">
+    <div class="wrap quote-grid">
+      <div class="quote-copy reveal">
+        <span class="kicker">Request a quote</span>
+        <h2>Tell us what you’re building.</h2>
+        <p>Share a few details about your project and the finishes you have in mind. We will use that to point you to the right products and prepare a quote.</p>
+        <ul class="quote-points">
+          <li>New build, renovation or a single-room refresh</li>
+          <li>Homeowners, contractors and trade welcome</li>
+          <li>Guidance on quantities, trims and finishing products</li>
+        </ul>
+        <div class="showroom-card" id="showroom">
+          <h3>Visit the showroom</h3>
+          <p>Corner of Gold &amp; Silver Street,<br>Southern Industrial Area, Windhoek</p>
+          <p><a href="tel:+26461237075">+264 61 237 075</a><br><a href="mailto:fourm@iway.na">fourm@iway.na</a></p>
+          <p>Please contact us for current trading hours.</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=4M+Tiles%2C+Corner+of+Gold+and+Silver+Street%2C+Southern+Industrial+Area%2C+Windhoek" target="_blank" rel="noopener">Open directions →</a>
+        </div>
+      </div>
+      <form class="quote-form reveal" id="quote-form" novalidate>
+        <h3>Quote request</h3>
+        <p>Fields marked with * are needed. We will reply by email or phone.</p>
+        <div class="frow">
+          <div class="field"><label for="q-name">Name *</label><input id="q-name" name="name" data-label="Name" autocomplete="name" required placeholder="Your full name"></div>
+          <div class="field"><label for="q-phone">Phone *</label><input id="q-phone" name="phone" data-label="Phone" type="tel" autocomplete="tel" required placeholder="+264 ..."></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="q-email">Email *</label><input id="q-email" name="email" data-label="Email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="q-type">Project type</label><select id="q-type" name="project_type" data-label="Project type"><option>New build</option><option>Renovation</option><option>Single room / feature</option><option>Outdoor area</option><option>Trade / bulk supply</option><option>Not sure yet</option></select></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="q-cat">Finish interest</label><select id="q-cat" name="interest" data-label="Finish interest"><option>Floor tiles</option><option>Wall tiles</option><option>Bathroom</option><option>Outdoor</option><option>Trims &amp; adhesives</option><option>Mixed / not sure yet</option></select></div>
+          <div class="field"><label for="q-area">Approximate area (m²)</label><input id="q-area" name="area" data-label="Approximate area" inputmode="decimal" placeholder="e.g. 45"></div>
+        </div>
+        <div class="field"><label for="q-msg">Tell us about the space</label><textarea id="q-msg" name="message" data-label="Project details" placeholder="Which rooms or areas? Indoors or outdoors? Any colours or looks you like?"></textarea></div>
+        <p class="form-note">This demo form prepares an email to fourm@iway.na in your own email app. Nothing is stored on this website.</p>
+        <button class="btn btn-terra" type="submit">Prepare my quote request
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form-msg" id="quote-form-msg" hidden role="status"><span>Opening your email app…</span> If nothing happens, <a href="mailto:fourm@iway.na">email fourm@iway.na</a>.</div>
+      </form>
+    </div>
+  </section>
+
+  <section class="map-strip" id="find-us">
+    <div class="wrap map-grid">
+      <div class="map-copy reveal">
+        <span class="kicker">Getting here</span>
+        <h2>Easy to reach in the Southern Industrial Area.</h2>
+        <p>Find us on the corner of Gold and Silver Street. If you are bringing plans or a sample of the room you are working with, bring them along. The more we can see, the better we can help.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Corner+of+Gold+and+Silver+Street%2C+Southern+Industrial+Area%2C+Windhoek" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn" href="tel:+26461237075">Call the showroom</a>
+        </div>
+      </div>
+      <div class="map-panel reveal">
+        <span class="map-label">4M Tiles · Corner of Gold &amp; Silver Street</span>
+        <svg viewBox="0 0 700 400" role="img" aria-label="Illustrative map of the 4M Tiles showroom at the corner of Gold and Silver Street">
+          <rect width="700" height="400" fill="#dbd5c7"/>
+          <g fill="#c9c1af"><rect x="28" y="30" width="150" height="100"/><rect x="230" y="26" width="128" height="104"/><rect x="404" y="28" width="116" height="100"/><rect x="558" y="34" width="112" height="94"/><rect x="30" y="250" width="128" height="110"/><rect x="206" y="252" width="160" height="110"/><rect x="414" y="252" width="112" height="108"/><rect x="570" y="252" width="100" height="108"/></g>
+          <g stroke="#f5f0e4" fill="none"><path d="M0 186H700" stroke-width="30"/><path d="M372 0V400" stroke-width="26"/><path d="M182 0V400" stroke-width="12"/><path d="M530 0V400" stroke-width="12"/><path d="M0 318H700" stroke-width="10"/></g>
+          <g font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#5d594f" letter-spacing="1.5"><text x="22" y="174">GOLD STREET</text><text x="386" y="24" transform="rotate(90 386 24)">SILVER STREET</text><text x="24" y="367">SOUTHERN INDUSTRIAL AREA</text></g>
+          <g transform="translate(372 186)"><rect x="-19" y="-19" width="38" height="38" fill="#1b1a18"/><rect x="-10" y="-10" width="20" height="20" fill="#c65732"/><rect x="-6" y="-6" width="12" height="12" fill="#f3efe7"/></g>
+          <g transform="translate(648 360)"><circle r="21" fill="#1b1a18"/><path d="M0-11l6 13h-12Z" fill="#d8c3a3"/><text x="0" y="14" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="700" fill="#fff">N</text></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="built" aria-label="Website credit">
+    <div class="wrap built-inner">
+      <div>
+        <h3>Built by Kandjii Marketing</h3>
+        <p>This is a demo website for 4M Tiles. Kandjii Marketing builds websites and runs ads for Namibian businesses. Want a site like this for your business?</p>
+      </div>
+      <div class="built-actions">
+        <a class="btn btn-dark" href="mailto:info@kandjiimarketing.com">info@kandjiimarketing.com</a>
+        <a class="btn btn-terra" href="https://wa.me/264813833738?text=Hello%20Kandjii%20Marketing%2C%20I%20saw%20the%204M%20Tiles%20demo%20website." target="_blank" rel="noopener">WhatsApp +264 81 383 3738</a>
+        <a class="btn" href="../">All demos</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> 4M TILES · Corner of Gold &amp; Silver Street, Southern Industrial Area, Windhoek</span>
+    <span>Demo website prepared by <a href="../">Kandjii Marketing</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const year=document.getElementById('year'); if(year) year.textContent=new Date().getFullYear();
+  const burger=document.getElementById('burger'), list=document.getElementById('nav-list');
+  burger.addEventListener('click',()=>{const open=list.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{list.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+  // Catalogue filter.
+  const buttons=document.querySelectorAll('.filter'), cards=document.querySelectorAll('.tile-card'), empty=document.getElementById('tile-empty');
+  buttons.forEach(btn=>btn.addEventListener('click',()=>{
+    buttons.forEach(b=>b.classList.remove('active')); btn.classList.add('active');
+    const f=btn.dataset.filter; let shown=0;
+    cards.forEach(card=>{const show=f==='all'||card.dataset.cat.split(' ').includes(f);card.classList.toggle('hide',!show);if(show)shown++;});
+    empty.style.display=shown?'none':'block';
+  }));
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08});
+    items.forEach(el=>io.observe(el));
+  } else { items.forEach(el=>el.classList.add('in')); }
+
+  // Demo form: prepare an email in the visitor's own mail app.
+  const form=document.getElementById('quote-form'), msg=document.getElementById('quote-form-msg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return;}
+    const lines=[];
+    for(const el of form.elements){
+      if(!el.name||el.type==='submit')continue;
+      const val=(el.value||'').trim(); if(val) lines.push((el.dataset.label||el.name)+': '+val);
+    }
+    const link='mailto:fourm@iway.na?subject='+encodeURIComponent('Tile quote request via website – '+form.name.value)+'&body='+encodeURIComponent(lines.join('\n'));
+    msg.hidden=false; msg.querySelector('a').href=link; msg.querySelector('span').textContent='Opening your email app…';
+    window.location.href=link;
+  });
+})();
+</script>
+</body>
+</html>

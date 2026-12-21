@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A C Electrical | Electrical Services in Windhoek</title>
+<meta name="description" content="A C Electrical in Windhoek: wiring, repairs and electrical installations. Call +264 61 243 552 for electrical problems and project work.">
+<meta name="theme-color" content="#0a1e33">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a1e33'/%3E%3Cpath d='M36 6 16 36h14l-3 22 21-32H34z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<style>
+:root{--navy:#0a1e33;--navy-2:#102b47;--blue:#1b6fb8;--sky:#e9f2fa;--yellow:#ffd23f;--ink:#17222e;--muted:#5f6c79;--white:#f8fbfd;--line:rgba(10,30,51,.14);--sans:Arial,Helvetica,sans-serif;--cond:'Arial Narrow','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+h1,h2,h3{font-family:var(--cond);font-weight:800;line-height:.98;letter-spacing:-.015em}
+h1{font-size:clamp(3.1rem,7.8vw,6.6rem)}
+h2{font-size:clamp(2.3rem,5.2vw,4.2rem)}
+h3{font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.08}
+p{font-size:1rem}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;color:var(--blue)}
+.eyebrow::before{content:"";width:24px;height:3px;background:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 24px;font-family:var(--cond);font-weight:700;font-size:1rem;letter-spacing:.05em;text-transform:uppercase;border:2px solid transparent;transition:.2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-yellow{background:var(--yellow);color:var(--navy)}
+.btn-yellow:hover{background:#ffe380;transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--blue)}
+.btn-outline{border-color:var(--navy);color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-outline-light{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-outline-light:hover{background:#fff;color:var(--navy)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+
+/* Header and hero */
+.top{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 25%,rgba(27,111,184,.38),transparent 38%);pointer-events:none}
+.head{display:flex;align-items:center;justify-content:space-between;gap:20px;height:80px;position:relative;z-index:10}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.bolt{width:42px;height:42px;background:var(--yellow);display:grid;place-items:center;clip-path:polygon(8% 0,100% 0,100% 92%,0 100%,0 8%)}
+.bolt svg{width:22px;height:22px;color:var(--navy)}
+.logo b{font-family:var(--cond);font-weight:800;font-size:1.42rem;letter-spacing:.02em;line-height:1}
+.logo small{display:block;font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:#9fc3e4;margin-top:2px}
+.nav{display:flex;align-items:center;gap:26px}
+.nav ul{display:flex;list-style:none;gap:26px}
+.nav ul a{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#dbe9f6;padding:6px 0;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--yellow);color:#fff}
+.emergency-chip{display:inline-flex;align-items:center;gap:9px;background:var(--yellow);color:var(--navy);font-family:var(--cond);font-weight:700;font-size:.95rem;letter-spacing:.04em;padding:10px 15px;text-transform:uppercase}
+.emergency-chip svg{width:16px;height:16px}
+.burger{display:none;width:44px;height:44px;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+.hero{position:relative;z-index:2;display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;padding:46px 0 76px}
+.hero-copy .eyebrow{color:var(--yellow)}
+.hero h1{color:#fff}
+.hero h1 span{color:var(--yellow);display:block}
+.hero p{color:#bdd2e7;font-size:clamp(1rem,1.5vw,1.13rem);max-width:520px;margin:24px 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-note{display:flex;align-items:center;gap:10px;font-size:.8rem;color:#9fc3e4;margin-top:22px}
+.hero-note i{width:8px;height:8px;border-radius:50%;background:#69dc8f;display:block;flex:none}
+.hero-media{position:relative;padding:0 0 26px 26px}
+.hero-media::before{content:"";position:absolute;left:0;bottom:0;width:72%;height:72%;border-left:3px solid var(--yellow);border-bottom:3px solid var(--yellow)}
+.hero-media img{width:100%;height:clamp(320px,42vw,500px);object-fit:cover;position:relative;filter:saturate(.92)}
+.hero-badge{position:absolute;right:-6px;top:-14px;background:var(--yellow);color:var(--navy);padding:13px 16px;font-family:var(--cond);font-weight:800;font-size:1.02rem;line-height:1.05;text-transform:uppercase;transform:rotate(2deg);box-shadow:6px 6px 0 rgba(0,0,0,.25)}
+.hero-badge small{display:block;font-family:var(--sans);font-size:.56rem;font-weight:700;letter-spacing:.14em;margin-bottom:3px}
+.hero-list{position:absolute;left:-6px;bottom:52px;background:#fff;color:var(--navy);padding:13px 16px;display:flex;gap:14px;flex-wrap:wrap;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 14px 30px rgba(0,0,0,.26)}
+.hero-list span{display:flex;align-items:center;gap:6px}
+.hero-list span::before{content:"";width:6px;height:6px;background:var(--blue)}
+
+/* Shared sections */
+.section{padding:96px 0}
+.sec-head{max-width:700px;margin-bottom:46px}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:1.03rem}
+
+/* Services */
+.services{background:var(--white)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{border:1px solid var(--line);padding:28px 26px 30px;background:#fff;position:relative;transition:.25s;display:flex;flex-direction:column}
+.svc:hover{border-color:var(--blue);transform:translateY(-5px);box-shadow:0 18px 36px rgba(10,30,51,.09)}
+.svc-icon{width:48px;height:48px;background:var(--sky);color:var(--blue);display:grid;place-items:center;margin-bottom:22px}
+.svc-icon svg{width:25px;height:25px}
+.svc h3{margin-bottom:10px;color:var(--navy)}
+.svc p{font-size:.93rem;color:var(--muted)}
+.svc-num{position:absolute;right:20px;top:20px;font-family:var(--cond);font-weight:800;font-size:1rem;color:#b8c8d7}
+.svc.wide{grid-column:span 2;background:var(--navy);color:#fff;border-color:var(--navy);flex-direction:row;align-items:center;gap:26px}
+.svc.wide:hover{transform:translateY(-5px)}
+.svc.wide h3{color:#fff}.svc.wide p{color:#bdd2e7}.svc.wide .svc-icon{background:var(--yellow);color:var(--navy);flex:none;margin:0}.svc.wide .svc-num{color:#6585a3}
+.svc-cta{margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--sky);border-left:5px solid var(--blue);padding:22px 26px}
+.svc-cta p{font-size:.95rem;color:var(--ink);font-weight:700}
+.svc-cta small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+
+/* Process and service area */
+.process{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.process::after{content:"";position:absolute;right:-120px;top:-120px;width:430px;height:430px;border:1px solid rgba(255,210,63,.18);border-radius:50%;pointer-events:none}
+.process .sec-head p{color:#bdd2e7}.process .eyebrow{color:var(--yellow)}
+.proc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16);position:relative;z-index:1}
+.proc{padding:32px 30px 34px 0}
+.proc+.proc{padding-left:30px;border-left:1px solid rgba(255,255,255,.16)}
+.proc b{display:block;font-family:var(--cond);font-weight:800;font-size:3.1rem;color:var(--yellow);line-height:1;margin-bottom:16px}
+.proc h3{font-size:1.45rem;margin-bottom:9px}
+.proc p{font-size:.92rem;color:#bdd2e7}
+.area{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:stretch;margin-top:52px;position:relative;z-index:1}
+.area-copy h3{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:14px}
+.area-copy p{color:#bdd2e7;font-size:.95rem;margin-bottom:14px}
+.area-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.area-tags span{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;border:1px solid rgba(255,255,255,.25);color:#fff}
+.area-map{background:#102b47;border:1px solid rgba(255,255,255,.2);min-height:280px;position:relative;overflow:hidden}
+.area-map svg{width:100%;height:100%;position:absolute;inset:0}
+.area-map .pulse{position:absolute;left:53%;top:47%;width:22px;height:22px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 12px rgba(255,210,63,.18),0 0 0 26px rgba(255,210,63,.08);transform:translate(-50%,-50%)}
+.area-map .base{position:absolute;left:50%;top:47%;transform:translate(-50%,-190%);background:var(--yellow);color:var(--navy);font-family:var(--cond);font-weight:700;font-size:.86rem;padding:8px 12px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.area-map .base::after{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--yellow);border-bottom:0}
+
+/* Contact strip */
+.contact{background:var(--sky)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:22px}
+.contact-card{background:#fff;padding:28px 26px;border-top:4px solid var(--blue)}
+.contact-card:nth-child(2){border-top-color:var(--yellow)}
+.contact-card small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.contact-card a.big{display:block;font-family:var(--cond);font-weight:800;font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.1;color:var(--navy);overflow-wrap:anywhere}
+.contact-card a.big:hover{color:var(--blue)}
+.contact-card p{font-size:.9rem;color:var(--muted);margin-top:8px}
+.contact-card .btn{margin-top:16px;width:100%}
+.contact-card.email a.big{font-size:clamp(1.15rem,2vw,1.5rem);margin-top:4px}
+
+/* Built + footer + mobile call bar */
+.built{padding:50px 0;background:#fff;border-top:1px solid var(--line)}
+.built-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.built h3{color:var(--navy);margin-bottom:6px;font-size:1.9rem}
+.built p{font-size:.88rem;color:var(--muted);max-width:540px}
+.built-actions{display:flex;gap:10px;flex-wrap:wrap}
+.built-actions .btn{min-height:46px;padding:11px 17px;font-size:.88rem}
+footer{background:#071726;color:#9fb4c8;padding:22px 0;font-size:.76rem}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot a{color:var(--yellow);font-weight:700}
+.call-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--yellow);color:var(--navy);padding:10px 14px;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 -8px 24px rgba(0,0,0,.22)}
+.call-bar span{font-family:var(--cond);font-weight:800;font-size:1.02rem;line-height:1.05;text-transform:uppercase}
+.call-bar small{display:block;font-family:var(--sans);font-size:.64rem;font-weight:700;letter-spacing:.06em;opacity:.75}
+.call-bar a{background:var(--navy);color:#fff;padding:12px 18px;font-family:var(--cond);font-weight:700;font-size:.95rem;text-transform:uppercase;white-space:nowrap}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:940px){
+ .hero{grid-template-columns:1fr;gap:36px;padding-top:34px}
+ .hero-media{max-width:680px;padding-bottom:20px;padding-left:20px}
+ .hero-media img{height:clamp(280px,55vw,440px)}
+ .svc-grid{grid-template-columns:1fr 1fr}
+ .svc.wide{grid-column:span 2}
+ .area{grid-template-columns:1fr}
+ .contact-grid{grid-template-columns:1fr 1fr}
+ .contact-card:last-child{grid-column:span 2}
+ .nav ul{display:none}
+ .burger{display:inline-flex}
+ .nav{position:relative}
+ .nav ul.open{display:flex;position:absolute;right:0;top:50px;background:#fff;color:var(--navy);padding:16px 20px;flex-direction:column;gap:2px;min-width:230px;z-index:60;box-shadow:0 18px 36px rgba(0,0,0,.3)}
+ .nav ul.open a{display:block;color:var(--navy);padding:10px 4px}
+}
+@media (max-width:700px){
+ .wrap{width:min(100% - 32px,1160px)}
+ .section{padding:74px 0}
+ .top{padding-bottom:0}
+ .head{height:72px}
+ .emergency-chip{display:none}
+ .nav .btn-yellow{display:none}
+ .hero{padding:28px 0 66px}
+ .hero-media{padding:0 0 18px 16px}
+ .hero-badge{right:0;top:-10px;font-size:.9rem}
+ .hero-list{left:0;bottom:36px;gap:10px;font-size:.6rem;padding:10px 12px}
+ .svc-grid{grid-template-columns:1fr}
+ .svc.wide{grid-column:auto;flex-direction:column;align-items:flex-start;gap:18px}
+ .proc-grid{grid-template-columns:1fr}
+ .proc,.proc+.proc{padding:26px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.14)}
+ .proc:last-child{border-bottom:0}
+ .contact-grid{grid-template-columns:1fr}
+ .contact-card:last-child{grid-column:auto}
+ .built-actions{width:100%}
+ .built-actions .btn{flex:1 1 100%}
+ .call-bar{display:flex}
+ body{padding-bottom:72px}
+ .foot{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <div class="head">
+      <a class="logo" href="#top" aria-label="A C Electrical home">
+        <span class="bolt"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2 4.5 13.4H11L9.4 22l9.6-12.8h-6.6z"/></svg></span>
+        <span><b>A C ELECTRICAL</b><small>Power done properly · Windhoek</small></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <ul id="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">How we work</a></li>
+          <li><a href="#area">Service area</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="emergency-chip" href="tel:+26461243552"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>Emergency? Call now</a>
+        <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Electrical services · Windhoek</span>
+        <h1>Power problems? <span>Let’s sort them.</span></h1>
+        <p>From a tripping breaker to a full installation, A C Electrical gets the job done neatly and safely. Call us when the power is out, or when you are ready to start a project.</p>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="tel:+26461243552">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>Call +264 61 243 552</a>
+          <a class="btn btn-outline-light" href="#services">See what we do</a>
+        </div>
+        <div class="hero-note"><i></i> Electrical emergency? Call us first — we will tell you what to do next.</div>
+      </div>
+      <div class="hero-media">
+        <img src="hero.webp" alt="An electrician neatly wiring a distribution board" fetchpriority="high">
+        <div class="hero-badge"><small>When you need us</small>Emergency call-outs</div>
+        <div class="hero-list"><span>Wiring</span><span>Repairs</span><span>Installations</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What we do</span>
+        <h2>One call for the electrical work.</h2>
+        <p>Homes, offices, shops and building projects across Windhoek. If you are not sure what the problem is, describe what is happening and we will take it from there.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal"><span class="svc-num">01</span><span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16M4 16h16M8 4v16M16 4v16"/></svg></span><h3>Wiring &amp; rewiring</h3><p>New circuits, rewiring and clean cable runs for renovations, extensions and new buildings. Neat work that is easy to trace later.</p></article>
+        <article class="svc reveal"><span class="svc-num">02</span><span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.5 4.5a5 5 0 0 0-6.4 6.4L3 16l4.9 4.9 5.1-5.1a5 5 0 0 0 6.4-6.4l-3.1 3.1-3.3-.7-.7-3.3 3.2-3Z"/></svg></span><h3>Fault finding &amp; repairs</h3><p>Tripping breakers, dead plugs, flickering lights or partial power loss. We trace the fault and explain the repair before we start.</p></article>
+        <article class="svc reveal"><span class="svc-num">03</span><span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M5 10l7-7 7 7M5 14h14"/></svg></span><h3>Installations</h3><p>Lights, plugs, geysers, stoves, distribution boards, air-conditioning points and other fixed electrical equipment.</p></article>
+        <article class="svc reveal"><span class="svc-num">04</span><span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20V10l8-6 8 6v10H4Z"/><path d="M9 20v-6h6v6"/></svg></span><h3>Home &amp; property upgrades</h3><p>Adding plugs and lights, upgrading old boards or preparing a property for a new kitchen, extension or outdoor area.</p></article>
+        <article class="svc wide reveal"><span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-5h6v5M9 11h.01M15 11h.01"/></svg></span><div><h3>Building &amp; project work</h3><p>Planning a build, shop fit-out or larger repair? Bring us in early so the electrical layout is practical, compliant and ready for the next stage.</p></div><span class="svc-num">05</span></article>
+      </div>
+      <div class="svc-cta reveal">
+        <p>Not sure which service you need?<small>Tell us what is happening. We will point you in the right direction.</small></p>
+        <a class="btn btn-navy" href="tel:+26461243552">Talk to an electrician</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">How we work</span>
+        <h2>Straightforward from first call to final switch-on.</h2>
+      </div>
+      <div class="proc-grid reveal">
+        <div class="proc"><b>01</b><h3>You call. We listen.</h3><p>Tell us what has happened, where you are and how urgent it is. For an emergency, we will advise you on the phone right away.</p></div>
+        <div class="proc"><b>02</b><h3>We check the job.</h3><p>We find the cause or look at the scope of the project, then explain what needs to be done and what it should cost.</p></div>
+        <div class="proc"><b>03</b><h3>We do it properly.</h3><p>Once you are happy, we carry out the work neatly and test everything before we leave. No guesswork.</p></div>
+      </div>
+      <div class="area" id="area">
+        <div class="area-copy reveal">
+          <h3>Based in Windhoek. Here to help across the city.</h3>
+          <p>You will find us at 07 Jordaan Street, Windhoek. We serve households, landlords, shops, offices and building contractors in Windhoek and the surrounding areas.</p>
+          <p>Outside the city? Call us with your location and we will tell you if we can assist.</p>
+          <div class="area-tags"><span>Windhoek</span><span>Surrounding areas</span><span>Emergency call-outs</span><span>Project quotes</span></div>
+        </div>
+        <div class="area-map reveal" aria-label="Illustrative map of Windhoek and the A C Electrical service area">
+          <span class="base">A C Electrical · 07 Jordaan Street</span>
+          <span class="pulse"></span>
+          <svg viewBox="0 0 600 300" aria-hidden="true"><g fill="none" stroke="#2a4d70" stroke-width="1.2" opacity=".8"><path d="M-20 70C110 60 190 120 330 90s180-30 300 10"/><path d="M-10 200C110 150 220 210 350 170s160-40 280-10"/><path d="M90-10C110 80 70 180 130 310"/><path d="M250-10C280 60 230 180 300 310"/><path d="M410-10C380 90 450 190 420 310"/><path d="M540-10C500 90 560 170 550 310"/><path d="M-20 270C90 260 170 280 250 300"/></g><g fill="#1b6fb8" opacity=".22"><circle cx="120" cy="115" r="3"/><circle cx="190" cy="200" r="2.5"/><circle cx="460" cy="100" r="3"/><circle cx="380" cy="235" r="2.5"/><circle cx="500" cy="210" r="2"/><circle cx="170" cy="40" r="2"/><circle cx="320" cy="130" r="2.5"/></g></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Call now or send us the details.</h2>
+        <p>For electrical faults, phoning is fastest. For quotes and project enquiries, email is a good place to start.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <small>Phone · fastest for emergencies</small>
+          <a class="big" href="tel:+26461243552">+264 61 243 552</a>
+          <p>A C Electrical, 07 Jordaan Street, Windhoek.</p>
+          <a class="btn btn-yellow" href="tel:+26461243552">Emergency call button</a>
+        </div>
+        <div class="contact-card email reveal">
+          <small>Email · quotes &amp; project enquiries</small>
+          <a class="big" href="mailto:ac.elect@afol.com.na">ac.elect@afol.com.na</a>
+          <p>Tell us where you are, what the job involves and when you need it done.</p>
+          <a class="btn btn-outline" href="mailto:ac.elect@afol.com.na?subject=Electrical%20enquiry%20via%20website">Email your enquiry</a>
+        </div>
+        <div class="contact-card reveal">
+          <small>Find us</small>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=07+Jordaan+Street%2C+Windhoek" target="_blank" rel="noopener">07 Jordaan Street, Windhoek</a>
+          <p>Open the address in Google Maps for directions from where you are.</p>
+          <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&amp;query=07+Jordaan+Street%2C+Windhoek" target="_blank" rel="noopener">Open directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="built" aria-label="Website credit">
+    <div class="wrap built-in">
+      <div>
+        <h3>Built by Kandjii Marketing</h3>
+        <p>This is a demo website for A C Electrical. Kandjii Marketing builds websites and runs ads for Namibian businesses. Want a site like this for your business?</p>
+      </div>
+      <div class="built-actions">
+        <a class="btn btn-navy" href="mailto:info@kandjiimarketing.com">info@kandjiimarketing.com</a>
+        <a class="btn btn-yellow" href="https://wa.me/264813833738?text=Hello%20Kandjii%20Marketing%2C%20I%20saw%20the%20A%20C%20Electrical%20demo%20website." target="_blank" rel="noopener">WhatsApp +264 81 383 3738</a>
+        <a class="btn btn-outline" href="../">All demos</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> A C Electrical · 07 Jordaan Street, Windhoek · +264 61 243 552</span>
+    <span>Demo website prepared by <a href="../">Kandjii Marketing</a></span>
+  </div>
+</footer>
+
+<div class="call-bar" role="region" aria-label="Emergency call">
+  <span>Electrical emergency?<small>Tap to call A C Electrical</small></span>
+  <a href="tel:+26461243552">Call now</a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const year=document.getElementById('year'); if(year) year.textContent=new Date().getFullYear();
+  const burger=document.getElementById('burger'), list=document.getElementById('nav-list');
+  burger.addEventListener('click',()=>{const open=list.classList.toggle('open');burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Close menu':'Open menu');});
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{list.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08});items.forEach(el=>io.observe(el));}else{items.forEach(el=>el.classList.add('in'));}
+})();
+</script>
+</body>
+</html>
