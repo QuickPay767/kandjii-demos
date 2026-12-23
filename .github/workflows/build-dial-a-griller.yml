@@ -44,7 +44,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm -r -q .dg-upload
-          git rm -q dial-a-griller/probe.txt .github/workflows/probe-dial-a-griller.yml
+          git rm -q dial-a-griller/probe.txt
           git add dial-a-griller index.html
           git commit -m "Add Dial a Griller demo: five-page editorial site with real Instagram photos"
           git push
