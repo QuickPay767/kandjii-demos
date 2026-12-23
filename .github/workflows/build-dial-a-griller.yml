@@ -22,11 +22,12 @@ jobs:
           83a32268ddf4090be8c70a3da3091cb571e49a87f574deed2a00e8a83247200f  .dg-upload/q9.txt
           53616f0fee148917883a5811789d27edb88e91b0be5ea28910bcb814638f1548  .dg-upload/q10.txt
           f0cd0a0b2d9d65817d7bed2436b3da38a85de4f2ba80b2a694066bacda7252e4  .dg-upload/q11.txt
-          d56d162eb499eb3f8ac3f9cc695d8f0830aa870fdbf1695a515cd870652c481a  .dg-upload/q12.txt
+          5798c3c4ed6fcd78f39adb836a486930ba1bff0c4d78736cc012627570246032  .dg-upload/q12.txt
           SHA
       - name: Decode upload
         run: |
-          cat .dg-upload/q0.txt .dg-upload/q1.txt .dg-upload/q2.txt .dg-upload/q3.txt .dg-upload/q4.txt .dg-upload/q5.txt .dg-upload/q6.txt .dg-upload/q7.txt .dg-upload/q8.txt .dg-upload/q9.txt .dg-upload/q10.txt .dg-upload/q11.txt .dg-upload/q12.txt > /tmp/upload.tar.gz
+          cat .dg-upload/q0.txt .dg-upload/q1.txt .dg-upload/q2.txt .dg-upload/q3.txt .dg-upload/q4.txt .dg-upload/q5.txt .dg-upload/q6.txt .dg-upload/q7.txt .dg-upload/q8.txt .dg-upload/q9.txt .dg-upload/q10.txt .dg-upload/q11.txt > /tmp/upload.tar.gz
+          base64 -d .dg-upload/q12.txt >> /tmp/upload.tar.gz
           echo "1b10848c550fc8efff4e58cf33cf961c5ceff17d5caba6dbe6445ea0d6fc7472  /tmp/upload.tar.gz" | sha256sum -c -
           rm -rf /tmp/dgb && mkdir -p /tmp/dgb && tar xzf /tmp/upload.tar.gz -C /tmp/dgb
           cp -r /tmp/dgb/site/. .
