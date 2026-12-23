@@ -40,11 +40,20 @@ jobs:
           python3 /tmp/dgb/build/build.py
       - name: Commit and push
         run: |
-          git status --short | head -40
+          exec > >(tee /tmp/step.log) 2>&1
+          set -x
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm -r -q .dg-upload
           git rm -q dial-a-griller/probe.txt
-          git add dial-a-griller index.html
+          git add -A dial-a-griller index.html
+          git status --short | head -60
           git commit -m "Add Dial a Griller demo: five-page editorial site with real Instagram photos"
-          git push
+          git pull --rebase origin main || true
+          git push origin HEAD:main
+      - name: Upload step log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: push-log
+          path: /tmp/step.log
