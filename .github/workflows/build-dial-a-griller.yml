@@ -1,0 +1,49 @@
+name: Build dial-a-griller demo
+on: push
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check upload parts
+        run: |
+          sha256sum -c <<'SHA'
+          37662252a237bb8bd9daeec319a578b557b2e2cea553c4f72e6e9941635104d3  .dg-upload/q0.txt
+          b812e20f0bfd5c454b0c3d4c9701d10f9932cfa4d3a57fc162288dc22b46f3c0  .dg-upload/q1.txt
+          12f965c4fc039f0327515972d84a60940541ed444bbb8b19f8adf57a11fa30c6  .dg-upload/q2.txt
+          346482de2d0a22b88c4ee80caaf40b987d30c8497821ab8a7112df9c2c1396f8  .dg-upload/q3.txt
+          0a0f947290bbbbfcdac68be6ecd6ce185de4382ed8c9107b96532002324216f5  .dg-upload/q4.txt
+          61fec018b13e44932eef3e4b4e0f90580eeef07743559080f4437b95cce864a6  .dg-upload/q5.txt
+          a978ad70f1ca99179b478a82157546a147c966ab60979b0bc01e9aab8b9076c9  .dg-upload/q6.txt
+          3925520a8e88c410b902e849f88f3231b6b8669545aa7e9ab3724d9c04f673ae  .dg-upload/q7.txt
+          be0260a6b868553fa560c53249c3e3ecf878807cc32043046dde38ae8cd42c61  .dg-upload/q8.txt
+          83a32268ddf4090be8c70a3da3091cb571e49a87f574deed2a00e8a83247200f  .dg-upload/q9.txt
+          53616f0fee148917883a5811789d27edb88e91b0be5ea28910bcb814638f1548  .dg-upload/q10.txt
+          f0cd0a0b2d9d65817d7bed2436b3da38a85de4f2ba80b2a694066bacda7252e4  .dg-upload/q11.txt
+          d56d162eb499eb3f8ac3f9cc695d8f0830aa870fdbf1695a515cd870652c481a  .dg-upload/q12.txt
+          SHA
+      - name: Decode upload
+        run: |
+          cat .dg-upload/q0.txt .dg-upload/q1.txt .dg-upload/q2.txt .dg-upload/q3.txt .dg-upload/q4.txt .dg-upload/q5.txt .dg-upload/q6.txt .dg-upload/q7.txt .dg-upload/q8.txt .dg-upload/q9.txt .dg-upload/q10.txt .dg-upload/q11.txt .dg-upload/q12.txt > /tmp/upload.tar.gz
+          echo "1b10848c550fc8efff4e58cf33cf961c5ceff17d5caba6dbe6445ea0d6fc7472  /tmp/upload.tar.gz" | sha256sum -c -
+          rm -rf /tmp/dgb && mkdir -p /tmp/dgb && tar xzf /tmp/upload.tar.gz -C /tmp/dgb
+          cp -r /tmp/dgb/site/. .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build photos and fonts
+        run: |
+          pip install --quiet pillow
+          python3 /tmp/dgb/build/build.py
+      - name: Commit and push
+        run: |
+          git status --short | head -40
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r -q .dg-upload
+          git rm -q dial-a-griller/probe.txt .github/workflows/probe-dial-a-griller.yml
+          git add dial-a-griller index.html
+          git commit -m "Add Dial a Griller demo: five-page editorial site with real Instagram photos"
+          git push
