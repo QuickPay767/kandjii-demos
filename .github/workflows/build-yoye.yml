@@ -1,5 +1,6 @@
 name: build-yoye
 on:
+  workflow_dispatch:
   push:
     paths:
       - '.github/workflows/build-yoye.yml'
