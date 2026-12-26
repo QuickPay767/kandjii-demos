@@ -1,0 +1,33 @@
+name: Build Yoye demo
+on:
+  push:
+    paths:
+      - '.github/workflows/build-yoye.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch files and update
+        run: |
+          set -euo pipefail
+          cd yoye-guesthouse
+          BIN=https://filebin.net/yoyeguest26
+          for n in logo hero king double welcome room exterior; do
+            curl -fsSL -H 'Accept: application/octet-stream' "$BIN/$n.webp" -o "img/$n.webp"
+          done
+          curl -fsSL -H 'Accept: application/octet-stream' "$BIN/index.html" -o index.html
+          git rm -q img/breakfast.webp
+          ls -la img
+      - name: Commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A yoye-guesthouse
+          git commit -m 'Rebuild Yoye Guesthouse demo: real photos, brand colours, details from posts' || echo 'no changes'
+          git push
