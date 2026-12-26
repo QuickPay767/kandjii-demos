@@ -1,0 +1,87 @@
+name: build-yoye
+on:
+  push:
+    paths:
+      - '.github/workflows/build-yoye.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Assemble Yoye Guesthouse demo
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 - <<'PY'
+          import base64, io, os, urllib.request
+          from PIL import Image
+          imgs = {
+            'hero': 'https://www.codebuff.com/api/v1/generate-image/b66ac231-6119-47a8-a6c4-b4e959b10834.jpg',
+            'king': 'https://www.codebuff.com/api/v1/generate-image/6d31099e-88a9-4ba4-98b9-db66308e9cd7.jpg',
+            'double': 'https://www.codebuff.com/api/v1/generate-image/69bb7ad9-6b28-41af-86a3-8dd5f13477a5.jpg',
+            'breakfast': 'https://www.codebuff.com/api/v1/generate-image/aaa95ef7-6fcd-4362-a338-3d57bb450a1e.jpg',
+          }
+          out = 'yoye-guesthouse/img'
+          os.makedirs(out, exist_ok=True)
+          for name, url in imgs.items():
+              req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+              data = urllib.request.urlopen(req, timeout=90).read()
+              im = Image.open(io.BytesIO(data)).convert('RGB')
+              w, h = im.size
+              if w > 1000:
+                  im = im.resize((1000, round(h * 1000 / w)), Image.LANCZOS)
+              im.save(out + '/' + name + '.webp', 'WEBP', quality=80, method=6)
+              print('saved', name, im.size)
+          b64 = ''.join(open('yoye-guesthouse/_build/logo.b64').read().split())
+          open(out + '/logo.webp', 'wb').write(base64.b64decode(b64))
+          print('saved logo', os.path.getsize(out + '/logo.webp'))
+          page = ''.join(open('yoye-guesthouse/_build/p%d.txt' % i, encoding='utf-8').read() for i in range(1, 7))
+          open('yoye-guesthouse/index.html', 'w', encoding='utf-8').write(page)
+          print('page bytes', len(page.encode('utf-8')))
+          for i in range(1, 7):
+              os.remove('yoye-guesthouse/_build/p%d.txt' % i)
+          os.remove('yoye-guesthouse/_build/logo.b64')
+          os.rmdir('yoye-guesthouse/_build')
+          hub = open('index.html', encoding='utf-8').read()
+          if 'yoye-guesthouse/' not in hub:
+              section = '''  <section class="yoye-demo" id="yoye-demo" style="padding:0 0 90px">
+    <div class="wrap">
+      <div class="demos-top reveal">
+        <div>
+          <span class="kicker" style="color:#8f4423;margin-bottom:12px"><i style="background:#bf5b2f;box-shadow:0 0 0 4px rgba(191,91,47,.14)"></i>New: guesthouse in Ongwediva</span>
+          <h2>Yoye Guesthouse.</h2>
+        </div>
+        <p>A calm, warm one-page site for a guesthouse in Ongwediva, northern Namibia. Cream, clay and olive, their real logo, King and Double rooms, and WhatsApp booking as the main way to book.</p>
+      </div>
+      <div class="demo-grid">
+        <a class="card reveal" href="yoye-guesthouse/" target="_blank" rel="noopener" aria-label="Open Yoye Guesthouse demo">
+          <div class="browser" aria-hidden="true"><i></i><i></i><i></i><span>kandjiimarketing.com/demos/yoye-guesthouse</span></div>
+          <div class="card-img"><span class="card-num">Guesthouse</span><img src="yoye-guesthouse/img/hero.webp" alt="Illustrative calm bedroom with white linen and an olive-green bed runner" loading="lazy"><span class="card-cat">Guesthouse</span></div>
+          <div class="card-body">
+            <h3>Yoye Guesthouse</h3>
+            <p>Be at home in Ongwediva. A quiet guesthouse on John Pandeni Street with King and Double rooms, rates on request and a WhatsApp button that opens a chat to book.</p>
+            <div class="tags"><span>1 page</span><span>Rooms</span><span>Book on WhatsApp</span></div>
+            <div class="card-foot"><span class="dots" aria-hidden="true"><i style="background:#f7f1e6"></i><i style="background:#bf5b2f"></i><i style="background:#7c8a3c"></i></span><span class="open">Open demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg></span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+'''
+              marker = '  <section class="braai-demo" id="braai-demo"'
+              if marker not in hub:
+                  raise SystemExit('hub marker not found')
+              hub = hub.replace(marker, section + marker, 1)
+              open('index.html', 'w', encoding='utf-8').write(hub)
+              print('hub patched')
+          PY
+          git config user.name "Freebuff"
+          git config user.email "noreply@freebuff.com"
+          git add -A yoye-guesthouse index.html
+          git diff --cached --quiet || git commit -m "Add Yoye Guesthouse images, page and hub listing"
+          git pull --rebase origin main
+          git push origin HEAD:main
