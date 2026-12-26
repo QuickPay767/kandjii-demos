@@ -1,0 +1,24 @@
+  <section class="yoye-demo" id="yoye-demo" style="padding:0 0 90px">
+    <div class="wrap">
+      <div class="demos-top reveal">
+        <div>
+          <span class="kicker" style="color:#8f4423;margin-bottom:12px"><i style="background:#bf5b2f;box-shadow:0 0 0 4px rgba(191,91,47,.14)"></i>New: guesthouse in Ongwediva</span>
+          <h2>Yoye Guesthouse.</h2>
+        </div>
+        <p>A calm, warm one-page site for a guesthouse in Ongwediva, northern Namibia. Cream, clay and olive, their real logo, King and Double rooms, and WhatsApp booking as the main way to book.</p>
+      </div>
+      <div class="demo-grid">
+        <a class="card reveal" href="yoye-guesthouse/" target="_blank" rel="noopener" aria-label="Open Yoye Guesthouse demo">
+          <div class="browser" aria-hidden="true"><i></i><i></i><i></i><span>kandjiimarketing.com/demos/yoye-guesthouse</span></div>
+          <div class="card-img"><span class="card-num">Guesthouse</span><img src="yoye-guesthouse/img/hero.webp" alt="Illustrative calm bedroom with white linen and an olive-green bed runner" loading="lazy"><span class="card-cat">Guesthouse</span></div>
+          <div class="card-body">
+            <h3>Yoye Guesthouse</h3>
+            <p>Be at home in Ongwediva. A quiet guesthouse on John Pandeni Street with King and Double rooms, rates on request and a WhatsApp button that opens a chat to book.</p>
+            <div class="tags"><span>1 page</span><span>Rooms</span><span>Book on WhatsApp</span></div>
+            <div class="card-foot"><span class="dots" aria-hidden="true"><i style="background:#f7f1e6"></i><i style="background:#bf5b2f"></i><i style="background:#7c8a3c"></i></span><span class="open">Open demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg></span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
