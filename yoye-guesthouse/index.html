@@ -53,7 +53,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{background:var(--white);color:var(--ink);font-family:var(--sans);font-size:1.02rem;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1.06;letter-spacing:-.01em}
 .wrap{width:min(1140px,calc(100% - 2 * var(--pad)));margin-inline:auto}
@@ -81,7 +81,7 @@ h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1.06;letter-spacing
 .stripe{height:5px;background:linear-gradient(90deg,var(--green) 0 25%,var(--red) 0 50%,var(--ochre) 0 75%,var(--ink) 0 100%)}
 .top-in{height:80px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .brand{display:flex;align-items:center;flex:none}
-.brand img{width:142px;height:auto}
+.brand img{width:152px;height:auto}
 .top-nav{display:flex;align-items:center;gap:28px}
 .top-nav a:not(.btn){font-size:.92rem;font-weight:700;color:var(--ink-soft);transition:color .2s}
 .top-nav a:not(.btn):hover{color:var(--green-deep)}
@@ -215,7 +215,7 @@ footer{padding:26px 0;font-size:.82rem;color:var(--ink-soft);background:var(--wh
 @media (max-width:640px){
   html{scroll-padding-top:72px}
   .top-in{height:68px}
-  .brand img{width:116px}
+  .brand img{width:126px}
   .top-nav a:not(.btn){display:none}
   .top-nav .btn{padding:9px 14px;font-size:.82rem}
   .hero{padding-top:26px}
@@ -243,7 +243,7 @@ footer{padding:26px 0;font-size:.82rem;color:var(--ink-soft);background:var(--wh
   <div class="stripe" aria-hidden="true"></div>
   <div class="wrap top-in">
     <a class="brand" href="#top" aria-label="Yoye Guesthouse home">
-      <img src="img/logo.webp" alt="Yoye Guesthouse — be at home" width="607" height="297">
+      <img src="img/logo.webp" alt="Yoye Guesthouse — be at home" width="560" height="251">
     </a>
     <nav class="top-nav" aria-label="Main">
       <a href="#rooms">Rooms</a>
