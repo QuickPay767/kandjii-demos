@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoye Guesthouse | Be at home in Ongwediva, Namibia</title>
+<meta name="description" content="Yoye Guesthouse is a calm, welcoming guesthouse on John Pandeni Street in Ongwediva, northern Namibia. King and Double rooms. Book on WhatsApp: +264 81 458 8488.">
+<meta name="theme-color" content="#f7f1e6">
+<meta property="og:title" content="Yoye Guesthouse | Be at home in Ongwediva">
+<meta property="og:description" content="A calm, welcoming guesthouse in Ongwediva, northern Namibia. King and Double rooms. Book on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23bf5b2f'/%3E%3Cpath d='M20 16l12 17 12-17M32 33v16' stroke='%23f7f1e6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BedAndBreakfast",
+  "name": "Yoye Guesthouse",
+  "slogan": "Be at home",
+  "telephone": "+264 81 458 8488",
+  "email": "yoyebnb@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Erf 3467, John Pandeni Street",
+    "addressLocality": "Ongwediva",
+    "addressRegion": "Oshana",
+    "addressCountry": "NA"
+  }
+}
+</script>
+<style>
+:root{
+  --cream:#f7f1e6;
+  --cream-2:#efe5d2;
+  --sand:#e3d5bc;
+  --ink:#2b231b;
+  --ink-soft:#5c5145;
+  --clay:#bf5b2f;
+  --clay-deep:#9e4722;
+  --olive:#7c8a3c;
+  --olive-deep:#3a3d24;
+  --line:rgba(43,35,27,.14);
+  --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,"Times New Roman",serif;
+  --sans:"Gill Sans","Gill Sans MT","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  --pad:clamp(20px,5vw,44px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:1.02rem;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.015em}
+.wrap{width:min(1120px,calc(100% - 2 * var(--pad)));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--cream);padding:10px 16px;z-index:200;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;border:1.5px solid transparent;font-family:var(--sans);font-weight:600;font-size:.95rem;letter-spacing:.01em;transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-clay{background:var(--clay);color:#fff8ef}
+.btn-clay:hover{background:var(--clay-deep);transform:translateY(-2px)}
+.btn-cream{background:var(--cream);color:var(--ink)}
+.btn-cream:hover{background:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(43,35,27,.35);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.link-line{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;color:var(--clay-deep);border-bottom:1px solid rgba(158,71,34,.35);padding-bottom:2px;transition:border-color .2s,gap .2s}
+.link-line:hover{border-color:var(--clay-deep);gap:12px}
+.link-line svg{width:15px;height:15px}
+
+/* Header */
+.top{position:sticky;top:0;z-index:90;background:rgba(247,241,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{height:80px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand img{width:112px;height:auto}
+.brand span{display:none}
+.top-nav{display:flex;align-items:center;gap:28px}
+.top-nav a:not(.btn){font-size:.9rem;font-weight:600;color:var(--ink-soft);transition:color .2s}
+.top-nav a:not(.btn):hover{color:var(--clay-deep)}
+.top-nav .btn{padding:10px 18px;font-size:.86rem}
+
+/* Hero */
+.hero{position:relative;padding:clamp(36px,6vw,74px) 0 clamp(48px,7vw,90px);overflow:hidden}
+.hero::before{content:"";position:absolute;left:-180px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(124,138,60,.13),transparent 68%);pointer-events:none}
+.hero::after{content:"";position:absolute;right:-140px;bottom:-220px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(191,91,47,.11),transparent 68%);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(30px,5.5vw,70px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--olive);margin-bottom:22px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--olive)}
+.hero h1{font-size:clamp(2.9rem,6.4vw,5.2rem);line-height:1.02}
+.hero h1 em{font-style:italic;color:var(--clay)}
+.hero p.lead{margin:24px 0 32px;font-size:clamp(1.02rem,1.4vw,1.14rem);color:var(--ink-soft);max-width:33em}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px}
+.hero-contact{margin-top:30px;font-size:.88rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:6px 22px}
+.hero-contact a{border-bottom:1px solid transparent;transition:border-color .2s}
+.hero-contact a:hover{border-color:var(--ink-soft)}
+.arch{position:relative;max-width:430px;justify-self:end;width:100%}
+.arch-frame{position:relative;border-radius:999px 999px 22px 22px;padding:10px;border:1px solid rgba(124,138,60,.45)}
+.arch-frame::before{content:"";position:absolute;inset:-18px 24px 30px -22px;border-radius:999px 999px 22px 22px;background:var(--sand);z-index:-1;opacity:.75}
+.arch-img{position:relative;overflow:hidden;border-radius:999px 999px 14px 14px;aspect-ratio:3/3.7;background:var(--sand)}
+.arch-img img{width:100%;height:100%;object-fit:cover;animation:breathe 16s ease-in-out infinite alternate}
+@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.07)}}
+.tag-note{position:absolute;left:50%;bottom:-15px;transform:translateX(-50%);background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+.sprig{position:absolute;top:-6px;right:-10px;width:74px;height:74px;color:var(--olive);animation:sway 7s ease-in-out infinite alternate;transform-origin:bottom left}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+
+/* Welcome note */
+.note{padding:clamp(48px,6vw,72px) 0 clamp(40px,5vw,60px);text-align:center}
+.note-in{max-width:660px;margin-inline:auto}
+.divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--olive);margin-bottom:22px}
+.divider i{display:block;width:44px;height:1px;background:rgba(124,138,60,.5)}
+.divider svg{width:20px;height:20px}
+.note p{font-family:var(--serif);font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.4;color:var(--ink)}
+.note p em{font-style:italic;color:var(--clay)}
+
+/* Rooms */
+.rooms{background:var(--cream-2);padding:clamp(56px,7vw,96px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 40px;flex-wrap:wrap;margin-bottom:clamp(34px,4.5vw,56px)}
+.sec-head h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.sec-head p{color:var(--ink-soft);font-size:.96rem;max-width:26em;text-align:right}
+.room{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4.4vw,56px);align-items:center;padding:clamp(22px,3vw,32px) 0}
+.room + .room{border-top:1px solid var(--line)}
+.room-img{position:relative;overflow:hidden;border-radius:20px;aspect-ratio:5/4;background:var(--sand)}
+.room-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.room:hover .room-img img{transform:scale(1.045)}
+.room-img .tag-note{left:auto;right:16px;bottom:16px;transform:none}
+.room-num{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--clay);display:block;margin-bottom:8px}
+.room h3{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-bottom:12px}
+.room p{color:var(--ink-soft);max-width:30em;margin-bottom:22px}
+.room-meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.rate{display:inline-flex;align-items:center;gap:8px;font-size:.86rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#4c5228;background:rgba(124,138,60,.14);border-radius:999px;padding:8px 15px}
+.rate::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--olive)}
+.room.alt .room-img{order:2}
+.rooms-foot{margin-top:26px;padding-top:26px;border-top:1px solid var(--line);font-size:.92rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.rooms-foot a{color:var(--clay-deep);font-weight:600;border-bottom:1px solid rgba(158,71,34,.35)}
+.rooms-foot a:hover{border-color:var(--clay-deep)}
+
+/* Good to know */
+.know{padding:clamp(56px,7vw,96px) 0}
+.know-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,68px);align-items:center}
+.know-img{position:relative;overflow:hidden;border-radius:22px 22px 120px 22px;aspect-ratio:4/3.3;background:var(--sand)}
+.know-img img{width:100%;height:100%;object-fit:cover}
+.know-img .tag-note{left:16px;right:auto;bottom:16px;transform:none}
+.know h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:26px}
+.know-list{display:grid;gap:0}
+.know-item{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
+.know-item:last-child{border-bottom:1px solid var(--line)}
+.know-item dt{font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--olive)}
+.know-item dd{font-size:1rem;color:var(--ink)}
+.know-item dd span{display:block;font-size:.9rem;color:var(--ink-soft);margin-top:2px}
+.know-item dd a{color:var(--clay-deep);font-weight:600;border-bottom:1px solid rgba(158,71,34,.35)}
+
+/* Find us */
+.find{background:var(--olive-deep);color:var(--cream);padding:clamp(52px,6.5vw,86px) 0;position:relative;overflow:hidden}
+.find::after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;border:1px solid rgba(247,241,230,.13);pointer-events:none}
+.find-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center}
+.find h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}
+.find p{color:rgba(247,241,230,.78);max-width:32em}
+.find-side{display:grid;gap:12px;justify-items:start}
+.find-side .btn-ghost{border-color:rgba(247,241,230,.4);color:var(--cream)}
+.find-side .btn-ghost:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.find-addr{display:flex;gap:12px;align-items:flex-start;margin-top:18px;color:rgba(247,241,230,.9);font-size:.95rem}
+.find-addr svg{width:19px;height:19px;flex:none;margin-top:3px;color:#c9d48f}
+
+/* Book band */
+.book{background:var(--clay);color:#fff6ec;padding:clamp(56px,7vw,92px) 0;position:relative;overflow:hidden}
+.book::before{content:"";position:absolute;left:50%;top:50%;width:130%;height:150%;transform:translate(-50%,-50%);background:radial-gradient(ellipse at center,rgba(255,246,236,.12),transparent 62%);pointer-events:none}
+.book-in{position:relative;z-index:1;text-align:center;max-width:640px;margin-inline:auto}
+.book .eyebrow{color:#ffe3c4}
+.book .eyebrow::before{background:#ffe3c4}
+.book h2{font-size:clamp(2.3rem,5vw,3.9rem);margin-bottom:14px}
+.book h2 em{font-style:italic}
+.book p{color:rgba(255,246,236,.88);margin-bottom:30px}
+.book-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 18px;margin-bottom:26px}
+.book-lines{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font-size:.92rem;color:rgba(255,246,236,.92)}
+.book-lines a{border-bottom:1px solid rgba(255,246,236,.4);transition:border-color .2s}
+.book-lines a:hover{border-color:#fff6ec}
+
+/* Footer */
+footer{padding:28px 0;font-size:.8rem;color:var(--ink-soft)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px 20px;flex-wrap:wrap}
+.foot b{font-family:var(--serif);font-weight:500;font-size:.95rem;color:var(--ink)}
+.foot a{color:var(--clay-deep);font-weight:600}
+
+/* Motion */
+.js .rise{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rise.in{opacity:1;transform:none}
+.js .room-img{clip-path:inset(0 0 0 0)}
+.js .d1{transition-delay:.08s}
+.js .d2{transition-delay:.16s}
+.js .d3{transition-delay:.24s}
+
+/* Responsive */
+@media (max-width:920px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .arch{justify-self:start;max-width:360px}
+  .room{grid-template-columns:1fr;gap:22px}
+  .room.alt .room-img{order:0}
+  .room-img{aspect-ratio:16/10}
+  .know-grid,.find-grid{grid-template-columns:1fr}
+  .sec-head p{text-align:left}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:70px}
+  .top-in{height:68px}
+  .brand img{width:96px}
+  .top-nav a:not(.btn){display:none}
+  .top-nav .btn{padding:9px 15px;font-size:.8rem}
+  .hero{padding-top:28px}
+  .hero h1{font-size:clamp(2.6rem,12.5vw,3.4rem)}
+  .arch{max-width:300px}
+  .sprig{width:56px;height:56px;right:-4px}
+  .know-item{grid-template-columns:1fr;gap:4px}
+  .find-side{justify-items:stretch}
+  .find-side .btn{width:100%}
+  .btn{padding:14px 22px}
+  .hero-cta .btn{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .js .rise{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Yoye Guesthouse home">
+      <img src="img/logo.webp" alt="Yoye Guesthouse — be at home" width="600" height="277">
+    </a>
+    <nav class="top-nav" aria-label="Main">
+      <a href="#rooms">Rooms</a>
+      <a href="#find">Find us</a>
+      <a class="btn btn-clay" href="https://wa.me/264814588488?text=Hello%20Yoye%20Guesthouse%2C%20I%20would%20like%20to%20book%20a%20room." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 0-1.6-.1a13 13 0 0 1-3.6-2.2 14 14 0 0 1-2.4-3.3c-.3-.6-.4-1.2-.2-1.7.1-.4.6-1 1-1.1.3-.1.6-.1.8.3l.8 1.5c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.5 2.3.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.8c.4.2.4.4.2.8Z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Guesthouse · Ongwediva, Namibia</span>
+        <h1>Be <em>at home</em> in Ongwediva.</h1>
+        <p class="lead">Yoye Guesthouse is a quiet, welcoming place to rest in northern Namibia. Comfortable rooms, warm hosts and a calm space to come back to after a long day.</p>
+        <div class="hero-cta">
+          <a class="btn btn-clay" href="https://wa.me/264814588488?text=Hello%20Yoye%20Guesthouse%2C%20I%20would%20like%20to%20book%20a%20room." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 0-1.6-.1a13 13 0 0 1-3.6-2.2 14 14 0 0 1-2.4-3.3c-.3-.6-.4-1.2-.2-1.7.1-.4.6-1 1-1.1.3-.1.6-.1.8.3l.8 1.5c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.5 2.3.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.8c.4.2.4.4.2.8Z"/></svg>
+            Book on WhatsApp
+          </a>
+          <a class="link-line" href="#rooms">See our rooms
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </div>
+        <div class="hero-contact">
+          <span>Call <a href="tel:+26465238383">+264 65 238 383</a></span>
+          <span>Mobile <a href="tel:+264814588488">+264 81 458 8488</a></span>
+        </div>
+      </div>
+      <div class="arch">
+        <svg class="sprig" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M14 56C22 40 34 26 52 14"/><path d="M24 42c-6-3-11-2-14 2 5 2 10 1 14-2ZM30 34c-2-7 0-12 4-15 2 6 0 12-4 15ZM36 28c6 1 10 5 11 10-6-2-9-5-11-10ZM42 22c2-5 6-8 11-8-1 5-5 8-11 8Z"/>
+        </svg>
+        <div class="arch-frame">
+          <div class="arch-img">
+            <img src="img/hero.webp" alt="A calm guesthouse bedroom with white linen, an olive-green bed runner and warm evening light" width="880" height="1184">
+          </div>
+        </div>
+        <span class="tag-note">Illustrative image</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="note" aria-label="Welcome">
+    <div class="wrap note-in rise">
+      <div class="divider" aria-hidden="true"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 21V9"/><path d="M12 13c-4 0-6-2-7-5 4 0 6 2 7 5ZM12 11c4 0 6-2 7-5-4 0-6 2-7 5Z"/></svg><i></i></div>
+      <p>“Where you will feel <em>at home</em>.” A small guesthouse in Ongwediva, run with care for travellers, families and anyone passing through the north.</p>
+    </div>
+  </section>
+
+  <section class="rooms" id="rooms">
+    <div class="wrap">
+      <div class="sec-head rise">
+        <div>
+          <span class="eyebrow">Rooms</span>
+          <h2>Two rooms to rest in.</h2>
+        </div>
+        <p>Simple, clean and comfortable. Rates are on request — send us a message on WhatsApp and we will help you pick.</p>
+      </div>
+
+      <article class="room rise">
+        <div class="room-img">
+          <img src="img/king.webp" alt="A comfortable king room with white linen, wooden headboard and an olive-green bed runner" loading="lazy" width="1000" height="743">
+          <span class="tag-note">Illustrative image</span>
+        </div>
+        <div>
+          <span class="room-num">01</span>
+          <h3>King Room</h3>
+          <p>A roomy bed for slow mornings and deep sleep. Soft white linen, warm lighting and enough space to stretch out after a long drive north.</p>
+          <div class="room-meta">
+            <span class="rate">Rates on request</span>
+            <a class="link-line" href="https://wa.me/264814588488?text=Hello%20Yoye%20Guesthouse%2C%20I%20would%20like%20to%20ask%20about%20the%20King%20Room." target="_blank" rel="noopener">Check the King Room
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room alt rise">
+        <div class="room-img">
+          <img src="img/double.webp" alt="A neat double room with white linen, a terracotta bed runner and a window looking out to the north" loading="lazy" width="1000" height="743">
+          <span class="tag-note">Illustrative image</span>
+        </div>
+        <div>
+          <span class="room-num">02</span>
+          <h3>Double Room</h3>
+          <p>A cosy, tidy room with a comfortable double bed. A good fit for couples, friends or a quiet night before an early start.</p>
+          <div class="room-meta">
+            <span class="rate">Rates on request</span>
+            <a class="link-line" href="https://wa.me/264814588488?text=Hello%20Yoye%20Guesthouse%2C%20I%20would%20like%20to%20ask%20about%20the%20Double%20Room." target="_blank" rel="noopener">Check the Double Room
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <p class="rooms-foot rise">Looking for something else, or more than one room? <a href="https://wa.me/264814588488?text=Hello%20Yoye%20Guesthouse%2C%20I%20would%20like%20to%20ask%20about%20a%20stay." target="_blank" rel="noopener">Ask us on WhatsApp</a> — we are happy to help.</p>
+    </div>
+  </section>
+
+  <section class="know" id="good-to-know">
+    <div class="wrap know-grid">
+      <div class="know-img rise">
+        <img src="img/breakfast.webp" alt="A small, neat breakfast table with white cloth, cups and fruit in warm morning light" loading="lazy" width="1000" height="743">
+        <span class="tag-note">Illustrative image</span>
+      </div>
+      <div class="rise d1">
+        <span class="eyebrow">Good to know</span>
+        <h2>A few simple things.</h2>
+        <dl class="know-list">
+          <div class="know-item">
+            <dt>Rates</dt>
+            <dd>On request<span>Message us on WhatsApp for a quote for your dates.</span></dd>
+          </div>
+          <div class="know-item">
+            <dt>Breakfast</dt>
+            <dd>Available on request<span>Please tell us when you book, so we can plan for you.</span></dd>
+          </div>
+          <div class="know-item">
+            <dt>Address</dt>
+            <dd>Erf 3467, John Pandeni Street<span>Ongwediva, Oshana region, Namibia.</span></dd>
+          </div>
+          <div class="know-item">
+            <dt>Bookings</dt>
+            <dd><a href="https://wa.me/264814588488?text=Hello%20Yoye%20Guesthouse%2C%20I%20would%20like%20to%20book%20a%20room." target="_blank" rel="noopener">WhatsApp +264 81 458 8488</a><span>The fastest way to reach us.</span></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="wrap find-grid">
+      <div class="rise">
+        <span class="eyebrow" style="color:#c9d48f">Find us</span>
+        <h2>Easy to find in Ongwediva.</h2>
+        <p>We are on John Pandeni Street in Ongwediva, in the Oshana region of northern Namibia. Close to town and easy to reach on your way through the north.</p>
+        <div class="find-addr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>Erf 3467, John Pandeni Street<br>Ongwediva, Namibia</span>
+        </div>
+      </div>
+      <div class="find-side rise d1">
+        <a class="btn btn-cream" href="https://www.google.com/maps/place/?q=place_id:ChIJE81BMgCfkxsRL1JJBgFe7qA" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Open in Google Maps
+        </a>
+        <a class="btn btn-ghost" href="tel:+26465238383">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+          Call +264 65 238 383
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap book-in rise">
+      <span class="eyebrow">Book your stay</span>
+      <h2>Your room is <em>waiting.</em></h2>
+      <p>Send us a message on WhatsApp with your dates and how many people are coming. We will reply with the rate and get your room ready.</p>
+      <div class="book-cta">
+        <a class="btn btn-cream" href="https://wa.me/264814588488?text=Hello%20Yoye%20Guesthouse%2C%20I%20would%20like%20to%20book%20a%20room." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 0-1.6-.1a13 13 0 0 1-3.6-2.2 14 14 0 0 1-2.4-3.3c-.3-.6-.4-1.2-.2-1.7.1-.4.6-1 1-1.1.3-.1.6-.1.8.3l.8 1.5c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.5 2.3.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.8c.4.2.4.4.2.8Z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+      <div class="book-lines">
+        <span>Tel: <a href="tel:+26465238383">+264 65 238 383</a></span>
+        <span>Mobile: <a href="tel:+264814588488">+264 81 458 8488</a></span>
+        <span>Email: <a href="mailto:yoyebnb@gmail.com">yoyebnb@gmail.com</a></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>Yoye Guesthouse</b> · John Pandeni Street, Ongwediva, Namibia</span>
+    <span>Demo website by <a href="https://github.com/QuickPay767/kandjii-demos" target="_blank" rel="noopener">Kandjii Marketing</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var items=document.querySelectorAll('.rise');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    items.forEach(function(el){io.observe(el);});
+  } else { items.forEach(function(el){el.classList.add('in');}); }
+})();
+</script>
+</body>
+</html>
