@@ -1,0 +1,29 @@
+name: build-yoye
+on:
+  push:
+    paths:
+      - .github/workflows/build-yoye.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch files
+        run: |
+          set -e
+          mkdir -p yoye-guesthouse
+          for f in index.html robots.txt llms.txt; do
+            curl -fsSL -H "Accept: application/octet-stream" "https://filebin.net/yoyedec27/$f" -o "yoye-guesthouse/$f"
+          done
+          sha256sum yoye-guesthouse/index.html yoye-guesthouse/robots.txt yoye-guesthouse/llms.txt
+          grep -c 'FAQPage' yoye-guesthouse/index.html
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yoye-guesthouse/index.html yoye-guesthouse/robots.txt yoye-guesthouse/llms.txt
+          git commit -m "Rebuild Yoye Guesthouse page: full section list, FAQ, schema, robots and llms"
+          git push
