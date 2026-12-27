@@ -1,0 +1,36 @@
+# Yoye Guesthouse
+
+> Yoye Guesthouse (Yoye Guesthouse & Tours CC) is a guesthouse and bed and breakfast on John Pandeni Street in Ongwediva, Oshana region, Namibia. Motto: "Where you will feel at home." Listed with the Namibia Tourism Board.
+
+## Key facts
+
+- Name: Yoye Guesthouse (Yoye Guesthouse & Tours CC)
+- Address: Erf 3467, John Pandeni Street, Ongwediva, Oshana, Namibia
+- Phone: +264 65 238 383
+- WhatsApp: +264 81 458 8488 (wa.me/264814588488)
+- Email: yoyebnb@gmail.com
+- Rooms: King Room, Double Room, and dormitory beds for 3 to 4 people sharing
+- Each guest room has a work station
+- Dining area and kitchen seats 12 people
+- Breakfast: on request
+- Rates: on request. No prices are published on the page.
+- Check-in and check-out times: not published. Ask on WhatsApp or call.
+- Hours: always open (as shown on the Facebook page)
+- Coordinates: -17.7731365, 15.7644596
+
+## Page
+
+- [Home](https://quickpay767.github.io/kandjii-demos/yoye-guesthouse/): rooms, about, gallery, location and hours, FAQ, and booking on WhatsApp
+
+## Profiles
+
+- [Facebook](https://www.facebook.com/yoyeguesthouseongwediva)
+- [Google Maps](https://www.google.com/maps/place/?q=place_id:ChIJE81BMgCfkxsRL1JJBgFe7qA)
+- [Namibia Tourism Board listing](https://namibiatourism.com.na/industry/operator-directory/yoye-guest-house-and-tours-cc)
+- [Visit Namibia listing](https://visitnamibia.com.na/directory/yoye-guest-house-and-tours-cc)
+
+## Notes
+
+- Demo website by Kandjii Marketing for the guesthouse.
+- Photos come from the guesthouse's own Facebook videos and its Google Maps listing.
+- The page does not list a second cell number. The wall sign in the photos shows 081 145 0898, but the guesthouse's Facebook page, Google Maps listing and tourism listings only show +264 81 458 8488. Confirm with the guesthouse before using any other number.
