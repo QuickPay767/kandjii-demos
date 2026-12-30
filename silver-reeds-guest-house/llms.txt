@@ -1,0 +1,38 @@
+# Silver Reeds Boutique Guest House, Katima Mulilo
+
+> Silver Reeds Boutique Guest House is a guest house in Katima Mulilo, in the Zambezi region of Namibia. Katima Mulilo sits on the Zambezi River, near the Chobe and Victoria Falls route and the Bwabwata and Mudumu national parks.
+
+## Key facts
+
+- Name: Silver Reeds Boutique Guest House
+- Town: Katima Mulilo, Zambezi region, Namibia
+- Phone: +264 81 277 9799
+- WhatsApp: +264 81 277 9799 (https://wa.me/264812779799)
+- Listed on: Booking.com and SafariNow (profile links not confirmed on this page)
+- Website: none before this demo page
+
+## Rooms, rates and times
+
+- Room types: not confirmed yet. Call or WhatsApp 081 277 9799 to ask about rooms and rates.
+- Rates: not confirmed yet. Call or WhatsApp 081 277 9799 to ask about rooms and rates.
+- Check-in and check-out times: not confirmed yet. Call or WhatsApp 081 277 9799 to ask.
+- Parking: not confirmed yet. Call or WhatsApp 081 277 9799 to ask.
+- Breakfast: not confirmed yet. Call or WhatsApp 081 277 9799 to ask.
+
+## Location
+
+- Katima Mulilo, Zambezi region, Namibia
+- On the Zambezi River
+- Near the Chobe and Victoria Falls route
+- Good base for Bwabwata and Mudumu national parks
+
+## Page
+
+- [Home](https://quickpay767.github.io/kandjii-demos/silver-reeds-guest-house/): welcome, photo placeholders, rooms and rates, the river and the parks, FAQ, and WhatsApp contact
+- [Google Maps search](https://www.google.com/maps/search/?api=1&query=Silver%20Reeds%20Boutique%20Guest%20House%2C%20Katima%20Mulilo%2C%20Namibia)
+
+## Notes
+
+- Demo website by Kandjii Marketing. Not yet the guest house's official website.
+- Every photo on the page is a labelled placeholder. The page uses no stock photos and no generated images of people.
+- The page does not publish room names, prices, star ratings, reviews, staff names or testimonials.
