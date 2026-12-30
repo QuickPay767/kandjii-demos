@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Silver Reeds Boutique Guest House, Katima Mulilo: a quiet stay on the Zambezi.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4E1E33"/>
+      <stop offset=".52" stop-color="#8A3B45"/>
+      <stop offset=".72" stop-color="#C96A45"/>
+      <stop offset="1" stop-color="#2B1220"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6E2C40"/>
+      <stop offset=".5" stop-color="#37162A"/>
+      <stop offset="1" stop-color="#160910"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FBE2B4"/>
+      <stop offset=".55" stop-color="#EFB96D"/>
+      <stop offset="1" stop-color="#D9723F"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#sky)"/>
+
+  <!-- sun -->
+  <circle cx="880" cy="332" r="178" fill="#F5C98A" opacity=".16"/>
+  <circle cx="880" cy="332" r="132" fill="url(#sun)"/>
+  <circle cx="880" cy="332" r="162" fill="none" stroke="#F7EFE4" stroke-opacity=".28" stroke-width="2"/>
+
+  <!-- river -->
+  <rect y="470" width="1200" height="280" fill="url(#water)"/>
+  <path d="M0 470h1200" stroke="#F1D3A4" stroke-opacity=".45" stroke-width="2"/>
+  <g fill="none" stroke="#F3C58C" stroke-linecap="round">
+    <path d="M650 510c60-14 120 14 190 0s140-16 210 0 120 12 180 0" stroke-width="4" stroke-opacity=".5"/>
+    <path d="M600 556c70-16 140 16 220 0s160-18 240 0 130 14 190 0" stroke-width="3.4" stroke-opacity=".38"/>
+    <path d="M660 606c64-14 128 14 200 0s150-16 226 0" stroke-width="3" stroke-opacity=".28"/>
+    <path d="M700 662c60-12 120 12 190 0s140-14 214 0" stroke-width="2.6" stroke-opacity=".2"/>
+    <path d="M770 716c50-10 100 10 160 0s120-12 180 0" stroke-width="2.2" stroke-opacity=".14"/>
+  </g>
+
+  <!-- reeds left -->
+  <g fill="none" stroke="#160910" stroke-width="7" stroke-linecap="round" stroke-opacity=".88">
+    <path d="M52 750C64 610 44 480 86 330"/>
+    <path d="M132 750C120 630 146 530 112 420"/>
+    <path d="M206 750C218 650 196 560 234 470"/>
+    <path d="M278 750C268 680 288 620 262 566"/>
+  </g>
+  <g fill="#160910" fill-opacity=".88">
+    <ellipse cx="86" cy="322" rx="15" ry="52" transform="rotate(-6 86 322)"/>
+    <ellipse cx="112" cy="414" rx="13" ry="44" transform="rotate(5 112 414)"/>
+    <ellipse cx="234" cy="464" rx="11" ry="36" transform="rotate(-4 234 464)"/>
+    <ellipse cx="262" cy="560" rx="9" ry="30" transform="rotate(6 262 560)"/>
+  </g>
+
+  <!-- reeds right -->
+  <g fill="none" stroke="#160910" stroke-width="6.4" stroke-linecap="round" stroke-opacity=".86">
+    <path d="M1150 750C1138 620 1158 500 1118 372"/>
+    <path d="M1074 750C1086 640 1062 548 1096 446"/>
+    <path d="M1006 750C996 660 1016 580 984 502"/>
+  </g>
+  <g fill="#160910" fill-opacity=".86">
+    <ellipse cx="1118" cy="364" rx="14" ry="48" transform="rotate(6 1118 364)"/>
+    <ellipse cx="1096" cy="440" rx="12" ry="40" transform="rotate(-5 1096 440)"/>
+    <ellipse cx="984" cy="496" rx="10" ry="33" transform="rotate(5 984 496)"/>
+  </g>
+
+  <!-- text -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F7EFE4">
+    <text x="86" y="150" font-size="26" letter-spacing="7" fill="#E7B56B" font-family="Verdana, Arial, sans-serif" font-weight="700">KATIMA MULILO · ZAMBEZI REGION</text>
+    <text x="82" y="290" font-size="116" letter-spacing="-2">Silver Reeds</text>
+    <text x="86" y="366" font-size="40" font-style="italic" fill="#F1D3A4">Boutique Guest House</text>
+  </g>
+  <g font-family="Verdana, Arial, sans-serif">
+    <rect x="86" y="408" width="470" height="50" rx="25" fill="#180A12" fill-opacity=".62" stroke="#E7B56B" stroke-opacity=".55"/>
+    <text x="114" y="441" font-size="22" fill="#F7EFE4" letter-spacing="1.5">A quiet stay on the Zambezi</text>
+  </g>
+</svg>
