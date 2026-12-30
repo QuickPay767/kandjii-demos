@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Victoria Guest House Hotel, Tsumeb: Stay in Tsumeb. Near Etosha.">
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#215649"/><stop offset=".46" stop-color="#0D2E27"/><stop offset="1" stop-color="#071B18"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C8B91"/><stop offset=".55" stop-color="#17616B"/><stop offset="1" stop-color="#0B3540"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFD9AC"/><stop offset=".55" stop-color="#D1AC69"/><stop offset="1" stop-color="#B98F4C"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ECD6A8"/><stop offset=".55" stop-color="#C9A25E"/><stop offset="1" stop-color="#B78D49"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".48" stop-color="#051310" stop-opacity="0"/><stop offset="1" stop-color="#051310" stop-opacity=".9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="14%" r="62%">
+      <stop offset="0" stop-color="#D8B77A" stop-opacity=".22"/><stop offset=".55" stop-color="#D8B77A" stop-opacity=".04"/><stop offset="1" stop-color="#D8B77A" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="arch"><path d="M820 218a162 162 0 0 1 324 0v471q0 5-5 5H825q-5 0-5-5Z"/></clipPath>
+    <path id="sealArc" d="M1092 122m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#hero)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <circle cx="1180" cy="0" r="300" fill="none" stroke="#D8B77A" stroke-opacity=".06" stroke-width="70"/>
+  <g stroke="#D8B77A" stroke-opacity=".055" stroke-width="1">
+    <path d="M0 130h1200M0 250h1200M0 370h1200M0 490h1200M0 610h1200"/>
+    <path d="M170 0v750M290 0v750M410 0v750M530 0v750M650 0v750M770 0v750"/>
+  </g>
+
+  <line x1="66" y1="76" x2="102" y2="76" stroke="#D8B77A" stroke-width="1.5"/>
+  <text x="117" y="81" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="14" letter-spacing="3.2" fill="#D8B77A">TSUMEEB · OTJIKOTO REGION · NAMIBIA</text>
+
+  <text x="62" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="104" fill="#F7F1E6">Stay in</text>
+  <text x="62" y="312" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="112" fill="#D8B77A">Tsumeb.</text>
+  <text x="62" y="414" font-family="Georgia, 'Times New Roman', serif" font-size="104" fill="#F7F1E6">Near Etosha.</text>
+  <path d="M326 427C398 414 462 434 532 423S646 410 704 423" fill="none" stroke="#C6A15B" stroke-width="4.5" stroke-linecap="round" opacity=".9"/>
+
+  <text x="66" y="482" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="22" letter-spacing=".2" fill="#F7F1E6" fill-opacity=".75">A relaxed guest house on President Street.</text>
+  <text x="66" y="516" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="22" letter-spacing=".2" fill="#F7F1E6" fill-opacity=".75">Pool, breakfast, free Wi-Fi and free parking.</text>
+
+  <rect x="64" y="556" width="292" height="58" rx="2" fill="url(#btn)"/>
+  <g transform="translate(88 572) scale(1.02)" fill="#071B18"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a13 13 0 0 1-3.6-2.2 14 14 0 0 1-2.4-3.3c-.3-.6-.4-1.2-.2-1.7.1-.4.6-1 1-1.1.3-.1.6-.1.8.3l.8 1.5c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.5 2.3.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.8c.4.2.4.4.2.8Z"/></g>
+  <text x="126" y="591" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" letter-spacing="2.2" fill="#071B18">BOOK ON WHATSAPP</text>
+  <text x="386" y="591" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" letter-spacing="1.5" fill="#E9D3A5">081 125 0212</text>
+  <line x1="386" y1="599" x2="500" y2="599" stroke="#D8B77A" stroke-opacity=".5" stroke-width="1"/>
+
+  <text x="64" y="700" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#F7F1E6">Victoria Guest House Hotel</text>
+  <line x1="350" y1="684" x2="350" y2="704" stroke="#D8B77A" stroke-opacity=".4" stroke-width="1"/>
+  <text x="366" y="699" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" letter-spacing="1.6" fill="#F7F1E6" fill-opacity=".58">39 PRESIDENT STREET, TSUMEEB</text>
+
+  <g clip-path="url(#arch)">
+    <rect x="820" y="56" width="324" height="638" fill="url(#pool)"/>
+    <g stroke="#F7F1E6" stroke-opacity=".11" stroke-width="1.2">
+      <path d="M878 56v638M936 56v638M1052 56v638M1110 56v638M820 150h324M820 212h324M820 336h324M820 460h324"/>
+    </g>
+    <circle cx="982" cy="292" r="112" fill="#E8C791"/>
+    <circle cx="982" cy="292" r="150" fill="none" stroke="#F7F1E6" stroke-opacity=".26" stroke-width="1.5"/>
+    <g fill="none" stroke="#F7F1E6" stroke-linecap="round">
+      <path d="M790 430C870 406 930 452 1010 430S1110 408 1180 430" stroke-width="4" stroke-opacity=".36"/>
+      <path d="M790 482C870 458 930 504 1010 482S1110 460 1180 482" stroke-width="3" stroke-opacity=".28"/>
+      <path d="M790 534C870 510 930 556 1010 534S1110 512 1180 534" stroke-width="2.5" stroke-opacity=".22"/>
+      <path d="M790 586C870 562 930 608 1010 586S1110 564 1180 586" stroke-width="2" stroke-opacity=".16"/>
+    </g>
+    <rect x="820" y="56" width="324" height="638" fill="url(#fade)"/>
+  </g>
+  <path d="M820 218a162 162 0 0 1 324 0v471q0 5-5 5H825q-5 0-5-5Z" fill="none" stroke="#D8B77A" stroke-opacity=".62" stroke-width="1.5"/>
+  <path d="M833 224a149 149 0 0 1 298 0v463q0 3-3 3H836q-3 0-3-3Z" fill="none" stroke="#F7F1E6" stroke-opacity=".24" stroke-width="1"/>
+
+  <rect x="844" y="82" width="44" height="28" rx="2" fill="#051612" fill-opacity=".42" stroke="#E9D3A5" stroke-opacity=".6"/>
+  <text x="866" y="101" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="11" letter-spacing="2" fill="#E9D3A5">01</text>
+  <circle cx="888" cy="626" r="21" fill="#051612" fill-opacity=".3" stroke="#D8B77A" stroke-opacity=".6"/>
+  <g transform="translate(876 614) scale(1.02)" fill="none" stroke="#E9D3A5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 15c2.2 0 2.2-1.6 4.5-1.6S9.7 15 12 15s2.2-1.6 4.5-1.6S18.8 15 21 15M3 19c2.2 0 2.2-1.6 4.5-1.6S9.7 19 12 19s2.2-1.6 4.5-1.6S18.8 19 21 19M8 12V5a2 2 0 0 1 4 0M16 12V5a2 2 0 0 1 4 0"/>
+  </g>
+  <text x="920" y="630" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="27" fill="#F7F1E6">Photo: pool</text>
+  <text x="921" y="649" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12.5" letter-spacing=".6" fill="#F7F1E6" fill-opacity=".72">Real pool photo goes here</text>
+
+  <circle cx="1092" cy="122" r="57" fill="url(#gold)" stroke="#FFF4DC" stroke-opacity=".55" stroke-width="1"/>
+  <circle cx="1092" cy="122" r="50" fill="none" stroke="#102B24" stroke-opacity=".22" stroke-width="1"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="9.2" letter-spacing="1" fill="#102B24">
+    <textPath href="#sealArc" startOffset="50%" text-anchor="middle">TSUMEEB · NEAR ETOSHA · NAMIBIA ·</textPath>
+  </text>
+  <g fill="none" stroke="#102B24" stroke-linecap="round">
+    <path d="M1077 131h30" stroke-width="2.2"/>
+    <path d="M1081 131a11 11 0 0 1 22 0" fill="#102B24"/>
+    <path d="M1072 138h40" stroke-width="1.4" opacity=".4"/>
+  </g>
+</svg>

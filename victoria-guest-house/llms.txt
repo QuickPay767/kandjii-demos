@@ -1,0 +1,46 @@
+# Victoria Guest House Hotel Tsumeb
+
+> Victoria Guest House Hotel is a guest house in Tsumeb, in the Otjikoto region of Namibia. It is a short drive from Lake Otjikoto and a good base for Etosha National Park. The owner also calls it Victoria Guest House Hotel.
+
+## Key facts
+
+- Name: Victoria Guest House Hotel Tsumeb (also written as Victoria Guest House Hotel)
+- Address: 39 President Street, Tsumeb, Otjikoto region, Namibia
+- Phone: +264 81 125 0212
+- WhatsApp: +264 81 125 0212 (https://wa.me/264811250212)
+- Listed on: Booking.com (no confirmed profile link on this page)
+- Google Maps category: Hotel
+
+## Facilities listed on Google Maps
+
+- Free Wi-Fi
+- Breakfast
+- Free parking
+- Accessible
+- Pool
+- Air-conditioned
+
+## Rooms, rates and times
+
+- Room types: not published. Call or WhatsApp 081 125 0212 to ask about rooms and rates.
+- Rates: not published. Prices change with the season. Call or WhatsApp 081 125 0212 to ask.
+- Check-in and check-out times: not published. Call or WhatsApp 081 125 0212 to ask.
+- The owner posted on Google Maps about early-bird discounts for the Copper Festival. Ask the guest house about Copper Festival rates.
+
+## Location
+
+- 39 President Street, Tsumeb, Otjikoto region, Namibia
+- Near Lake Otjikoto
+- Good base for Etosha National Park ("near Etosha")
+- Tsumeb is known for the Tsumeb Copper Festival
+
+## Page
+
+- [Home](https://quickpay767.github.io/kandjii-demos/victoria-guest-house/): what the guest house offers, photo placeholders, rooms and rates, location, FAQ, and WhatsApp booking
+- [Google Maps search](https://www.google.com/maps/search/?api=1&query=Victoria%20Guest%20House%20Hotel%2C%2039%20President%20Street%2C%20Tsumeb%2C%20Namibia)
+
+## Notes
+
+- Demo website by Kandjii Marketing. Not yet the guest house's official website.
+- Every photo on the page is a labelled placeholder. The page uses no stock photos or generated images of people.
+- The page does not publish room names, prices, star ratings, reviews, staff names or testimonials.
