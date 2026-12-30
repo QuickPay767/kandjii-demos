@@ -1,0 +1,39 @@
+# Ngange's Guest House, Keetmanshoop
+
+> Ngange's Guest House is a guest house on Aruab Road in Keetmanshoop, //Karas region, Namibia. Keetmanshoop is the main stop between Windhoek and the south. It is near the Quiver Tree Forest, Giants' Playground and the road to Fish River Canyon.
+
+## Key facts
+
+- Name: Ngange's Guest House
+- Listed on Facebook as: Ngange's Guesthause Keetmanshoop (about 2.2K followers)
+- Town: Keetmanshoop, //Karas region, Namibia
+- Address: Aruab Road, Keetmanshoop, //Karas region, Namibia
+- Phone and WhatsApp: +264 81 758 7503 (https://wa.me/264817587503)
+- Second booking number: +264 81 271 7711 (listed on the Facebook page)
+- Website: none before this demo page
+
+## Rooms, rates and times
+
+- Room types: not confirmed yet. Call or WhatsApp 081 758 7503 to ask about rooms and rates.
+- Rates: not confirmed yet. Call or WhatsApp 081 758 7503 to ask about rooms and rates.
+- Check-in and check-out times: not confirmed yet. Call or WhatsApp 081 758 7503 to ask.
+- Parking: not confirmed yet. Call or WhatsApp 081 758 7503 to ask about parking.
+- Other amenities: not confirmed yet. Call or WhatsApp 081 758 7503 to ask.
+
+## Location and stopover
+
+- Aruab Road, Keetmanshoop, //Karas region, Namibia
+- Keetmanshoop is the main stop between Windhoek and the south
+- Near the Quiver Tree Forest and Giants' Playground
+- On the road to Fish River Canyon
+
+## Page
+
+- [Home](https://quickpay767.github.io/kandjii-demos/nganges-guest-house/): welcome, the house, the road south, photo placeholders, rooms and rates, address and contact details, FAQ, and WhatsApp contact
+- [Google Maps search](https://www.google.com/maps/search/?api=1&query=Ngange%27s%20Guest%20House%2C%20Aruab%20Road%2C%20Keetmanshoop%2C%20Namibia)
+
+## Notes
+
+- Demo website by Kandjii Marketing. Not yet the guest house's official website.
+- Every photo on the page is a labelled placeholder. The page uses no stock photos and no generated images of people.
+- The page does not publish room names, prices, star ratings, reviews, staff names or testimonials.
