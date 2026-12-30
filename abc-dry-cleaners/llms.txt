@@ -1,0 +1,27 @@
+# A B C Dry Cleaners
+
+> A B C Dry Cleaners is a laundry and dry cleaning shop on Main Street in Ondangwa, Oshana region, Namibia. Services: washing, dry cleaning, ironing, and drop-off and pick-up for households and small businesses.
+
+## Key facts
+
+- Name: A B C Dry Cleaners
+- Address: Main Street, Ondangwa, Oshana region, Namibia
+- Phone: 081 260 0590 (+264 81 260 0590)
+- WhatsApp: 081 260 0590 (wa.me/264812600590)
+- Email: twapewa1111@gmail.com
+- Hours: Open Monday to Saturday. Exact opening times are not confirmed. Call 081 260 0590 to check today's hours.
+- Prices: Not published. Call or WhatsApp 081 260 0590 for a quote.
+- Services: Washing; Dry cleaning; Ironing; Drop-off and pick-up
+- Serves: Households and small businesses in Ondangwa and the Oshana region
+- Google Maps: search for "A B C Dry Cleaners, Main Street, Ondangwa" on Google Maps
+
+## Page
+
+- [Home](https://quickpay767.github.io/kandjii-demos/abc-dry-cleaners/): what the shop does, how it works, common questions, address and contact details
+
+## Notes
+
+- Demo website by Kandjii Marketing for A B C Dry Cleaners.
+- No logo file and no social media page exist for this shop. The only online listing is on Google Maps.
+- Photos on the page are labelled placeholders for the owner's real photos.
+- No prices, review scores, testimonials, staff names or founding year are shown, because they are not confirmed.
